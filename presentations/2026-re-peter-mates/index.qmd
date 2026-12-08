@@ -1,0 +1,21 @@
+---
+title: "Meta-analysis appraisal tool for environmental sciences"
+# TODO KYLE: only the year is known. Put the real date here (YYYY-MM-DD),
+# delete date_display, and rename the folder to yyyy-mm-dd-slug if you like.
+date: 2026-01-01
+date_display: "2026"
+kind: "Talk"
+event: "RE PETER conference"
+# TODO KYLE: add the city and country, e.g. location: "Edmonton, Canada"
+location: ""
+# Link chips. Uncomment and fill in (put files in /files/):
+# links:
+#   - text: Slides
+#     url: /files/your-slides.pdf
+#   - text: Video
+#     url: https://...
+#   - text: Poster
+#     url: /files/your-poster.pdf
+---
+
+Talk at the RE PETER conference, 2026.

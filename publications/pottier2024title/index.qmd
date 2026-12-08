@@ -8,7 +8,7 @@ status: published
 description: "Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., Morrison, K., Pollo, P. (2024). Proceedings of the Royal Society B."
 authors_html: "Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., <strong>Morrison, K.</strong>, Pollo, P."
 authors_text: "Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., Morrison, K., Pollo, P."
-journal: "Proceedings of the Royal Society B"
+venue: "Proceedings of the Royal Society B"
 venue_html: "<em>Proceedings of the Royal Society B</em>, 291, 20241222"
 categories:
   - "Meta-research"

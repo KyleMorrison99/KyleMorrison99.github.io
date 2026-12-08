@@ -1,0 +1,22 @@
+```{=html}
+<%
+// Presentations listing: date, title, "event | location", link chips.
+// `date_display` (e.g. "2025") is shown when only the year is known.
+%>
+<ul class="list talk-list">
+<% for (const talk of items) { %>
+  <li class="talk-item" <%= metadataAttrs(talk) %>>
+    <p class="talk-date listing-date"><%= talk.date_display || talk.date %><% if (talk.kind) { %> · <%= talk.kind %><% } %></p>
+    <p class="pub-title listing-title"><%= talk.title %></p>
+    <p class="talk-event listing-event"><%= talk.event %><% if (talk.location) { %> | <%= talk.location %><% } %></p>
+    <% if (talk.links) { %>
+    <ul class="chip-list">
+      <% for (const link of talk.links) { %>
+      <li><a class="chip" href="<%= link.url %>"><%= link.text %></a></li>
+      <% } %>
+    </ul>
+    <% } %>
+  </li>
+<% } %>
+</ul>
+```

@@ -1,0 +1,23 @@
+---
+title: "ROSES update"
+subtitle: "Updating the ROSES reporting standards for environmental evidence syntheses"
+description: "In progress: an update of the ROSES reporting standards, which I am leading."
+order: 3
+image: /images/card-roses.svg
+image-alt: "Placeholder illustration for the ROSES update."
+page-layout: article
+toc: true
+---
+
+::: {.callout-note title="Status: in progress"}
+This project is under way and nothing here is final.
+:::
+
+## What it is
+
+I am leading an update of ROSES. The update involves a Delphi process with guideline users and editors.
+
+<!-- TODO KYLE: you decide what goes public here. Suggested: what ROSES is,
+     what is being updated and why, the timeline, who is involved, and how to
+     take part. I have added nothing beyond what you told me. -->
+[TODO: what is being updated, timeline, and how to get involved — only what you want public]{.todo}

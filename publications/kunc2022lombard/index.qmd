@@ -8,7 +8,7 @@ status: published
 description: "Kunc, H.P., Morrison, K., Schmidt, R. (2022). Proceedings of the National Academy of Sciences."
 authors_html: "Kunc, H.P., <strong>Morrison, K.</strong>, Schmidt, R."
 authors_text: "Kunc, H.P., Morrison, K., Schmidt, R."
-journal: "Proceedings of the National Academy of Sciences"
+venue: "Proceedings of the National Academy of Sciences"
 venue_html: "<em>Proceedings of the National Academy of Sciences</em>, 119, e2117809119"
 categories:
   - "Behavioural ecology"

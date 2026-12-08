@@ -8,7 +8,7 @@ status: preprint
 description: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). EcoEvoRxiv."
 authors_html: "Pollo, P., Martinig, A., Mizuno, A., <strong>Morrison, K.</strong>, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
 authors_text: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
-journal: "EcoEvoRxiv"
+venue: "EcoEvoRxiv"
 venue_html: "<em>EcoEvoRxiv</em>"
 categories:
   - "Meta-research"

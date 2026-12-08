@@ -8,7 +8,7 @@ status: published
 description: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Nature Sustainability."
 authors_html: "<strong>Morrison, K.</strong>, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
-journal: "Nature Sustainability"
+venue: "Nature Sustainability"
 venue_html: "<em>Nature Sustainability</em>"
 categories:
   - "Chemical pollution & health"

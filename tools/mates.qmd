@@ -1,0 +1,51 @@
+---
+title: "MATES"
+subtitle: "A tool for appraising the completeness with which a meta-analysis has been reported"
+description: "A 14-item tool for appraising how completely a meta-analysis has been reported."
+order: 1
+image: /images/card-mates.svg
+image-alt: "Placeholder illustration for MATES."
+page-layout: article
+toc: true
+---
+
+```{=html}
+<ul class="chip-list">
+  <li><a class="chip" href="https://doi.org/10.1016/j.envint.2025.109935">Journal</a></li>
+  <li><a class="chip" href="../publications/morrison2026mates/index.html">Citation &amp; BibTeX</a></li>
+</ul>
+```
+
+## What it is
+
+MATES is a 14-item tool for appraising the completeness with which a meta-analysis has been reported.
+
+<!-- TODO KYLE: one or two sentences on who it is for and when to use it. -->
+[TODO: who MATES is for and when to use it]{.todo}
+
+## Why it exists
+
+<!-- TODO KYLE: the motivation, in your own words (2-4 sentences). -->
+[TODO: motivation for MATES]{.todo}
+
+## The 14 items
+
+<!-- TODO KYLE: list the 14 items (or link to the checklist). I have not copied them from the paper. -->
+[TODO: the 14 items, or a link to the checklist]{.todo}
+
+## How it was developed
+
+MATES was developed through a Delphi process with experts and editors. Its repeatability was tested across 50 meta-analyses, and it was shown to be repeatable.
+
+<!-- TODO KYLE: add detail if you want (number of rounds, panel size, agreement statistics). -->
+
+## How to use it
+
+<!-- TODO KYLE: steps for using MATES, and links to the form / app / OSF materials. -->
+[TODO: instructions and links to materials (checklist, template, OSF, app)]{.todo}
+
+## Citation
+
+**Morrison, K.**, Pottier, P., Pollo, P., Ricolfi, L., Williams, C., Yang, Y., et al. (2026). MATES: A tool for appraising the completeness with which a meta-analysis has been reported. *Environment International*, 207, 109935. <https://doi.org/10.1016/j.envint.2025.109935>
+
+The full author list and BibTeX entry are on the [publication page](../publications/morrison2026mates/index.qmd).

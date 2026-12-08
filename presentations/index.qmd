@@ -1,0 +1,19 @@
+---
+title: "Presentations"
+page-layout: article
+# One item per folder in presentations/. To add a talk, copy any folder,
+# rename it and edit the YAML at the top of its index.qmd.
+listing:
+  contents: "*/index.qmd"
+  sort: ["date desc", "title"]
+  type: custom
+  template: ../_ejs/presentation.ejs
+  filter-ui: true
+  sort-ui: false
+  page-size: 1000
+  fields: [date, title, event]
+---
+
+Conference talks, discussion sessions and teaching seminars.
+
+[TODO: exact dates, cities and slides for each talk; add the SETAC Northern Prairie Chapter evidence-synthesis talk — see TODO.md]{.todo}

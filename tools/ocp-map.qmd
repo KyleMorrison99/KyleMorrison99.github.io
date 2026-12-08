@@ -1,0 +1,37 @@
+---
+title: "The OCP map"
+subtitle: "A map of meta-analyses on organochlorine pesticides and their methodological quality"
+description: "A map of meta-analyses on organochlorine pesticides, and an assessment of their methodological quality."
+order: 2
+image: /images/card-ocp-map.svg
+image-alt: "Placeholder illustration for the organochlorine pesticide map."
+page-layout: article
+toc: true
+---
+
+```{=html}
+<ul class="chip-list">
+  <li><a class="chip" href="https://doi.org/10.1038/s41893-025-01634-5">Journal</a></li>
+  <li><a class="chip" href="../publications/morrison2025ocpmap/index.html">Citation &amp; BibTeX</a></li>
+</ul>
+```
+
+## What it is
+
+A map of meta-analyses on organochlorine pesticides (OCPs) that assesses their methodological quality. It was published in *Nature Sustainability* as "Mapping meta-analyses on organochlorine pesticides reveals low methodological quality".
+
+<!-- TODO KYLE: 2-4 sentences on what was mapped and the main findings, in your own words. -->
+[TODO: summary of the map and its main findings]{.todo}
+
+## Explore the map and data
+
+<!-- TODO KYLE: links to the interactive map, data and code, if public. -->
+[TODO: links to interactive map, data and code]{.todo}
+
+## Related work
+
+- [The impacts of organochlorine pesticides on adverse human health outcomes: a second-order synthesis](../publications/morrison2026ocphealth/index.qmd) (*Journal of Hazardous Materials*, 2026)
+
+## Citation
+
+**Morrison, K.**, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Mapping meta-analyses on organochlorine pesticides reveals low methodological quality. *Nature Sustainability*. <https://doi.org/10.1038/s41893-025-01634-5>

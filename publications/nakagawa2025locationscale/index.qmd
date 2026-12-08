@@ -8,7 +8,7 @@ status: preprint
 description: "Nakagawa, S., Mizuno, A., Morrison, K., Ricolfi, L., Williams, C., Drobniak, S., Lagisz, M., Yang, Y. (2025). EcoEvoRxiv."
 authors_html: "Nakagawa, S., Mizuno, A., <strong>Morrison, K.</strong>, Ricolfi, L., Williams, C., Drobniak, S., Lagisz, M., Yang, Y."
 authors_text: "Nakagawa, S., Mizuno, A., Morrison, K., Ricolfi, L., Williams, C., Drobniak, S., Lagisz, M., Yang, Y."
-journal: "EcoEvoRxiv"
+venue: "EcoEvoRxiv"
 venue_html: "<em>EcoEvoRxiv</em>"
 categories:
   - "Methods"

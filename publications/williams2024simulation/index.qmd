@@ -8,7 +8,7 @@ status: published
 description: "Williams, C., Yang, Y., Lagisz, M., Morrison, K., Ricolfi, L., Warton, D.I., Nakagawa, S. (2024). Methods in Ecology and Evolution."
 authors_html: "Williams, C., Yang, Y., Lagisz, M., <strong>Morrison, K.</strong>, Ricolfi, L., Warton, D.I., Nakagawa, S."
 authors_text: "Williams, C., Yang, Y., Lagisz, M., Morrison, K., Ricolfi, L., Warton, D.I., Nakagawa, S."
-journal: "Methods in Ecology and Evolution"
+venue: "Methods in Ecology and Evolution"
 venue_html: "<em>Methods in Ecology and Evolution</em>, 15, 1926–1939"
 categories:
   - "Reporting & appraisal"

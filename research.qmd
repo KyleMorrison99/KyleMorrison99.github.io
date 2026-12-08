@@ -1,0 +1,73 @@
+---
+title: "Research"
+page-layout: article
+toc: true
+# Each theme pulls its "Selected publications" from the publications folder by
+# category (set in data/publication_links.csv). `max` limits how many show.
+listing:
+  - id: pubs-reporting
+    contents: "publications/*/index.qmd"
+    sort: "date desc"
+    type: custom
+    template: _ejs/selected.ejs
+    template-params:
+      category: "Reporting & appraisal"
+      max: 5
+  - id: pubs-pollution
+    contents: "publications/*/index.qmd"
+    sort: "date desc"
+    type: custom
+    template: _ejs/selected.ejs
+    template-params:
+      category: "Chemical pollution & health"
+      max: 5
+  - id: pubs-meta
+    contents: "publications/*/index.qmd"
+    sort: "date desc"
+    type: custom
+    template: _ejs/selected.ejs
+    template-params:
+      category: "Meta-research"
+      max: 5
+---
+
+::: {.page-banner}
+<!-- TODO KYLE: replace with your own photo (keep it in images/) and describe it in the alt text. -->
+![Placeholder banner for the Research page; to be replaced with a nature photograph.](images/banner-research.svg)
+:::
+
+<!-- TODO KYLE: the programme statement and theme paragraphs are drafts built
+     from your brief. Confirm the theme wording and rewrite in your own voice. -->
+
+My research asks how well evidence syntheses in environmental science and toxicology are done and reported, and uses evidence synthesis to answer questions about chemical pollution and health. It is not only about appraisal: I build tools, carry out maps and meta-analyses, and study the research process itself.
+
+[TODO: draft programme statement and theme text — please confirm wording]{.todo}
+
+## Reporting and appraisal of evidence syntheses
+
+This theme covers how completely and transparently evidence syntheses are reported, and how that can be appraised. It includes [MATES](tools/mates.qmd), the [update of the ROSES reporting standards](tools/roses.qmd), and work on why appraisal tools need clear fulfilment criteria and tested repeatability.
+
+### Selected publications
+
+::: {#pubs-reporting}
+:::
+
+## Evidence synthesis for chemical pollution and health
+
+This theme applies evidence maps and meta-analyses to chemical pollutants: pesticide impacts on fish, the effects of organochlorine pesticides on human health (including the [OCP map](tools/ocp-map.qmd)), and PFAS.
+
+### Selected publications
+
+::: {#pubs-pollution}
+:::
+
+## Meta-research and automation
+
+This theme studies the research process itself, including publication bias, research practices, and automating appraisal with language models.
+
+### Selected publications
+
+::: {#pubs-meta}
+:::
+
+[All publications →](publications/index.qmd)

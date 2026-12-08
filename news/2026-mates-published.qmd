@@ -1,0 +1,13 @@
+---
+title: "MATES published in Environment International"
+# TODO KYLE: only the year is known. Set the real date and delete date_display.
+date: 2026-01-01
+date_display: "2026"
+description: "MATES, a 14-item tool for appraising how completely a meta-analysis has been reported, is out."
+---
+
+MATES, a tool for appraising the completeness with which a meta-analysis has been reported, is published in *Environment International* ([doi:10.1016/j.envint.2025.109935](https://doi.org/10.1016/j.envint.2025.109935)).
+
+Read more on the [MATES page](../tools/mates.qmd).
+
+[TODO: exact date and a sentence or two in your own words]{.todo}

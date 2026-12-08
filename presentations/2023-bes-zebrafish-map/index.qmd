@@ -1,0 +1,21 @@
+---
+title: "Mapping the behavioural impacts of pesticide exposure on zebrafish behaviour"
+# TODO KYLE: only the year is known. Put the real date here (YYYY-MM-DD),
+# delete date_display, and rename the folder to yyyy-mm-dd-slug if you like.
+date: 2023-01-01
+date_display: "2023"
+kind: "Talk"
+event: "British Ecological Society conference"
+# TODO KYLE: add the city and country, e.g. location: "Edmonton, Canada"
+location: ""
+# Link chips. Uncomment and fill in (put files in /files/):
+# links:
+#   - text: Slides
+#     url: /files/your-slides.pdf
+#   - text: Video
+#     url: https://...
+#   - text: Poster
+#     url: /files/your-poster.pdf
+---
+
+Talk at the British Ecological Society conference, 2023.

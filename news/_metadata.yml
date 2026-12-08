@@ -1,0 +1,5 @@
+# Defaults for every news item.
+page-layout: article
+date-format: "YYYY"   # TODO KYLE: change to "D MMMM YYYY" once items have real dates
+image: /images/card-news.svg
+image-alt: "Placeholder illustration for a news item."

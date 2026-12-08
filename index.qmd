@@ -1,0 +1,131 @@
+---
+title: "Kyle Morrison"
+subtitle: "PhD candidate · Evidence synthesis & meta-research"
+# TODO KYLE: replace with your own photo (e.g. images/headshot.jpg) and update the alt text.
+image: images/headshot-placeholder.svg
+image-alt: "Placeholder for a portrait photo of Kyle Morrison."
+page-layout: full
+toc: false
+about:
+  id: about
+  template: trestles
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:khtmorrison12@gmail.com"
+    - icon: people
+      text: COSSEE
+      href: https://cossee.org
+    # TODO KYLE: uncomment the ones you want and add the URLs.
+    # - icon: github
+    #   text: GitHub
+    #   href: https://github.com/USERNAME
+    # - icon: mortarboard
+    #   text: Google Scholar
+    #   href: https://scholar.google.com/citations?user=XXXX
+    # - icon: person-badge
+    #   text: ORCID
+    #   href: https://orcid.org/0000-0000-0000-0000
+    # - icon: box
+    #   text: OSF
+    #   href: https://osf.io/XXXX
+    # - icon: chat
+    #   text: Bluesky
+    #   href: https://bsky.app/profile/HANDLE
+    # - icon: linkedin
+    #   text: LinkedIn
+    #   href: https://www.linkedin.com/in/HANDLE
+listing:
+  # Featured work: the three tool pages, in the order set by `order:` in each.
+  - id: featured-work
+    contents:
+      - tools/mates.qmd
+      - tools/ocp-map.qmd
+      - tools/roses.qmd
+    sort: "order"
+    type: custom
+    template: _ejs/cards.ejs
+  # Latest three news items.
+  - id: recent-news
+    contents: "news/*.qmd"
+    sort: ["date desc", "title"]
+    max-items: 3
+    type: custom
+    template: _ejs/cards.ejs
+    template-params:
+      show_date: true
+  # Latest three posts.
+  - id: recent-posts
+    contents: "posts/*/index.qmd"
+    sort: "date desc"
+    max-items: 3
+    type: default
+    fields: [date, title, description, categories]
+    date-format: "D MMMM YYYY"
+---
+
+::: {#about}
+
+<!-- TODO KYLE: this bio is a draft assembled only from facts you gave me. Rewrite in your own voice. -->
+
+I am a PhD candidate in evidence synthesis and meta-research for environmental science and toxicology. I work with Shinichi Nakagawa and Malgorzata Lagisz in the [COSSEE lab](https://cossee.org) (Collaboration for Open Science and Synthesis in Ecology and Evolution) at the University of Alberta. I began my PhD at UNSW Sydney and moved with the lab to Edmonton in 2025.
+
+My work covers how evidence syntheses are reported and appraised, and what they tell us about chemical pollution and health. I led the development of [MATES](tools/mates.qmd), a 14-item tool for appraising how completely a meta-analysis has been reported. I serve on the Board of Directors of SORTEE and as an Associate Editor at *Evidence-Based Toxicology*.
+
+[TODO: draft bio — please review and rewrite]{.todo}
+
+::: {.two-col}
+::: {}
+### Education
+
+- **PhD, Environmental Sciences** | 2025 – present
+  [University of Alberta, Edmonton, Canada]{.edu-meta}
+- **PhD, Environmental Sciences** | 2022 – 2025
+  [University of New South Wales, Sydney, Australia (continued at Alberta)]{.edu-meta}
+- **Master of Science, Zoology** (First Class) | 2017 – 2021
+  [Queen's University Belfast, Northern Ireland]{.edu-meta}
+:::
+
+::: {}
+### Interests
+
+<!-- TODO KYLE: confirm this list. -->
+
+- Meta-analysis
+- Evidence synthesis
+- Reporting guidelines
+- Meta-research
+- Publication bias
+- Ecotoxicology
+- Open science
+:::
+:::
+
+:::
+
+::: {.band}
+::: {.section-head}
+## Featured work
+[All tools →](tools/index.qmd)
+:::
+
+::: {#featured-work}
+:::
+:::
+
+::: {.section-head}
+## Recent news
+[All news →](news/index.qmd)
+:::
+
+::: {#recent-news}
+:::
+
+::: {.section-head}
+## Recent posts
+[More posts →](posts/index.qmd)
+:::
+
+::: {#recent-posts}
+:::

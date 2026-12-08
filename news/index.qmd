@@ -1,0 +1,13 @@
+---
+title: "News"
+page-layout: article
+# One .qmd per item in this folder. The newest three also show on the home page.
+listing:
+  contents: "*.qmd"
+  sort: ["date desc", "title"]
+  type: custom
+  template: ../_ejs/cards.ejs
+  template-params:
+    show_date: true
+  page-size: 1000
+---

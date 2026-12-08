@@ -257,7 +257,7 @@ write_publication <- function(p) {
     str_c("description: ", yaml_str(str_c(authors_text, " (", p$year, "). ", coalesce(p$journal, ""), "."))),
     str_c("authors_html: ", yaml_str(authors_html)),
     str_c("authors_text: ", yaml_str(authors_text)),
-    str_c("journal: ", yaml_str(coalesce(p$journal, ""))),
+    str_c("venue: ", yaml_str(coalesce(p$journal, ""))),
     str_c("venue_html: ", yaml_str(venue_html)),
     if (length(cats) > 0) c("categories:", str_c("  - ", map_chr(cats, yaml_str))),
     if (nrow(chips) > 0) c("links:", map2(chips$text, chips$url, \(t, u) c(

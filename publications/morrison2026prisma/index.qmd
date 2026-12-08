@@ -8,7 +8,7 @@ status: published
 description: "Morrison, K., Liu, M., et al. (2026). Nature Mental Health."
 authors_html: "<strong>Morrison, K.</strong>, Liu, M., et al."
 authors_text: "Morrison, K., Liu, M., et al."
-journal: "Nature Mental Health"
+venue: "Nature Mental Health"
 venue_html: "<em>Nature Mental Health</em>, 4, 1164–1174"
 categories:
   - "Reporting & appraisal"

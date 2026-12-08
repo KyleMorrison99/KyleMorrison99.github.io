@@ -1,0 +1,21 @@
+---
+title: "How to transparently design a meta-science project"
+# TODO KYLE: only the year is known. Put the real date here (YYYY-MM-DD),
+# delete date_display, and rename the folder to yyyy-mm-dd-slug if you like.
+date: 2024-01-01
+date_display: "2024"
+kind: "Teaching seminar"
+event: "School of Biological, Earth and Environmental Sciences (BEES), UNSW Sydney"
+# TODO KYLE: add the city and country, e.g. location: "Edmonton, Canada"
+location: ""
+# Link chips. Uncomment and fill in (put files in /files/):
+# links:
+#   - text: Slides
+#     url: /files/your-slides.pdf
+#   - text: Video
+#     url: https://...
+#   - text: Poster
+#     url: /files/your-poster.pdf
+---
+
+Teaching seminar at the School of Biological, Earth and Environmental Sciences (BEES), UNSW Sydney, 2024.

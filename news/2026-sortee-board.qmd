@@ -1,0 +1,11 @@
+---
+title: "Elected to the SORTEE Board of Directors"
+# TODO KYLE: only the year is known. Set the real date and delete date_display.
+date: 2026-01-02
+date_display: "2026"
+description: "I have been elected to the Board of Directors of SORTEE."
+---
+
+I have been elected to the Board of Directors of SORTEE (2026).
+
+[TODO: exact date and a sentence or two in your own words]{.todo}

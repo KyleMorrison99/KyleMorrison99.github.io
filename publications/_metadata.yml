@@ -1,0 +1,4 @@
+# Defaults for every generated publication page.
+page-layout: article
+date-format: "YYYY"      # only the year is reliable for most entries
+title-block-banner: false

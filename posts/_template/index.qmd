@@ -1,0 +1,30 @@
+---
+title: "Post title"
+date: 2026-01-01
+description: "One sentence shown in listings and the RSS feed."
+categories: [Meta-analysis]
+# image: thumbnail.png        # optional listing thumbnail (put it in this folder)
+# image-alt: "Describe the image"
+# draft: true                 # uncomment to hide from listings while writing
+---
+
+Opening paragraph.
+
+## A section
+
+Text. Posts can run R code. It is executed once on your computer when you
+render, and the output is cached in `_freeze/` (commit that folder).
+
+```{r}
+#| label: fig-example
+#| fig-cap: "Describe the figure."
+#| fig-alt: "Alt text for screen readers."
+#| message: false
+library(tidyverse)
+library(here)
+
+# Read data with here(), e.g. read_csv(here("posts", "my-post", "data.csv"))
+ggplot(mpg, aes(displ, hwy)) +
+  geom_point() +
+  theme_minimal()
+```

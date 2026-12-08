@@ -1,0 +1,14 @@
+---
+title: "Posts"
+page-layout: article
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: cloud       # category cloud in the margin
+  filter-ui: true         # search box
+  sort-ui: false
+  date-format: "D MMMM YYYY"
+  feed:
+    title: "Kyle Morrison — posts"
+---

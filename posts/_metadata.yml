@@ -1,0 +1,7 @@
+# Defaults for every post.
+author: "Kyle Morrison"
+# Posts with R code are run once on your machine; results are cached in
+# _freeze/ (commit it) so GitHub Actions never has to run R.
+freeze: auto
+page-layout: article
+toc: true

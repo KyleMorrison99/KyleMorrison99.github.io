@@ -1,0 +1,21 @@
+---
+title: "Meta-analysis appraisal tool for environmental sciences"
+# TODO KYLE: only the year is known. Put the real date here (YYYY-MM-DD),
+# delete date_display, and rename the folder to yyyy-mm-dd-slug if you like.
+date: 2025-01-01
+date_display: "2025"
+kind: "Talk"
+event: "Society of Environmental Toxicology and Chemistry (SETAC) conference"
+# TODO KYLE: add the city and country, e.g. location: "Edmonton, Canada"
+location: ""
+# Link chips. Uncomment and fill in (put files in /files/):
+# links:
+#   - text: Slides
+#     url: /files/your-slides.pdf
+#   - text: Video
+#     url: https://...
+#   - text: Poster
+#     url: /files/your-poster.pdf
+---
+
+Talk at the Society of Environmental Toxicology and Chemistry (SETAC) conference, 2025.

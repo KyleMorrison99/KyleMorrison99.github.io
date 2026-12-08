@@ -1,0 +1,42 @@
+```{=html}
+<%
+// Publications listing. Items arrive sorted newest first (see index.qmd).
+// They are grouped as: "In review & preprints" first, then one group per year.
+// Each <li> keeps Quarto's metadata attributes so the search box and the
+// category filter still work; group headings are plain list items.
+const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\n/g, "&#10;");
+const pending = items.filter((i) => i.status === "in-review" || i.status === "preprint");
+const published = items.filter((i) => !(i.status === "in-review" || i.status === "preprint"));
+const groups = [];
+if (pending.length) groups.push({ label: "In review & preprints", items: pending });
+for (const item of published) {
+  const label = String(item.year);
+  let g = groups.find((x) => x.label === label);
+  if (!g) { g = { label: label, items: [] }; groups.push(g); }
+  g.items.push(item);
+}
+%>
+<ul class="list pub-list">
+<% for (const group of groups) { %>
+  <li class="pub-group"><h2><%= group.label %></h2></li>
+  <% for (const item of group.items) { %>
+  <li class="pub-item" <%= metadataAttrs(item) %>>
+    <p class="pub-title listing-title"><a href="<%= item.path %>"><%= item.title %></a></p>
+    <p class="pub-authors listing-authors_text"><%= item.authors_html %></p>
+    <p class="pub-venue"><span class="listing-venue"><%= item.venue_html %></span><% if (item.venue_html) { %>, <% } %><%= item.year %>
+      <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %>
+      <% if (item.status === "in-review") { %><span class="pub-status">In review</span><% } %>
+    </p>
+    <ul class="chip-list">
+      <% for (const link of (item.links || [])) { %>
+      <li><a class="chip" href="<%= link.url %>"><%= link.text %></a></li>
+      <% } %>
+      <% if (item.bibtex) { %>
+      <li><button type="button" class="chip bibtex-copy" data-bibtex="<%= esc(item.bibtex.trim()) %>"><span class="bibtex-label">BibTeX</span></button></li>
+      <% } %>
+    </ul>
+  </li>
+  <% } %>
+<% } %>
+</ul>
+```

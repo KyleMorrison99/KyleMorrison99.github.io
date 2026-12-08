@@ -8,7 +8,7 @@ status: preprint
 description: "Martinig, A., Burk, S., Drobniak, S., Perry, I., Morrison, K., Petersohn, M., Nakagawa, S., Pollo, P., Ricolfi, L., Williams, C., Chhen, A., Mizuno, A., Tam, J., Yang, Y., De Jong, J., Ceccacci, A., Cuadros, S., Lagisz, M. (2025). EcoEvoRxiv."
 authors_html: "Martinig, A., Burk, S., Drobniak, S., Perry, I., <strong>Morrison, K.</strong>, Petersohn, M., Nakagawa, S., Pollo, P., Ricolfi, L., Williams, C., Chhen, A., Mizuno, A., Tam, J., Yang, Y., De Jong, J., Ceccacci, A., Cuadros, S., Lagisz, M."
 authors_text: "Martinig, A., Burk, S., Drobniak, S., Perry, I., Morrison, K., Petersohn, M., Nakagawa, S., Pollo, P., Ricolfi, L., Williams, C., Chhen, A., Mizuno, A., Tam, J., Yang, Y., De Jong, J., Ceccacci, A., Cuadros, S., Lagisz, M."
-journal: "EcoEvoRxiv"
+venue: "EcoEvoRxiv"
 venue_html: "<em>EcoEvoRxiv</em>"
 categories:
   - "Meta-research"

@@ -1,0 +1,54 @@
+---
+title: "Service"
+page-layout: article
+toc: true
+---
+
+## Societies and editorial roles
+
+- **Board of Directors, SORTEE** (elected 2026)
+- **Associate Editor**, *Evidence-Based Toxicology*
+- **Handling Editor**, PROCEED
+- **Lead**, ROSES update ([in progress](tools/roses.qmd))
+- **Member**, CEEDER database team
+- **Postgraduate Committee member**, UNSW Sydney (2024)
+
+<!-- TODO KYLE: start years for the editorial roles, and links if you want them. -->
+[TODO: start years and links for these roles]{.todo}
+
+## Peer review
+
+I have reviewed for:
+
+- *Biological Reviews*
+- *Environmental Evidence*
+- *Journal of Applied Ecology*
+- *Environment International*
+- *Aquatic Toxicology*
+- *Environmental Pollution*
+- *Functional Ecology*
+- *Applied Ecology*
+- *Environmental Science & Technology*
+
+<!-- TODO KYLE: "Applied Ecology" is listed in your CV as well as "Journal of Applied Ecology" - confirm it is a separate journal. -->
+
+## Teaching
+
+- Teaching seminar, "How to transparently design a meta-science project", International Society of Limnology (2025)
+- Teaching seminar, "How to transparently design a meta-science project", BEES, UNSW Sydney (2024)
+- Teaching Assistant [TODO: courses and years]{.todo}
+
+## Awards and grants
+
+<!-- Amounts from the CV are left out here on purpose; add them back if you want them public. -->
+
+- Donald M Ross Scholarship, research excellence award [TODO: year]{.todo}
+- SETAC: Best student oral presentation (2025)
+- SETAC: Travel grant (2025)
+- Society for Experimental Biology (SEB): Travel grant (2024)
+- UNSW Evolution & Ecology Research Centre (E&ERC): Best student paper award, runner-up (2024)
+- SETAC: Travel grant (2023)
+- UNSW Evolution & Ecology Research Centre (E&ERC): Research grant (2023)
+- UNSW Evolution & Ecology Research Centre (E&ERC): Travel grant (2023)
+- UNSW HDR Development and Research Training Grant (2023)
+- Queen's University Belfast: Travel grant (2020)

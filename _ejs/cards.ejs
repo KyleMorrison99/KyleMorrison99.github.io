@@ -1,0 +1,20 @@
+```{=html}
+<%
+// Cards (featured work, news): image on top, optional date, title, text,
+// "Read more →". 3 per row on desktop, 1 on mobile (see .km-cards in the SCSS).
+// template-params: show_date (true/false).
+%>
+<ul class="km-cards">
+<% for (const item of items) { %>
+  <li class="km-card">
+    <% if (item.image) { %><img src="<%= item.image %>" alt="<%= item['image-alt'] || '' %>"><% } %>
+    <div class="km-card-body">
+      <% if (typeof templateParams !== "undefined" && templateParams && templateParams.show_date && (item.date_display || item.date)) { %><p class="km-card-date"><%= item.date_display || item.date %></p><% } %>
+      <p class="km-card-title"><%= item.title %></p>
+      <% if (item.description) { %><p class="km-card-text"><%= item.description %></p><% } %>
+      <a class="km-card-more" href="<%= item.path %>" aria-label="Read more: <%= item.title %>">Read more →</a>
+    </div>
+  </li>
+<% } %>
+</ul>
+```

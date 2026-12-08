@@ -5,9 +5,9 @@ title: "Assessing the diversity, transparency and accessibility of PRISMA guidel
 date: 2026-01-01
 year: 2026
 status: published
-description: "Morrison, K., Liu, M., et al. (2026). Nature Mental Health."
-authors_html: "<strong>Morrison, K.</strong>, Liu, M., et al."
-authors_text: "Morrison, K., Liu, M., et al."
+description: "Morrison, K., Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y. (2026). Nature Mental Health."
+authors_html: "<strong>Morrison, K.</strong>, Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y."
+authors_text: "Morrison, K., Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y."
 venue: "Nature Mental Health"
 venue_html: "<em>Nature Mental Health</em>, 4, 1164–1174"
 categories:
@@ -18,7 +18,7 @@ links:
     url: "https://doi.org/10.1038/s44220-026-00664-y"
 bibtex: |
   @article{morrison2026prisma,
-    author  = {Morrison, K. and Liu, M. and others},
+    author  = {Morrison, Kyle and Lagisz, Malgorzata and Liu, Manman and Santana, Manuela S and Nakagawa, Shinichi and Yang, Yefeng},
     title   = {Assessing the diversity, transparency and accessibility of PRISMA guideline extensions},
     journal = {Nature Mental Health},
     year    = {2026},
@@ -28,12 +28,12 @@ bibtex: |
   }
 ---
 
-**Morrison, K.**, Liu, M., et al. (2026). Assessing the diversity, transparency and accessibility of PRISMA guideline extensions. *Nature Mental Health*, 4, 1164–1174.
+**Morrison, K.**, Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y. (2026). Assessing the diversity, transparency and accessibility of PRISMA guideline extensions. *Nature Mental Health*, 4, 1164–1174.
 
 ```{=html}
 <ul class="chip-list">
   <li><a class="chip" href="https://doi.org/10.1038/s44220-026-00664-y">Journal</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{morrison2026prisma,&#10;  author  = {Morrison, K. and Liu, M. and others},&#10;  title   = {Assessing the diversity, transparency and accessibility of PRISMA guideline extensions},&#10;  journal = {Nature Mental Health},&#10;  year    = {2026},&#10;  volume  = {4},&#10;  pages   = {1164--1174},&#10;  doi     = {10.1038/s44220-026-00664-y}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{morrison2026prisma,&#10;  author  = {Morrison, Kyle and Lagisz, Malgorzata and Liu, Manman and Santana, Manuela S and Nakagawa, Shinichi and Yang, Yefeng},&#10;  title   = {Assessing the diversity, transparency and accessibility of PRISMA guideline extensions},&#10;  journal = {Nature Mental Health},&#10;  year    = {2026},&#10;  volume  = {4},&#10;  pages   = {1164--1174},&#10;  doi     = {10.1038/s44220-026-00664-y}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 
@@ -42,7 +42,7 @@ bibtex: |
 ::: {.bibtex-block}
 ```bibtex
 @article{morrison2026prisma,
-  author  = {Morrison, K. and Liu, M. and others},
+  author  = {Morrison, Kyle and Lagisz, Malgorzata and Liu, Manman and Santana, Manuela S and Nakagawa, Shinichi and Yang, Yefeng},
   title   = {Assessing the diversity, transparency and accessibility of PRISMA guideline extensions},
   journal = {Nature Mental Health},
   year    = {2026},

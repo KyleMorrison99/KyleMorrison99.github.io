@@ -17,6 +17,8 @@ This project is under way and nothing here is final.
 
 I am leading an update of ROSES. The update involves a Delphi process with guideline users and editors.
 
+The protocol for the update is registered with the EQUATOR Network: [ROSES (RepOrting standards for Systematic Evidence Syntheses): a protocol for an update to reporting standards for systematic reviews, meta-analyses, and systematic maps in environmental sciences](https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-systematic-reviews/#ROSES) (Morrison, Macura, Grainger & Nakagawa, 2026).
+
 <!-- TODO KYLE: you decide what goes public here. Suggested: what ROSES is,
      what is being updated and why, the timeline, who is involved, and how to
      take part. I have added nothing beyond what you told me. -->

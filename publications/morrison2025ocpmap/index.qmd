@@ -9,7 +9,7 @@ description: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nak
 authors_html: "<strong>Morrison, K.</strong>, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
 venue: "Nature Sustainability"
-venue_html: "<em>Nature Sustainability</em>"
+venue_html: "<em>Nature Sustainability</em>, 8(11), 1270–1279"
 categories:
   - "Chemical pollution & health"
   - "Reporting & appraisal"
@@ -22,16 +22,19 @@ bibtex: |
     title   = {Mapping meta-analyses on organochlorine pesticides reveals low methodological quality},
     journal = {Nature Sustainability},
     year    = {2025},
+    volume  = {8},
+    number  = {11},
+    pages   = {1270--1279},
     doi     = {10.1038/s41893-025-01634-5}
   }
 ---
 
-**Morrison, K.**, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Mapping meta-analyses on organochlorine pesticides reveals low methodological quality. *Nature Sustainability*.
+**Morrison, K.**, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Mapping meta-analyses on organochlorine pesticides reveals low methodological quality. *Nature Sustainability*, 8(11), 1270–1279.
 
 ```{=html}
 <ul class="chip-list">
   <li><a class="chip" href="https://doi.org/10.1038/s41893-025-01634-5">Journal</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{morrison2025ocpmap,&#10;  author  = {Morrison, K. and Yang, Y. and Williams, C. and Ricolfi, L. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {Mapping meta-analyses on organochlorine pesticides reveals low methodological quality},&#10;  journal = {Nature Sustainability},&#10;  year    = {2025},&#10;  doi     = {10.1038/s41893-025-01634-5}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{morrison2025ocpmap,&#10;  author  = {Morrison, K. and Yang, Y. and Williams, C. and Ricolfi, L. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {Mapping meta-analyses on organochlorine pesticides reveals low methodological quality},&#10;  journal = {Nature Sustainability},&#10;  year    = {2025},&#10;  volume  = {8},&#10;  number  = {11},&#10;  pages   = {1270--1279},&#10;  doi     = {10.1038/s41893-025-01634-5}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 
@@ -44,6 +47,9 @@ bibtex: |
   title   = {Mapping meta-analyses on organochlorine pesticides reveals low methodological quality},
   journal = {Nature Sustainability},
   year    = {2025},
+  volume  = {8},
+  number  = {11},
+  pages   = {1270--1279},
   doi     = {10.1038/s41893-025-01634-5}
 }
 ```

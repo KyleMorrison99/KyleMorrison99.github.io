@@ -4,33 +4,35 @@
 title: "Harnessing meta-analyses' insights in ecology and evolution research"
 date: 2025-01-01
 year: 2025
-status: preprint
-description: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). EcoEvoRxiv."
+status: published
+description: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). Royal Society Open Science."
 authors_html: "Pollo, P., Martinig, A., Mizuno, A., <strong>Morrison, K.</strong>, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
 authors_text: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
-venue: "EcoEvoRxiv"
-venue_html: "<em>EcoEvoRxiv</em>"
+venue: "Royal Society Open Science"
+venue_html: "<em>Royal Society Open Science</em>, 12(10), 250759"
 categories:
   - "Meta-research"
 links:
   - text: "Pre-print"
     url: "https://doi.org/10.32942/X2PW5P"
 bibtex: |
-  @misc{pollo2025harnessing,
+  @article{pollo2025harnessing,
     author  = {Pollo, P. and Martinig, A. and Mizuno, A. and Morrison, K. and Pottier, P. and Ricolfi, L. and Tam, J. and Williams, C. and Yang, Y. and Drobniak, S. and Lagisz, M. and Nakagawa, S.},
     title   = {Harnessing meta-analyses' insights in ecology and evolution research},
-    howpublished = {EcoEvoRxiv},
+    journal = {Royal Society Open Science},
     year    = {2025},
-    doi     = {10.32942/X2PW5P}
+    volume  = {12},
+    number  = {10},
+    pages   = {250759}
   }
 ---
 
-Pollo, P., Martinig, A., Mizuno, A., **Morrison, K.**, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). Harnessing meta-analyses' insights in ecology and evolution research. *EcoEvoRxiv*. [Preprint]{.pub-status}
+Pollo, P., Martinig, A., Mizuno, A., **Morrison, K.**, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). Harnessing meta-analyses' insights in ecology and evolution research. *Royal Society Open Science*, 12(10), 250759.
 
 ```{=html}
 <ul class="chip-list">
   <li><a class="chip" href="https://doi.org/10.32942/X2PW5P">Pre-print</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@misc{pollo2025harnessing,&#10;  author  = {Pollo, P. and Martinig, A. and Mizuno, A. and Morrison, K. and Pottier, P. and Ricolfi, L. and Tam, J. and Williams, C. and Yang, Y. and Drobniak, S. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {Harnessing meta-analyses' insights in ecology and evolution research},&#10;  howpublished = {EcoEvoRxiv},&#10;  year    = {2025},&#10;  doi     = {10.32942/X2PW5P}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{pollo2025harnessing,&#10;  author  = {Pollo, P. and Martinig, A. and Mizuno, A. and Morrison, K. and Pottier, P. and Ricolfi, L. and Tam, J. and Williams, C. and Yang, Y. and Drobniak, S. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {Harnessing meta-analyses' insights in ecology and evolution research},&#10;  journal = {Royal Society Open Science},&#10;  year    = {2025},&#10;  volume  = {12},&#10;  number  = {10},&#10;  pages   = {250759}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 
@@ -38,12 +40,14 @@ Pollo, P., Martinig, A., Mizuno, A., **Morrison, K.**, Pottier, P., Ricolfi, L.,
 
 ::: {.bibtex-block}
 ```bibtex
-@misc{pollo2025harnessing,
+@article{pollo2025harnessing,
   author  = {Pollo, P. and Martinig, A. and Mizuno, A. and Morrison, K. and Pottier, P. and Ricolfi, L. and Tam, J. and Williams, C. and Yang, Y. and Drobniak, S. and Lagisz, M. and Nakagawa, S.},
   title   = {Harnessing meta-analyses' insights in ecology and evolution research},
-  howpublished = {EcoEvoRxiv},
+  journal = {Royal Society Open Science},
   year    = {2025},
-  doi     = {10.32942/X2PW5P}
+  volume  = {12},
+  number  = {10},
+  pages   = {250759}
 }
 ```
 :::

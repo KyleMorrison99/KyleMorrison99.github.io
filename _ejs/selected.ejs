@@ -12,7 +12,7 @@ const chosen = items.filter((i) => (i.categories || []).includes(wanted)).slice(
     <p class="pub-title"><a href="<%= item.path %>"><%= item.title %></a></p>
     <p class="pub-authors"><%= item.authors_html %></p>
     <p class="pub-venue"><%= item.venue_html %><% if (item.venue_html) { %>, <% } %><%= item.year %>
-      <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %>
+      <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %><% if (item.status === "protocol") { %><span class="pub-status">Protocol</span><% } %>
     </p>
   </li>
 <% } %>

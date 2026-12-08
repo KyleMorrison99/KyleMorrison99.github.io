@@ -9,9 +9,9 @@ description: "Kunc, H.P., Morrison, K., Schmidt, R. (2022). Proceedings of the N
 authors_html: "Kunc, H.P., <strong>Morrison, K.</strong>, Schmidt, R."
 authors_text: "Kunc, H.P., Morrison, K., Schmidt, R."
 venue: "Proceedings of the National Academy of Sciences"
-venue_html: "<em>Proceedings of the National Academy of Sciences</em>, 119, e2117809119"
+venue_html: "<em>Proceedings of the National Academy of Sciences</em>, 119(30), e2117809119"
 categories:
-  - "Behavioural ecology"
+  - "Ecology & evolution"
 bibtex: |
   @article{kunc2022lombard,
     author  = {Kunc, H.P. and Morrison, K. and Schmidt, R.},
@@ -19,15 +19,16 @@ bibtex: |
     journal = {Proceedings of the National Academy of Sciences},
     year    = {2022},
     volume  = {119},
+    number  = {30},
     pages   = {e2117809119}
   }
 ---
 
-Kunc, H.P., **Morrison, K.**, Schmidt, R. (2022). A meta-analysis on the evolution of the Lombard effect reveals that amplitude adjustments are a widespread vertebrate mechanism. *Proceedings of the National Academy of Sciences*, 119, e2117809119.
+Kunc, H.P., **Morrison, K.**, Schmidt, R. (2022). A meta-analysis on the evolution of the Lombard effect reveals that amplitude adjustments are a widespread vertebrate mechanism. *Proceedings of the National Academy of Sciences*, 119(30), e2117809119.
 
 ```{=html}
 <ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{kunc2022lombard,&#10;  author  = {Kunc, H.P. and Morrison, K. and Schmidt, R.},&#10;  title   = {A meta-analysis on the evolution of the Lombard effect reveals that amplitude adjustments are a widespread vertebrate mechanism},&#10;  journal = {Proceedings of the National Academy of Sciences},&#10;  year    = {2022},&#10;  volume  = {119},&#10;  pages   = {e2117809119}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{kunc2022lombard,&#10;  author  = {Kunc, H.P. and Morrison, K. and Schmidt, R.},&#10;  title   = {A meta-analysis on the evolution of the Lombard effect reveals that amplitude adjustments are a widespread vertebrate mechanism},&#10;  journal = {Proceedings of the National Academy of Sciences},&#10;  year    = {2022},&#10;  volume  = {119},&#10;  number  = {30},&#10;  pages   = {e2117809119}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 
@@ -41,6 +42,7 @@ Kunc, H.P., **Morrison, K.**, Schmidt, R. (2022). A meta-analysis on the evoluti
   journal = {Proceedings of the National Academy of Sciences},
   year    = {2022},
   volume  = {119},
+  number  = {30},
   pages   = {e2117809119}
 }
 ```

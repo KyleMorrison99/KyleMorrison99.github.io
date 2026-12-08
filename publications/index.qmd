@@ -21,4 +21,4 @@ My name is in **bold**. Click a title for the full citation and BibTeX entry.
 
 A full list is also on [Google Scholar](https://scholar.google.com/citations?user=kGCDwfcAAAAJ&hl=en).
 
-[TODO: DOIs for five older papers · full author list for the PRISMA extensions paper — see TODO.md]{.todo}
+[TODO: DOIs for the papers with no JOURNAL chip · full author lists where it says "et al." — see TODO.md]{.todo}

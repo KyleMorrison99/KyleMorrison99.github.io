@@ -34,4 +34,4 @@ A map of meta-analyses on organochlorine pesticides (OCPs) that assesses their m
 
 ## Citation
 
-**Morrison, K.**, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Mapping meta-analyses on organochlorine pesticides reveals low methodological quality. *Nature Sustainability*. <https://doi.org/10.1038/s41893-025-01634-5>
+**Morrison, K.**, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Mapping meta-analyses on organochlorine pesticides reveals low methodological quality. *Nature Sustainability*, 8(11), 1270–1279. <https://doi.org/10.1038/s41893-025-01634-5>

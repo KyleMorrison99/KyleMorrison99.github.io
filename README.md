@@ -30,8 +30,9 @@ You need Quarto, and R with `tidyverse` and `here` (only for the publications sc
 1. Add the entry to `data/publications.bib` (export from Zotero or Google Scholar). Journal articles use `@article`; preprints use `@misc` with `howpublished = {Server name}`.
 2. Run `Rscript R/build_publications.R`. It writes `publications/<citekey>/index.qmd` and adds a blank row for the new key to `data/publication_links.csv`.
 3. Optional: fill in that row, then re-run the script.
-   - `status`: `published`, `in-review` or `preprint` (blank = decided from the entry type)
+   - `status`: `published`, `in-review`, `preprint` or `protocol` (blank = decided from the entry type)
    - `preprint`, `code`, `data`, `supplement`: URLs, each becomes a link chip
+   - `cover`: path to an image in the repo, e.g. `images/covers/pnas-119-30.jpg` (journal cover or a figure); shown as a thumbnail
    - `categories`: separated by `;`. The Research page uses `Reporting & appraisal`, `Chemical pollution & health` and `Meta-research`.
 4. Commit the `.bib`, the `.csv` and the `publications/` folder.
 

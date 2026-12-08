@@ -9,7 +9,7 @@ description: "Ricolfi, L., Yang, Y., Pottier, P., Morrison, K., Williams, C., Po
 authors_html: "Ricolfi, L., Yang, Y., Pottier, P., <strong>Morrison, K.</strong>, Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M."
 authors_text: "Ricolfi, L., Yang, Y., Pottier, P., Morrison, K., Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M."
 venue: "Nature Communications"
-venue_html: "<em>Nature Communications</em>, 16, 10720"
+venue_html: "<em>Nature Communications</em>, 16(1), 10720"
 categories:
   - "Chemical pollution & health"
 links:
@@ -22,17 +22,18 @@ bibtex: |
     journal = {Nature Communications},
     year    = {2025},
     volume  = {16},
+    number  = {1},
     pages   = {10720},
     doi     = {10.1038/s41467-025-65746-4}
   }
 ---
 
-Ricolfi, L., Yang, Y., Pottier, P., **Morrison, K.**, Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M. (2025). Unravelling the magnitude and drivers of PFAS trophic magnification: a meta-analysis. *Nature Communications*, 16, 10720.
+Ricolfi, L., Yang, Y., Pottier, P., **Morrison, K.**, Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M. (2025). Unravelling the magnitude and drivers of PFAS trophic magnification: a meta-analysis. *Nature Communications*, 16(1), 10720.
 
 ```{=html}
 <ul class="chip-list">
   <li><a class="chip" href="https://doi.org/10.1038/s41467-025-65746-4">Journal</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{ricolfi2025pfas,&#10;  author  = {Ricolfi, L. and Yang, Y. and Pottier, P. and Morrison, K. and Williams, C. and Pollo, P. and Hesselson, D. and Neely, G.G. and Taylor, M.D. and Nakagawa, S. and Lagisz, M.},&#10;  title   = {Unravelling the magnitude and drivers of PFAS trophic magnification: a meta-analysis},&#10;  journal = {Nature Communications},&#10;  year    = {2025},&#10;  volume  = {16},&#10;  pages   = {10720},&#10;  doi     = {10.1038/s41467-025-65746-4}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{ricolfi2025pfas,&#10;  author  = {Ricolfi, L. and Yang, Y. and Pottier, P. and Morrison, K. and Williams, C. and Pollo, P. and Hesselson, D. and Neely, G.G. and Taylor, M.D. and Nakagawa, S. and Lagisz, M.},&#10;  title   = {Unravelling the magnitude and drivers of PFAS trophic magnification: a meta-analysis},&#10;  journal = {Nature Communications},&#10;  year    = {2025},&#10;  volume  = {16},&#10;  number  = {1},&#10;  pages   = {10720},&#10;  doi     = {10.1038/s41467-025-65746-4}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 
@@ -46,6 +47,7 @@ Ricolfi, L., Yang, Y., Pottier, P., **Morrison, K.**, Williams, C., Pollo, P., H
   journal = {Nature Communications},
   year    = {2025},
   volume  = {16},
+  number  = {1},
   pages   = {10720},
   doi     = {10.1038/s41467-025-65746-4}
 }

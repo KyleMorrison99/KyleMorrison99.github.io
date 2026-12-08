@@ -9,7 +9,7 @@ description: "Williams, C., Yang, Y., Lagisz, M., Morrison, K., Ricolfi, L., War
 authors_html: "Williams, C., Yang, Y., Lagisz, M., <strong>Morrison, K.</strong>, Ricolfi, L., Warton, D.I., Nakagawa, S."
 authors_text: "Williams, C., Yang, Y., Lagisz, M., Morrison, K., Ricolfi, L., Warton, D.I., Nakagawa, S."
 venue: "Methods in Ecology and Evolution"
-venue_html: "<em>Methods in Ecology and Evolution</em>, 15, 1926–1939"
+venue_html: "<em>Methods in Ecology and Evolution</em>, 15(11), 1926–1939"
 categories:
   - "Reporting & appraisal"
   - "Methods"
@@ -20,15 +20,16 @@ bibtex: |
     journal = {Methods in Ecology and Evolution},
     year    = {2024},
     volume  = {15},
+    number  = {11},
     pages   = {1926--1939}
   }
 ---
 
-Williams, C., Yang, Y., Lagisz, M., **Morrison, K.**, Ricolfi, L., Warton, D.I., Nakagawa, S. (2024). Transparent reporting items for simulation studies evaluating statistical methods: Foundations for reproducibility and reliability. *Methods in Ecology and Evolution*, 15, 1926–1939.
+Williams, C., Yang, Y., Lagisz, M., **Morrison, K.**, Ricolfi, L., Warton, D.I., Nakagawa, S. (2024). Transparent reporting items for simulation studies evaluating statistical methods: Foundations for reproducibility and reliability. *Methods in Ecology and Evolution*, 15(11), 1926–1939.
 
 ```{=html}
 <ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{williams2024simulation,&#10;  author  = {Williams, C. and Yang, Y. and Lagisz, M. and Morrison, K. and Ricolfi, L. and Warton, D.I. and Nakagawa, S.},&#10;  title   = {Transparent reporting items for simulation studies evaluating statistical methods: Foundations for reproducibility and reliability},&#10;  journal = {Methods in Ecology and Evolution},&#10;  year    = {2024},&#10;  volume  = {15},&#10;  pages   = {1926--1939}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{williams2024simulation,&#10;  author  = {Williams, C. and Yang, Y. and Lagisz, M. and Morrison, K. and Ricolfi, L. and Warton, D.I. and Nakagawa, S.},&#10;  title   = {Transparent reporting items for simulation studies evaluating statistical methods: Foundations for reproducibility and reliability},&#10;  journal = {Methods in Ecology and Evolution},&#10;  year    = {2024},&#10;  volume  = {15},&#10;  number  = {11},&#10;  pages   = {1926--1939}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 
@@ -42,6 +43,7 @@ Williams, C., Yang, Y., Lagisz, M., **Morrison, K.**, Ricolfi, L., Warton, D.I.,
   journal = {Methods in Ecology and Evolution},
   year    = {2024},
   volume  = {15},
+  number  = {11},
   pages   = {1926--1939}
 }
 ```

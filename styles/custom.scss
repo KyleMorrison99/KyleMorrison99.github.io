@@ -194,3 +194,10 @@ main a.btn { text-decoration: none; }
   color: $km-accent; border-color: $km-accent;
 }
 .nav-footer { border-top: 1px solid $km-border; }
+
+// --- Optional cover thumbnails on publications (set `cover` in the links CSV) --
+.pub-item.has-cover { display: flex; gap: 1rem; align-items: flex-start; }
+.pub-item .pub-body { flex: 1; min-width: 0; }
+.pub-cover { width: 84px; height: auto; border: 1px solid $km-border; border-radius: 4px; flex-shrink: 0; }
+@media (max-width: 575.98px) { .pub-cover { width: 60px; } }
+.pub-cover-large { float: right; width: 180px; max-width: 40%; margin: 0 0 1rem 1.25rem; border: 1px solid $km-border; border-radius: 4px; }

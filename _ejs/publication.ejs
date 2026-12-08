@@ -20,11 +20,13 @@ for (const item of published) {
 <% for (const group of groups) { %>
   <li class="pub-group"><h2><%= group.label %></h2></li>
   <% for (const item of group.items) { %>
-  <li class="pub-item" <%= metadataAttrs(item) %>>
+  <li class="pub-item<% if (item.image) { %> has-cover<% } %>" <%= metadataAttrs(item) %>>
+    <% if (item.image) { %><img class="pub-cover" src="<%= item.image %>" alt="<%= item['image-alt'] || '' %>" loading="lazy"><% } %>
+    <div class="pub-body">
     <p class="pub-title listing-title"><a href="<%= item.path %>"><%= item.title %></a></p>
     <p class="pub-authors listing-authors_text"><%= item.authors_html %></p>
     <p class="pub-venue"><span class="listing-venue"><%= item.venue_html %></span><% if (item.venue_html) { %>, <% } %><%= item.year %>
-      <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %>
+      <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %><% if (item.status === "protocol") { %><span class="pub-status">Protocol</span><% } %>
       <% if (item.status === "in-review") { %><span class="pub-status">In review</span><% } %>
     </p>
     <ul class="chip-list">
@@ -35,6 +37,7 @@ for (const item of published) {
       <li><button type="button" class="chip bibtex-copy" data-bibtex="<%= esc(item.bibtex.trim()) %>"><span class="bibtex-label">BibTeX</span></button></li>
       <% } %>
     </ul>
+    </div>
   </li>
   <% } %>
 <% } %>

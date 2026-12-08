@@ -37,10 +37,13 @@ out_dir    <- here("publications")
 my_family  <- "Morrison"
 my_initial <- "K"
 
-# Columns of the links CSV. `status` is one of: published, in-review, preprint
+# Columns of the links CSV. `status` is one of: published, in-review, preprint,
+# protocol (a registered protocol; listed under its year with a PROTOCOL chip)
 # (blank = decided from the BibTeX entry type). `categories` is a
 # semicolon-separated list, e.g. "Reporting & appraisal; Meta-research".
-link_cols <- c("key", "status", "preprint", "code", "data", "supplement", "categories")
+# `cover` is an optional image path such as images/covers/pnas-119-30.jpg (the
+# journal cover or a figure); it is shown as a thumbnail beside the entry.
+link_cols <- c("key", "status", "preprint", "code", "data", "supplement", "categories", "cover")
 
 # ---- 1. A small BibTeX parser --------------------------------------------------
 # Handles the usual Zotero / Google Scholar export: @type{key, field = {value},
@@ -132,7 +135,12 @@ split_name <- function(name) {
   }
   # Already initials (contains a full stop)? keep. Otherwise reduce to initials.
   if (!str_detect(given, "\\.") && given != "") {
-    given <- str_split(given, "[\\s]+")[[1]] |> str_sub(1, 1) |> str_c(".", collapse = "")
+    # "Hansjoerg P" -> "H.P."; short all-caps tokens are already initials,
+    # so "Aneesh PH" -> "A.P.H." (this is how Google Scholar exports them).
+    given <- str_split(given, "[\\s]+")[[1]] |>
+      map_chr(\(w) if (str_detect(w, "^[[:upper:]]{1,3}$")) str_c(str_split(w, "")[[1]], ".", collapse = "")
+                   else str_c(str_sub(w, 1, 1), ".")) |>
+      str_c(collapse = "")
   }
   list(family = family, given = given)
 }
@@ -220,7 +228,7 @@ pubs <- bib |>
     date    = coalesce(date, str_c(year, "-01-01"))
   )
 
-bad_status <- setdiff(pubs$status, c("published", "in-review", "preprint"))
+bad_status <- setdiff(pubs$status, c("published", "in-review", "preprint", "protocol"))
 if (length(bad_status) > 0) stop("Unknown status value(s) in the CSV: ", str_c(bad_status, collapse = ", "))
 
 # ---- 5. Write one index.qmd per publication ------------------------------------
@@ -234,7 +242,7 @@ write_publication <- function(p) {
 
   # Link chips, in display order. A DOI is the PRE-PRINT link for preprints and
   # the JOURNAL link otherwise. BibTeX is added by the page templates.
-  doi_label <- if (p$status == "preprint") "Pre-print" else "Journal"
+  doi_label <- switch(p$status, "preprint" = "Pre-print", "protocol" = "Protocol", "Journal")
   chips <- tribble(
     ~text,        ~url,
     doi_label,    p$doi_url,
@@ -259,6 +267,10 @@ write_publication <- function(p) {
     str_c("authors_text: ", yaml_str(authors_text)),
     str_c("venue: ", yaml_str(coalesce(p$journal, ""))),
     str_c("venue_html: ", yaml_str(venue_html)),
+    # Optional cover thumbnail (root-relative so it works from any page).
+    if (!is.na(p$cover)) c(
+      str_c("image: ", yaml_str(str_c("/", str_remove(p$cover, "^/")))),
+      str_c("image-alt: ", yaml_str(str_c("Cover image for ", coalesce(p$journal, "this publication"), ".")))),
     if (length(cats) > 0) c("categories:", str_c("  - ", map_chr(cats, yaml_str))),
     if (nrow(chips) > 0) c("links:", map2(chips$text, chips$url, \(t, u) c(
       str_c("  - text: ", yaml_str(t)), str_c("    url: ", yaml_str(u)))) |> unlist()),
@@ -270,6 +282,7 @@ write_publication <- function(p) {
   status_note <- switch(p$status,
     "preprint"  = " [Preprint]{.pub-status}",
     "in-review" = " [In review]{.pub-status}",
+    "protocol"  = " [Protocol]{.pub-status}",
     "")
 
   chip_html <- c(
@@ -284,8 +297,13 @@ write_publication <- function(p) {
     "```"
   )
 
+  cover_md <- if (is.na(p$cover)) character() else c(
+    str_c("![](/", str_remove(p$cover, "^/"), "){.pub-cover-large fig-alt=\"Cover image for ",
+          coalesce(p$journal, "this publication"), ".\"}"), "")
+
   body <- c(
     "",
+    cover_md,
     str_c(authors_md, " (", p$year, "). ", p$title, ". ", venue_md,
           if (venue_md == "") "" else ".", status_note),
     "",

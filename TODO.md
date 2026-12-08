@@ -27,14 +27,17 @@ Every item here is marked in the source with `TODO KYLE` and, where it shows, wi
 - [ ] `tools/roses.qmd`: decide what goes public (scope, timeline, how to take part); card image.
 
 ## Publications (`data/publications.bib`, `data/publication_links.csv`)
-- [ ] Full author list for the PRISMA extensions paper (*Nature Mental Health*) — the CV says "Morrison, K., Liu, M. et al.".
-- [ ] DOIs for: Williams et al. 2024 (*Methods in Ecology and Evolution*), Pottier et al. 2024 (*Proceedings B*), Morrison et al. 2024 (*Environmental Pollution*), Nakagawa et al. 2023 (*Nature Communications*), Kunc et al. 2022 (*PNAS*). These have no JOURNAL chip until a DOI is added.
-- [ ] Check the Pottier et al. 2024 author list (the CV's list stops after ten names).
-- [ ] Volume / pages for the *Nature Sustainability* paper.
-- [ ] Check whether the three preprints (DOIs beginning 10.32942, labelled EcoEvoRxiv) are now published.
-- [ ] Not listed because they are not in the CV: the meta-analysis of pesticide impacts on fish, and the MetaArXiv item-bank preprint. Add to the `.bib` if they should appear.
+- [ ] DOIs (no JOURNAL chip until added): the journal versions of Nakagawa et al. 2025 (*Global Change Biology*), Pollo et al. 2025 (*Royal Society Open Science*) and Martinig et al. 2026 (*BMC Biology*); Morrison et al. 2025 (*Environmental Pollution*, fish meta-analysis); Lagisz et al. 2026; Lenz et al. 2026; Macartney et al. 2024; Williams et al. 2024; Pottier et al. 2024; Morrison et al. 2024; Nakagawa et al. 2023; Kunc et al. 2022; and a link for the Yang et al. 2024 bioRxiv preprint.
+- [ ] Full author lists where Google Scholar cut them to ten names ("et al."): Morrison et al. 2025 (fish meta-analysis), Martinig et al. 2026, Pottier et al. 2024.
+- [ ] PRISMA extensions paper: the author order follows Google Scholar (Morrison, Lagisz, Liu, ...); your CV had Liu second. Confirm.
+- [ ] MATES: the site uses your CV's details (2026, vol. 207); Google Scholar lists it as 2025. Confirm.
+- [ ] Volume / pages for Lagisz et al. 2026 (*Research Synthesis Methods*) and Lenz et al. 2026 (*Environmental Science and Pollution Research*) once assigned.
+- [ ] Links for the preprints that have none: item bank (OSF), PFAS + OCP integration (EcoEvoRxiv), PFAS human health (EarthArXiv), environmental enrichment (bioRxiv), bivariate meta-analysis (bioRxiv).
+- [ ] Santos et al. 2026 (*Biology Open*): Google Scholar cut the author list before your name, so you are not shown in bold. Supply the full list.
+- [ ] Cover images: put files in `images/covers/` and add the path in the `cover` column of the CSV (see README). Check each publisher's reuse terms.
 - [ ] Preprint, code, data and supplement links for any paper (CSV columns).
-- [ ] In-progress work (PFAS papers, AutoMATES) is not listed anywhere; say if it should be.
+- [ ] Check the category given to each paper (my assignments).
+- [ ] AutoMATES is not listed anywhere; say if it should be.
 
 ## Presentations (`presentations/*/index.qmd`)
 - [ ] Exact date and city for every talk (only the year is known).

@@ -5,9 +5,10 @@ page-layout: article
 listing:
   contents: "*.qmd"
   sort: ["date desc", "title"]
-  type: custom
-  template: ../_ejs/cards.ejs
-  template-params:
-    show_date: true
+  type: default
+  fields: [date, title, description]
+  date-format: "YYYY"   # TODO KYLE: "D MMMM YYYY" once items have real dates
+  sort-ui: false
+  filter-ui: false
   page-size: 1000
 ---

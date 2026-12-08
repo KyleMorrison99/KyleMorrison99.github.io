@@ -29,9 +29,9 @@ bibtex: |
 **Morrison, K.**, Macura, B., Grainger, M., Nakagawa, S. (2026). ROSES (RepOrting standards for Systematic Evidence Syntheses): a protocol for an update to reporting standards for systematic reviews, meta-analyses, and systematic maps in environmental sciences. *EQUATOR Network*. [Protocol]{.pub-status}
 
 ```{=html}
-<ul class="chip-list">
-  <li><a class="chip" href="https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-systematic-reviews/#ROSES">Protocol</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@misc{morrison2026roses,&#10;  author  = {Morrison, Kyle and Macura, Biljana and Grainger, Matthew and Nakagawa, Shinichi},&#10;  title   = {ROSES (RepOrting standards for Systematic Evidence Syntheses): a protocol for an update to reporting standards for systematic reviews, meta-analyses, and systematic maps in environmental sciences},&#10;  howpublished = {EQUATOR Network},&#10;  year    = {2026},&#10;  url     = {https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-systematic-reviews/#ROSES}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><a class="publication-link btn btn-outline-primary" href="https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-systematic-reviews/#ROSES"><i class="bi bi-file-earmark-text" aria-hidden="true"></i> Protocol</a></li>
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@misc{morrison2026roses,&#10;  author  = {Morrison, Kyle and Macura, Biljana and Grainger, Matthew and Nakagawa, Shinichi},&#10;  title   = {ROSES (RepOrting standards for Systematic Evidence Syntheses): a protocol for an update to reporting standards for systematic reviews, meta-analyses, and systematic maps in environmental sciences},&#10;  howpublished = {EQUATOR Network},&#10;  year    = {2026},&#10;  url     = {https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-systematic-reviews/#ROSES}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

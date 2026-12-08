@@ -28,8 +28,8 @@ bibtex: |
 Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., **Morrison, K.**, Pollo, P., et al. (2024). Title, abstract and keywords: a practical guide to maximize the visibility and impact of academic papers. *Proceedings of the Royal Society B*, 291(2027), 20241222.
 
 ```{=html}
-<ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{pottier2024title,&#10;  author  = {Pottier, P. and Lagisz, M. and Burke, S. and Drobniak, S.M. and Downing, P.A. and Macartney, E.L. and Martinig, A.R. and Mizuno, A. and Morrison, K. and Pollo, P. and others},&#10;  title   = {Title, abstract and keywords: a practical guide to maximize the visibility and impact of academic papers},&#10;  journal = {Proceedings of the Royal Society B},&#10;  year    = {2024},&#10;  volume  = {291},&#10;  number  = {2027},&#10;  pages   = {20241222}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@article{pottier2024title,&#10;  author  = {Pottier, P. and Lagisz, M. and Burke, S. and Drobniak, S.M. and Downing, P.A. and Macartney, E.L. and Martinig, A.R. and Mizuno, A. and Morrison, K. and Pollo, P. and others},&#10;  title   = {Title, abstract and keywords: a practical guide to maximize the visibility and impact of academic papers},&#10;  journal = {Proceedings of the Royal Society B},&#10;  year    = {2024},&#10;  volume  = {291},&#10;  number  = {2027},&#10;  pages   = {20241222}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

@@ -29,9 +29,9 @@ bibtex: |
 Qin, H., Mizuno, A., **Morrison, K.**, White, A.K., Nakagawa, S. (2026). A geometric perspective for marginal R2: estimation and inference in generalized linear mixed models. *arXiv*. [Preprint]{.pub-status}
 
 ```{=html}
-<ul class="chip-list">
-  <li><a class="chip" href="https://arxiv.org/abs/2611.14830">Pre-print</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@misc{qin2026marginalr2,&#10;  author  = {Qin, Hao and Mizuno, Ayumi and Morrison, Kyle and White, Allison K and Nakagawa, Shinichi},&#10;  title   = {A geometric perspective for marginal R2: estimation and inference in generalized linear mixed models},&#10;  howpublished = {arXiv},&#10;  year    = {2026},&#10;  url     = {https://arxiv.org/abs/2611.14830}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><a class="publication-link btn btn-outline-primary" href="https://arxiv.org/abs/2611.14830"><i class="bi bi-unlock-fill" aria-hidden="true"></i> Pre-print</a></li>
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@misc{qin2026marginalr2,&#10;  author  = {Qin, Hao and Mizuno, Ayumi and Morrison, Kyle and White, Allison K and Nakagawa, Shinichi},&#10;  title   = {A geometric perspective for marginal R2: estimation and inference in generalized linear mixed models},&#10;  howpublished = {arXiv},&#10;  year    = {2026},&#10;  url     = {https://arxiv.org/abs/2611.14830}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

@@ -1,48 +1,50 @@
 ```{=html}
 <%
-// Publications listing. Items arrive sorted newest first (see index.qmd).
-// They are grouped as: "In review & preprints" first, then one group per year.
-// Each <li> keeps Quarto's metadata attributes so the search box and the
-// category filter still work; group headings are plain list items.
+// Publications listing, laid out like jepusto.com: year in a narrow left
+// column (with the cover thumbnail, if any), then title, authors, citation and
+// small outlined link buttons. In-review/preprint items come first under their
+// own heading. Each item keeps Quarto's metadata attributes so the search box
+// and category filter work.
 const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\n/g, "&#10;");
+// Icon for each link label (Bootstrap icons, as on jepusto.com).
+const icons = { "Journal": "newspaper", "Pre-print": "unlock-fill", "Code": "code-slash", "Data": "table",
+                "Supplement": "box2", "Protocol": "file-earmark-text" };
 const pending = items.filter((i) => i.status === "in-review" || i.status === "preprint");
 const published = items.filter((i) => !(i.status === "in-review" || i.status === "preprint"));
 const groups = [];
 if (pending.length) groups.push({ label: "In review & preprints", items: pending });
-for (const item of published) {
-  const label = String(item.year);
-  let g = groups.find((x) => x.label === label);
-  if (!g) { g = { label: label, items: [] }; groups.push(g); }
-  g.items.push(item);
-}
+if (published.length) groups.push({ label: "Published", items: published });
 %>
-<nav class="year-jump" aria-label="Jump to section">
-  <% for (const group of groups) { %><a href="#pubs-<%= group.label.replace(/[^A-Za-z0-9]+/g, '-').toLowerCase() %>"><%= group.label.startsWith("In review") ? "In review" : group.label %></a><% } %>
-</nav>
-<ul class="list pub-list">
+<div class="publications">
+<ul class="list">
 <% for (const group of groups) { %>
-  <li class="pub-group" id="pubs-<%= group.label.replace(/[^A-Za-z0-9]+/g, '-').toLowerCase() %>"><h2><%= group.label %></h2></li>
+  <li class="pub-group"><h2><%= group.label %></h2></li>
   <% for (const item of group.items) { %>
-  <li class="pub-item<% if (item.image) { %> has-cover<% } %>" <%= metadataAttrs(item) %>>
-    <% if (item.image) { %><img class="pub-cover" src="<%= item.image %>" alt="<%= item['image-alt'] || '' %>" loading="lazy"><% } %>
-    <div class="pub-body">
-    <p class="pub-title listing-title"><a href="<%= item.path %>"><%= item.title %></a></p>
-    <p class="pub-authors listing-authors_text"><%= item.authors_short_html || item.authors_html %></p>
-    <p class="pub-venue"><span class="listing-venue"><%= item.venue_html %></span><% if (item.venue_html) { %>, <% } %><%= item.year %>
-      <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %><% if (item.status === "protocol") { %><span class="pub-status">Protocol</span><% } %>
-      <% if (item.status === "in-review") { %><span class="pub-status">In review</span><% } %>
-    </p>
-    <ul class="chip-list">
-      <% for (const link of (item.links || [])) { %>
-      <li><a class="chip" href="<%= link.url %>"><%= link.text %></a></li>
-      <% } %>
-      <% if (item.bibtex) { %>
-      <li><button type="button" class="chip bibtex-copy" data-bibtex="<%= esc(item.bibtex.trim()) %>"><span class="bibtex-label">BibTeX</span></button></li>
-      <% } %>
-    </ul>
+  <li class="paper" <%= metadataAttrs(item) %>>
+    <div class="metadata">
+      <p class="listing-date"><%= item.year %></p>
+      <% if (item.image) { %><img class="pub-cover" src="<%= item.image %>" alt="<%= item['image-alt'] || '' %>" loading="lazy"><% } %>
+    </div>
+    <div class="body">
+      <p class="listing-title"><a href="<%= item.path %>"><%= item.title %></a></p>
+      <p class="listing-author listing-authors_text"><%= item.authors_short_html || item.authors_html %></p>
+      <p class="citation"><span class="listing-venue"><%= item.venue_html %></span>
+        <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %>
+        <% if (item.status === "in-review") { %><span class="pub-status">In review</span><% } %>
+        <% if (item.status === "protocol") { %><span class="pub-status">Protocol</span><% } %>
+      </p>
+      <ul class="publication-links">
+        <% for (const link of (item.links || [])) { %>
+        <li><a class="publication-link btn btn-outline-primary" href="<%= link.url %>"><i class="bi bi-<%= icons[link.text] || 'link-45deg' %>" aria-hidden="true"></i> <%= link.text %></a></li>
+        <% } %>
+        <% if (item.bibtex) { %>
+        <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="<%= esc(item.bibtex.trim()) %>"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
+        <% } %>
+      </ul>
     </div>
   </li>
   <% } %>
 <% } %>
 </ul>
+</div>
 ```

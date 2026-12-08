@@ -1,11 +1,15 @@
 ---
 title: "Posts"
-page-layout: article
+author: ""   # no author line on the listing page itself (as on jepusto.com)
+# Full-width page with a coloured title banner, as on jepusto.com/posts.
+page-layout: full
+title-block-banner: true
 listing:
   contents: "*/index.qmd"
   sort: "date desc"
   type: default
-  categories: cloud       # category cloud in the margin
+  categories: cloud
+  fields: [date, title, description, categories]       # category cloud in the margin
   filter-ui: true         # search box
   sort-ui: false
   date-format: "D MMMM YYYY"

@@ -31,9 +31,9 @@ bibtex: |
 **Morrison, K.**, Ricolfi, L., Yang, Y., Mizuno, A., Pollo, P., Lagisz, M., Nakagawa, S. (2026). The impacts of organochlorine pesticides on adverse human health outcomes: A second-order synthesis of mean effects and heterogeneity. *Journal of Hazardous Materials*, 509, 141794.
 
 ```{=html}
-<ul class="chip-list">
-  <li><a class="chip" href="https://doi.org/10.1016/j.jhazmat.2026.141794">Journal</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{morrison2026ocphealth,&#10;  author  = {Morrison, K. and Ricolfi, L. and Yang, Y. and Mizuno, A. and Pollo, P. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {The impacts of organochlorine pesticides on adverse human health outcomes: A second-order synthesis of mean effects and heterogeneity},&#10;  journal = {Journal of Hazardous Materials},&#10;  year    = {2026},&#10;  volume  = {509},&#10;  pages   = {141794},&#10;  doi     = {10.1016/j.jhazmat.2026.141794}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><a class="publication-link btn btn-outline-primary" href="https://doi.org/10.1016/j.jhazmat.2026.141794"><i class="bi bi-newspaper" aria-hidden="true"></i> Journal</a></li>
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@article{morrison2026ocphealth,&#10;  author  = {Morrison, K. and Ricolfi, L. and Yang, Y. and Mizuno, A. and Pollo, P. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {The impacts of organochlorine pesticides on adverse human health outcomes: A second-order synthesis of mean effects and heterogeneity},&#10;  journal = {Journal of Hazardous Materials},&#10;  year    = {2026},&#10;  volume  = {509},&#10;  pages   = {141794},&#10;  doi     = {10.1016/j.jhazmat.2026.141794}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

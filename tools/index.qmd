@@ -8,7 +8,7 @@ listing:
     - roses.qmd
   sort: "order"
   type: custom
-  template: ../_ejs/cards.ejs
+  template: ../_ejs/featured.ejs
 ---
 
 ::: {.page-banner}

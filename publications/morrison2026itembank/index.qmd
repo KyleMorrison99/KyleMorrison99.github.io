@@ -25,8 +25,8 @@ bibtex: |
 **Morrison, K.**, Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B. (2026). An item bank of reporting items and concepts in evidence synthesis reporting guidelines. *OSF*. [Preprint]{.pub-status}
 
 ```{=html}
-<ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@misc{morrison2026itembank,&#10;  author  = {Morrison, Kyle and Ivimey-Cook, Edward and Lagisz, Malgorzata and Mizuno, Ayumi and Santana, Manuela and Santos, Eduardo and Sánchez-Tójar, Alfredo and Simpson, Zachary and Grainger, Matthew and Macura, Biljana},&#10;  title   = {An item bank of reporting items and concepts in evidence synthesis reporting guidelines},&#10;  howpublished = {OSF},&#10;  year    = {2026}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@misc{morrison2026itembank,&#10;  author  = {Morrison, Kyle and Ivimey-Cook, Edward and Lagisz, Malgorzata and Mizuno, Ayumi and Santana, Manuela and Santos, Eduardo and Sánchez-Tójar, Alfredo and Simpson, Zachary and Grainger, Matthew and Macura, Biljana},&#10;  title   = {An item bank of reporting items and concepts in evidence synthesis reporting guidelines},&#10;  howpublished = {OSF},&#10;  year    = {2026}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

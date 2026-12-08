@@ -25,8 +25,8 @@ bibtex: |
 Ricolfi, L., Yang, Y., **Morrison, K.**, Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S. (2026). Human health impacts of PFAS exposure: A second-order meta-analysis. *EarthArXiv*. [Preprint]{.pub-status}
 
 ```{=html}
-<ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@misc{ricolfi2026pfashealth,&#10;  author  = {Ricolfi, Lorenzo and Yang, Yefeng and Morrison, Kyle and Marjerrison, Niki and Wojewodzic, Marcin W and Lagisz, Malgorzata and Nakagawa, Shinichi},&#10;  title   = {Human health impacts of PFAS exposure: A second-order meta-analysis},&#10;  howpublished = {EarthArXiv},&#10;  year    = {2026}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@misc{ricolfi2026pfashealth,&#10;  author  = {Ricolfi, Lorenzo and Yang, Yefeng and Morrison, Kyle and Marjerrison, Niki and Wojewodzic, Marcin W and Lagisz, Malgorzata and Nakagawa, Shinichi},&#10;  title   = {Human health impacts of PFAS exposure: A second-order meta-analysis},&#10;  howpublished = {EarthArXiv},&#10;  year    = {2026}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

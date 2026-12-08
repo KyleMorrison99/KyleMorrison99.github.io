@@ -28,8 +28,8 @@ bibtex: |
 Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al. (2026). Mate choice copying in non-human animals: an update of two meta-analyses. *Biology Open*, 15(10), bio062878.
 
 ```{=html}
-<ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{santos2026matechoice,&#10;  author  = {Santos, Eduardo SA and Milenović, Aleksandra and Arct, Aneta and Lenz, Anna and Mizuno, Ayumi and Schneider, Cassidy and Sosiak, Christine and Lundgren, Erick and Qin, Hao and Gross, Iwo and others},&#10;  title   = {Mate choice copying in non-human animals: an update of two meta-analyses},&#10;  journal = {Biology Open},&#10;  year    = {2026},&#10;  volume  = {15},&#10;  number  = {10},&#10;  pages   = {bio062878}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@article{santos2026matechoice,&#10;  author  = {Santos, Eduardo SA and Milenović, Aleksandra and Arct, Aneta and Lenz, Anna and Mizuno, Ayumi and Schneider, Cassidy and Sosiak, Christine and Lundgren, Erick and Qin, Hao and Gross, Iwo and others},&#10;  title   = {Mate choice copying in non-human animals: an update of two meta-analyses},&#10;  journal = {Biology Open},&#10;  year    = {2026},&#10;  volume  = {15},&#10;  number  = {10},&#10;  pages   = {bio062878}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

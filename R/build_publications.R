@@ -305,14 +305,19 @@ write_publication <- function(p) {
     "protocol"  = " [Protocol]{.pub-status}",
     "")
 
+  # Small outlined buttons with Bootstrap icons, matching the listing template.
+  icon_for <- c(Journal = "newspaper", "Pre-print" = "unlock-fill", Code = "code-slash",
+                Data = "table", Supplement = "box2", Protocol = "file-earmark-text")
+  btn <- "publication-link btn btn-outline-primary"
   chip_html <- c(
     "```{=html}",
-    "<ul class=\"chip-list\">",
+    "<ul class=\"publication-links\">",
     map2_chr(chips$text, chips$url, \(t, u) str_c(
-      "  <li><a class=\"chip\" href=\"", html_escape(u), "\">", html_escape(t), "</a></li>")),
-    str_c("  <li><button type=\"button\" class=\"chip bibtex-copy\" data-bibtex=\"",
+      "  <li><a class=\"", btn, "\" href=\"", html_escape(u), "\"><i class=\"bi bi-",
+      coalesce(icon_for[t], "link-45deg"), "\" aria-hidden=\"true\"></i> ", html_escape(t), "</a></li>")),
+    str_c("  <li><button type=\"button\" class=\"", btn, " bibtex-copy\" data-bibtex=\"",
           str_replace_all(html_escape(p$raw), "\n", "&#10;"),
-          "\"><span class=\"bibtex-label\">BibTeX</span></button></li>"),
+          "\"><i class=\"bi bi-quote\" aria-hidden=\"true\"></i> <span class=\"bibtex-label\">BibTeX</span></button></li>"),
     "</ul>",
     "```"
   )

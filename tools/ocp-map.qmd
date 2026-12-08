@@ -8,14 +8,19 @@ order: 2
 #   image: /images/your-image.jpg
 #   image-alt: "Describe the image"
 icon: map
+# Buttons shown on the home page and Tools list (an About button is added automatically).
+links:
+  - text: Journal
+    url: https://doi.org/10.1038/s41893-025-01634-5
+    icon: newspaper
 page-layout: article
 toc: true
 ---
 
 ```{=html}
-<ul class="chip-list">
-  <li><a class="chip" href="https://doi.org/10.1038/s41893-025-01634-5">Journal</a></li>
-  <li><a class="chip" href="../publications/morrison2025ocpmap/index.html">Citation &amp; BibTeX</a></li>
+<ul class="publication-links">
+  <li><a class="publication-link btn btn-outline-primary" href="https://doi.org/10.1038/s41893-025-01634-5"><i class="bi bi-newspaper" aria-hidden="true"></i> Journal</a></li>
+  <li><a class="publication-link btn btn-outline-primary" href="../publications/morrison2025ocpmap/index.html"><i class="bi bi-quote" aria-hidden="true"></i> Citation &amp; BibTeX</a></li>
 </ul>
 ```
 

@@ -1,22 +1,24 @@
 /*-- scss:defaults --*/
 // =============================================================================
 // Kyle Morrison — site theme (light-mode values; dark overrides live in
-// custom-dark.scss). Green and white only: white pages, dark green text and
-// navbar, green accent, pale green bands (sits comfortably next to cossee.org).
+// custom-dark.scss). Layout and typography follow jepusto.com (Quarto +
+// sandstone, Roboto, plain white page, primary-coloured navbar); the palette
+// is green and white so it sits next to cossee.org.
 // Contrast ratios (WCAG AA needs 4.5:1 for text) are noted beside each colour.
 // =============================================================================
 
 // --- Palette (change colours here) ------------------------------------------
 $km-bg:        #FFFFFF !default;  // page background
-$km-band:      #EEF5F0 !default;  // section bands and footer (pale green tint)
-$km-text:      #203127 !default;  // body text       13.7:1 on bg, 12.4:1 on band
-$km-accent:    #3E7A4F !default;  // links, chips    5.1:1 on bg,  4.6:1 on band
-$km-on-accent: #FFFFFF !default;  // text on filled chip/button    5.1:1
-$km-muted:     #5A6B60 !default;  // dates, meta     5.7:1 on bg,  5.1:1 on band
-$km-nav-active: #FFFFFF !default; // active nav underline (white on the green navbar, 13.7:1)
-$km-nav-bg:    #203127 !default;  // navbar background (white text = 13.7:1)
+$km-band:      #EEF5F0 !default;  // light tint: TODO boxes, fact tiles, footer
+$km-text:      #203127 !default;  // body text          13.7:1 on bg
+$km-accent:    #3E7A4F !default;  // links, buttons     5.1:1 on bg, 4.6:1 on tint
+$km-on-accent: #FFFFFF !default;  // text on a filled button        5.1:1
+$km-muted:     #5A6B60 !default;  // dates, authors, meta 5.7:1 on bg
+$km-nav-bg:    #2F6B41 !default;  // navbar (white text 6.4:1), like jepusto's
+                                  // primary-coloured navbar
+$km-nav-active: #FFFFFF !default; // active nav underline
 $km-border:    #D5E0D8 !default;
-$km-icon-from: #3E7A4F !default;  // start of the card icon-header gradient
+$km-icon-from: #3E7A4F !default;  // thumbnail tile for tools without an image
 
 // --- Map the palette onto Bootstrap / Quarto variables -----------------------
 $body-bg:      $km-bg;
@@ -26,30 +28,35 @@ $primary:      $km-accent;
 $navbar-bg:    $km-nav-bg;
 $navbar-fg:    #FFFFFF;
 $navbar-hl:    #FFFFFF;
-$footer-bg:    $km-band;
-$footer-fg:    $km-text;
+$footer-bg:    $km-bg;
+$footer-fg:    $km-muted;
+$title-banner-bg:    $km-nav-bg;   // posts page title banner
+$title-banner-color: #FFFFFF;
 
-// --- Type ---------------------------------------------------------------------
+// --- Type: Roboto throughout, as on jepusto.com -------------------------------
 $font-family-sans-serif: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-$headings-font-family:   "Poppins", "Roboto", system-ui, sans-serif;
-$headings-font-weight:   600;
-$font-size-root:         17.5px;
-$line-height-base:       1.7;
+$headings-font-family:   "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+$headings-font-weight:   500;
+$font-size-root:         17px;
+$line-height-base:       1.6;
 
 /*-- scss:rules --*/
 
-// Expose the palette as CSS variables so hand-written HTML can use it too.
-:root {
-  --km-bg: #{$km-bg};
-  --km-band: #{$km-band};
-  --km-text: #{$km-text};
-  --km-accent: #{$km-accent};
-  --km-muted: #{$km-muted};
-}
-
 body { color: $km-text; background-color: $km-bg; }
 h1, h2, h3, h4, .title { color: $km-text; }
-main a { text-decoration: underline; text-underline-offset: 0.15em; }
+
+// Links: no underline in navigation, listings and buttons (jepusto style).
+// In running text a light underline is kept so links are not marked by colour
+// alone (WCAG 1.4.1); it darkens on hover.
+a { text-decoration: none; }
+main p a, main li > a:not(.btn), main td a {
+  text-decoration: underline;
+  text-decoration-color: rgba($km-accent, 0.35);
+  text-underline-offset: 0.18em;
+}
+main p a:hover, main li > a:not(.btn):hover { text-decoration-color: $km-accent; }
+.publications .listing-title a, .talks .listing-title a, .software .title a,
+.quarto-listing a, .publication-links a, h4 a { text-decoration: none !important; }
 
 // Visible keyboard focus everywhere (accessibility).
 a:focus-visible, button:focus-visible, .btn:focus-visible,
@@ -57,26 +64,27 @@ input:focus-visible, .nav-link:focus-visible {
   outline: 3px solid $km-accent;
   outline-offset: 2px;
 }
-// On the dark green navbar the focus ring is white instead.
 .navbar a:focus-visible, .navbar button:focus-visible { outline-color: #FFFFFF; }
 
-// --- Navbar: uppercase links, white underline + bold on the active page -------
+// --- Navbar (jepusto: bold title, wide container, uppercase links) -------------
+.navbar > .container-xxl, .navbar > .container-xl, .navbar > .container-lg,
+.navbar > .container-md, .navbar > .container-sm, .navbar > .container, .navbar > .container-fluid {
+  max-width: 1500px;
+  margin: 0 auto;
+}
 .navbar {
-  .navbar-brand { font-family: $headings-font-family; font-weight: 600; }
+  .navbar-title { font-weight: bold; }
   .nav-link {
     text-transform: uppercase;
-    letter-spacing: 0.06em;
-    font-size: 0.82rem;
-    border-bottom: 3px solid transparent;
+    letter-spacing: 0.04em;
+    font-size: 0.8rem;
+    border-bottom: 2px solid transparent;
   }
   .nav-link:hover { border-bottom-color: rgba(255, 255, 255, 0.6); }
-  // Active page is marked by weight as well as colour.
+  // Active page is marked by weight as well as the underline.
   .nav-link.active { font-weight: 700; border-bottom-color: $km-nav-active; }
 }
-// In the collapsed (hamburger) menu, don't stretch underlines full width.
-@media (max-width: 991.98px) {
-  .navbar .nav-link { display: inline-block; }
-}
+@media (max-width: 991.98px) { .navbar .nav-link { display: inline-block; } }
 
 // --- Visible placeholder marker: [TODO ...]{.todo} ----------------------------
 .todo {
@@ -90,211 +98,140 @@ input:focus-visible, .nav-link:focus-visible {
   font-weight: 500;
 }
 
-// --- Section bands (full-width off-white strips on the home page) -------------
-// Inside a band the heading sits at the top, so drop its extra top margin.
-.band .section-head { margin-top: 0; }
-.band {
-  background: $km-band;
-  padding: 2rem 1.25rem;
-  margin: 2.5rem 0;
-  border-radius: 8px;
+// --- Small outlined link buttons (jepusto's publication links) -----------------
+ul.publication-links {
+  list-style: none;
+  display: flex; flex-wrap: wrap; gap: 0.3rem;
+  padding: 0; margin: 0.35rem 0 0;
 }
-.section-head {
-  display: flex; justify-content: space-between; align-items: baseline;
-  flex-wrap: wrap; gap: 0.5rem; margin: 2.5rem 0 1rem;
-  h2 { margin: 0; border: 0; padding: 0; }
-}
-
-// --- Buttons / link chips (jepusto style: small, uppercase, outlined) ---------
-.chip-list { list-style: none; padding: 0; margin: 0.4rem 0 0.8rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.chip,
-main a.chip {
-  display: inline-block;
-  padding: 0.15rem 0.6rem;
-  border: 1.5px solid $km-accent;
-  border-radius: 4px;
-  background: transparent;
-  color: $km-accent;
-  font-size: 0.72rem;
+.publication-link.btn {
+  white-space: nowrap;
+  padding: 0.05em 0.55em;
+  font-size: 0.68rem;
   font-weight: 500;
-  line-height: 1.6;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
-  text-decoration: none;
-  cursor: pointer;
-  &:hover, &:focus-visible { background: $km-accent; color: $km-on-accent; }
+  border-width: 1px;
+  border-radius: 3px;
+  i { margin-right: 0.15em; }
 }
 .btn-outline-primary { --bs-btn-hover-color: #{$km-on-accent}; --bs-btn-active-color: #{$km-on-accent}; }
-main a.btn { text-decoration: none; }
 
-// --- Publication / presentation lists -----------------------------------------
-.pub-list, .talk-list { list-style: none; padding: 0; margin: 0; }
-.pub-group h2 { margin-top: 2.2rem; font-size: 1.35rem; border-bottom: 2px solid $km-border; padding-bottom: 0.3rem; }
-.pub-item, .talk-item {
-  padding: 0.9rem 0;
-  border-bottom: 1px solid $km-border;
-  p { margin: 0; }
-  .pub-title { font-weight: 500; font-size: 1.05rem; line-height: 1.4; }
-  .pub-authors { font-size: 0.92rem; }
-  .pub-venue, .talk-event { font-size: 0.92rem; color: $km-muted; }
-  .talk-date { font-size: 0.85rem; color: $km-muted; letter-spacing: 0.04em; }
-}
+// Small grey status label: Preprint, In review, Protocol, In progress …
 .pub-status {
-  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;
-  border: 1px solid $km-muted; color: $km-muted; border-radius: 4px; padding: 0 0.4em; margin-left: 0.3em;
+  display: inline-block; margin-left: 0.3em; padding: 0 0.4em;
+  font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.5;
+  border: 1px solid $km-muted; color: $km-muted; border-radius: 3px; vertical-align: 0.1em;
 }
-// BibTeX block on a publication's own page
+
+// --- Publications, presentations and the research page (jepusto layout) --------
+// A narrow date column on the left, the entry on the right.
+.publications ul.list, .talks ul.list { list-style: none; padding: 0; margin: 0; }
+.publications .paper, .talks .talk-entry {
+  display: flex;
+  flex-direction: row;
+  column-gap: 1.2em;
+  line-height: 1.35;
+  margin-bottom: 1.5em;
+
+  p { margin: 0; }
+  .metadata { flex: 0 0 4.5rem; text-align: right; }
+  .body { flex: 1 1 auto; min-width: 0; }
+  .listing-date { font-weight: 300; font-size: 0.85em; color: $km-muted; }
+  .listing-title { font-weight: 500; font-size: 1em; line-height: 1.3; margin-bottom: 0.2em; }
+  .listing-author, .citation, .listing-event { font-weight: 300; font-size: 0.85em; margin-bottom: 0.15em; }
+  .listing-author strong { font-weight: 700; }
+  .citation, .listing-event { color: $km-muted; }
+}
+@media (max-width: 575.98px) {
+  .publications .paper .metadata, .talks .talk-entry .metadata { flex-basis: 3rem; }
+}
+.pub-group { margin: 0; }
+.pub-group h2 { margin: 1.6rem 0 1rem; font-size: 1.3rem; }
+.publications .pub-cover { display: block; width: 100%; max-width: 64px; margin: 0.4rem 0 0 auto; border: 1px solid $km-border; border-radius: 2px; }
+.author-count { color: $km-muted; white-space: nowrap; }
+
+// Cover on a publication's own page
+.pub-cover-large { float: right; width: 170px; max-width: 38%; margin: 0 0 1rem 1.25rem; border: 1px solid $km-border; border-radius: 3px; }
 .bibtex-block pre, .bibtex-block pre code { white-space: pre-wrap !important; word-break: break-word; font-size: 0.8rem; }
 
-// --- Cards (featured work, news): image on top, date, title, Read more → ------
-.km-cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);   // 3 per row on desktop
-  gap: 1.5rem;
-  list-style: none; padding: 0; margin: 0;
-}
-@media (max-width: 767.98px) { .km-cards { grid-template-columns: 1fr; } } // 1 on mobile
-.km-card {
-  display: flex; flex-direction: column;
-  background: $km-bg;
-  border: 1px solid $km-border;
-  border-radius: 8px;
-  overflow: hidden;
-  img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
-  .km-card-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; flex: 1; }
-  .km-card-date { font-size: 0.8rem; color: $km-muted; letter-spacing: 0.04em; margin: 0 0 0.2rem; }
-  .km-card-title { font-family: $headings-font-family; font-weight: 600; font-size: 1.05rem; line-height: 1.35; margin: 0 0 0.4rem; }
-  .km-card-text { font-size: 0.92rem; margin: 0 0 0.8rem; }
-  .km-card-more { margin-top: auto; font-weight: 500; }
+// --- Featured work / tools (jepusto's Software page) ----------------------------
+.software .package {
+  display: flex; column-gap: 1.2em; align-items: flex-start;
+  line-height: 1.35; margin-bottom: 1.6em;
+  p { margin: 0; }
+  .thumb { flex: 0 0 auto; }
+  .thumb img, .thumb-icon { width: 84px; height: 84px; border-radius: 6px; object-fit: cover; display: block; }
+  .thumb-icon {
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, $km-icon-from, $km-nav-bg); color: #FFFFFF; font-size: 2.1rem;
+  }
+  .body { flex: 1 1 auto; min-width: 0; }
+  .title { font-weight: 500; font-size: 1.15em; margin-bottom: 0.15em; }
+  .subtitle { font-weight: 300; font-size: 0.95em; color: $km-text; margin-bottom: 0.2em; }
 }
 
-// --- Banner image (Research and Tools pages only) -----------------------------
-.page-banner {
-  margin: 0 0 2rem;
-  img { width: 100%; height: clamp(120px, 20vw, 240px); object-fit: cover; border-radius: 8px; display: block; }
+// --- Default Quarto listings (posts, news) ----------------------------------------
+div.quarto-post {
+  .body { flex-basis: 80%; }
+  .metadata { flex-basis: 20%; }
+  .listing-author, .listing-date { font-size: 0.85em; text-align: right; color: $km-muted; }
+  .listing-description { font-size: 0.9em; }
 }
-
-// --- Home page "about" block ---------------------------------------------------
-.quarto-about-trestles {
-  .about-entity .about-image { border: 4px solid $km-band; }
-  .about-link { color: $km-accent; border-color: $km-accent; text-decoration: none; }
-  .about-link:hover { background: $km-accent; color: $km-on-accent; }
-  .about-contents h2 { border: 0; }
-}
-.subtitle-line { color: $km-muted; font-size: 1.05rem; margin-top: -0.4rem; }
-.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-@media (max-width: 575.98px) { .two-col { grid-template-columns: 1fr; } }
-.two-col h3 { margin-top: 0.5rem; font-size: 1.1rem; }
-.two-col ul { padding-left: 1.1rem; }
-.edu-meta { display: block; color: $km-muted; font-size: 0.9rem; }
-
-// Default Quarto listings: keep meta text readable in both modes.
-.quarto-listing .listing-date, .quarto-listing .listing-author,
-.quarto-post .metadata, div.quarto-post .listing-description { color: $km-muted; }
 .quarto-listing-category .category, .listing-categories .listing-category {
   color: $km-accent; border-color: $km-accent;
 }
-.nav-footer { border-top: 1px solid $km-border; }
 
-// --- Optional cover thumbnails on publications (set `cover` in the links CSV) --
-.pub-item.has-cover { display: flex; gap: 1rem; align-items: flex-start; }
-.pub-item .pub-body { flex: 1; min-width: 0; }
-.pub-cover { width: 84px; height: auto; border: 1px solid $km-border; border-radius: 4px; flex-shrink: 0; }
-@media (max-width: 575.98px) { .pub-cover { width: 60px; } }
-.pub-cover-large { float: right; width: 180px; max-width: 40%; margin: 0 0 1rem 1.25rem; border: 1px solid $km-border; border-radius: 4px; }
+// --- Home page ----------------------------------------------------------------------
+.quarto-about-trestles {
+  .about-entity .about-image { border: 0; }
+  // Icon-only link buttons, as on jepusto.com. The text stays for screen readers.
+  .about-links { gap: 0.25rem; }
+  .about-link { color: $km-accent; border: 0; font-size: 1.35rem; padding: 0.1rem 0.4rem; }
+  .about-link:hover { color: $km-nav-bg; background: transparent; }
+  .about-link-text {
+    position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+  .about-contents h2 { border: 0; font-size: 1.35rem; margin-top: 1rem; }
+  .about-entity .subtitle { color: $km-muted; text-wrap: balance; }
+}
+.edu-meta { color: $km-muted; }
+#quarto-content main h1:not(.title) { font-size: 1.7rem; margin-top: 2.5rem; border-bottom: 0; }
+#quarto-content main h4 { font-size: 1rem; margin: 0.5rem 0 1.5rem; }
 
+// --- Banner image (Research and Tools pages only) ------------------------------------
+.page-banner {
+  margin: 0 0 2rem;
+  img { width: 100%; height: clamp(120px, 20vw, 240px); object-fit: cover; border-radius: 4px; display: block; }
+}
 
-// =============================================================================
-// Visual refinements (round 2)
-// =============================================================================
-
-// Lighter section rules under h2, and a little more air above them.
-main h2 { border-bottom-color: $km-border; }
-main h2:not(:first-child) { margin-top: 2.2rem; }
-
-// Title block: duplicated descriptions hidden on tool and publication pages
-// (the description is still used by cards, listings and RSS).
+// --- Title block: duplicated descriptions hidden on tool and publication pages ------
 .tool-page #title-block-header .description,
 .pub-page #title-block-header .description { display: none; }
 #title-block-header .subtitle { color: $km-muted; font-size: 1.15rem; text-wrap: balance; }
-#title-block-header { margin-bottom: 1.5rem; }
-.chip-list + h2, .fact-tiles + h2 { margin-top: 1.8rem; }
+main h2 { border-bottom-color: $km-border; }
 
-// --- Home: about block ---------------------------------------------------------
-.quarto-about-trestles {
-  .about-entity .quarto-title .subtitle, .about-entity .subtitle { text-wrap: balance; }
-  .about-entity .about-links { gap: 0.4rem; }
-}
-.edu-list ul { list-style: none; padding-left: 0; }
-.edu-list li { margin-bottom: 0.7rem; line-height: 1.45; padding-left: 0.85rem; border-left: 3px solid $km-accent; }
-.edu-meta { display: block; color: $km-muted; font-size: 0.88rem; margin-top: 0.15rem; }
-
-// Pill tags (interests, reviewed journals, post categories)
-.tag-list ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.tag-list li, .tag {
-  display: inline-block; padding: 0.15rem 0.75rem; border-radius: 999px;
-  background: $km-band; border: 1px solid $km-border; color: $km-text; font-size: 0.9rem; line-height: 1.6;
-}
-.tag { font-size: 0.75rem; padding: 0.05rem 0.55rem; margin-right: 0.3rem; }
-
-// --- Cards: icon headers and text-only cards --------------------------------------
-.km-card-icon {
-  display: flex; align-items: center; justify-content: center;
-  height: 112px; background: linear-gradient(135deg, $km-icon-from, $km-nav-bg);
-  i { font-size: 2.4rem; color: #FFFFFF; width: 72px; height: 72px; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.14);
-      border: 2px solid rgba(255,255,255,0.45); }
-}
-.km-card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
-.km-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(32, 49, 39, 0.12); }
-@media (prefers-reduced-motion: reduce) { .km-card, .km-card:hover { transition: none; transform: none; } }
-.km-card .km-card-title a { color: $km-text; text-decoration: none; }
-.km-card .km-card-title a:hover { color: $km-accent; text-decoration: underline; }
-.km-card-text-only { border-top: 4px solid $km-accent; }
-.km-card .km-card-status {
-  display: inline-block; align-self: flex-start; margin: 0 0 0.4rem; padding: 0 0.5rem;
-  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;
-  border: 1px solid $km-muted; color: $km-muted; border-radius: 4px;
-}
-
-// --- Home: recent posts --------------------------------------------------------
-.post-list { list-style: none; padding: 0; margin: 0; }
-.post-list li { padding: 0.8rem 0; border-bottom: 1px solid $km-border; }
-.post-list p { margin: 0; }
-.post-list .post-date { font-size: 0.82rem; color: $km-muted; }
-.post-list .post-title { font-family: $headings-font-family; font-weight: 600; font-size: 1.1rem; }
-.post-list .post-title a { text-decoration: none; }
-.post-list .post-desc { font-size: 0.95rem; }
-.post-list .post-cats { margin-top: 0.3rem; }
-
-// --- Publications & presentations: jump list, badges, short author lists ---------
-.year-jump { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.5rem 0 0.5rem; }
-.year-jump a {
-  padding: 0.1rem 0.6rem; border-radius: 999px; border: 1px solid $km-border;
-  font-size: 0.85rem; text-decoration: none; color: $km-accent; background: $km-bg;
-}
-.year-jump a:hover { background: $km-accent; color: $km-on-accent; border-color: $km-accent; }
-.pub-group { scroll-margin-top: 5rem; }
-.author-count { color: $km-muted; font-size: 0.85em; white-space: nowrap; }
-.talk-item .talk-meta { margin-bottom: 0.2rem; }
-.kind-badge {
-  display: inline-block; padding: 0 0.5rem; border-radius: 4px; font-size: 0.72rem;
-  text-transform: uppercase; letter-spacing: 0.08em; background: $km-band; color: $km-text; border: 1px solid $km-border;
-}
-.talk-event i { color: $km-accent; }
-
-// --- MATES key facts ---------------------------------------------------------------
+// --- MATES key facts -----------------------------------------------------------------
 .fact-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0 2rem; }
 @media (max-width: 575.98px) { .fact-tiles { grid-template-columns: 1fr; } }
-.fact { background: $km-band; border-radius: 8px; padding: 1rem 1.1rem; border-left: 4px solid $km-accent; }
+.fact { background: $km-band; border-radius: 6px; padding: 0.9rem 1rem; border-left: 4px solid $km-accent; }
 .fact p { margin: 0; }
-.fact-num { display: block; font-family: $headings-font-family; font-weight: 600; font-size: 1.9rem; line-height: 1.2; color: $km-accent; }
+.fact-num { display: block; font-weight: 500; font-size: 1.8rem; line-height: 1.2; color: $km-accent; }
 .fact-label { display: block; font-size: 0.9rem; color: $km-text; }
 
-// --- Service: dated lists ---------------------------------------------------------
-.dated-list ul { list-style: none; padding-left: 0; }
+// --- Service page ------------------------------------------------------------------
+.tag-list ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.tag-list li {
+  display: inline-block; padding: 0.1rem 0.7rem; border-radius: 999px;
+  border: 1px solid $km-border; color: $km-text; font-size: 0.9rem; line-height: 1.6;
+}
 // Year sits in a fixed left gutter; everything else (including TODO markers) flows in the text column.
-.dated-list li { position: relative; padding: 0.35rem 0 0.35rem 4.2rem; border-bottom: 1px solid $km-border; }
-.dated-list .yr { position: absolute; left: 0; top: 0.45rem; color: $km-muted; font-variant-numeric: tabular-nums; font-size: 0.92rem; }
+.dated-list ul { list-style: none; padding-left: 0; }
+.dated-list li { position: relative; padding: 0.3rem 0 0.3rem 4.2rem; }
+.dated-list .yr { position: absolute; left: 0; top: 0.4rem; color: $km-muted; font-variant-numeric: tabular-nums; font-size: 0.92rem; }
 
 .nowrap { white-space: nowrap; }
+.nav-footer { border-top: 1px solid $km-border; }
+// Footer links: underlined so they stand out from the footer text.
+.nav-footer a { text-decoration: underline; text-decoration-color: rgba($km-accent, 0.4); text-underline-offset: 0.18em; color: $km-accent; }

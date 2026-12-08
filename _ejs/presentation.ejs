@@ -1,35 +1,28 @@
 ```{=html}
 <%
-// Presentations, grouped by year (newest first) with a jump list at the top.
+// Presentations, laid out like jepusto.com: date on the left, then title,
+// "event | location", and small outlined link buttons (Slides, Video, Poster).
 // `date_display` (e.g. "2025") is shown when only the year is known.
-const groups = [];
-for (const talk of items) {
-  const y = String(talk.date_display || talk.date).slice(-4);
-  let g = groups.find((x) => x.year === y);
-  if (!g) { g = { year: y, items: [] }; groups.push(g); }
-  g.items.push(talk);
-}
+const icons = { "Slides": "easel", "Video": "youtube", "Poster": "file-earmark-image", "Pre-print": "unlock-fill" };
 %>
-<nav class="year-jump" aria-label="Jump to year">
-  <% for (const g of groups) { %><a href="#talks-<%= g.year %>"><%= g.year %></a><% } %>
-</nav>
-<ul class="list talk-list">
-<% for (const g of groups) { %>
-  <li class="pub-group" id="talks-<%= g.year %>"><h2><%= g.year %></h2></li>
-  <% for (const talk of g.items) { %>
-  <li class="talk-item" <%= metadataAttrs(talk) %>>
-    <p class="talk-meta"><% if (talk.kind) { %><span class="kind-badge"><%= talk.kind %></span><% } %></p>
-    <p class="pub-title listing-title"><%= talk.title %></p>
-    <p class="talk-event listing-event"><i class="bi bi-geo-alt" aria-hidden="true"></i> <%= talk.event %><% if (talk.location) { %> | <%= talk.location %><% } %></p>
-    <% if (talk.links) { %>
-    <ul class="chip-list">
-      <% for (const link of talk.links) { %>
-      <li><a class="chip" href="<%= link.url %>"><%= link.text %></a></li>
+<div class="talks">
+<ul class="list">
+<% for (const talk of items) { %>
+  <li class="talk-entry" <%= metadataAttrs(talk) %>>
+    <div class="metadata"><p class="listing-date"><%= talk.date_display || talk.date %></p></div>
+    <div class="body">
+      <p class="listing-title"><%= talk.title %></p>
+      <p class="listing-event"><%= talk.event %><% if (talk.location) { %> | <%= talk.location %><% } %><% if (talk.kind && talk.kind !== "Talk") { %> <span class="pub-status"><%= talk.kind %></span><% } %></p>
+      <% if (talk.links) { %>
+      <ul class="publication-links">
+        <% for (const link of talk.links) { %>
+        <li><a class="publication-link btn btn-outline-primary" href="<%= link.url %>"><i class="bi bi-<%= icons[link.text] || 'link-45deg' %>" aria-hidden="true"></i> <%= link.text %></a></li>
+        <% } %>
+      </ul>
       <% } %>
-    </ul>
-    <% } %>
+    </div>
   </li>
-  <% } %>
 <% } %>
 </ul>
+</div>
 ```

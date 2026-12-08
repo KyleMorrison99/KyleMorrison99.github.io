@@ -31,9 +31,9 @@ bibtex: |
 Pollo, P., Martinig, A., Mizuno, A., **Morrison, K.**, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). Harnessing meta-analyses' insights in ecology and evolution research. *Royal Society Open Science*, 12(10), 250759.
 
 ```{=html}
-<ul class="chip-list">
-  <li><a class="chip" href="https://doi.org/10.32942/X2PW5P">Pre-print</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{pollo2025harnessing,&#10;  author  = {Pollo, P. and Martinig, A. and Mizuno, A. and Morrison, K. and Pottier, P. and Ricolfi, L. and Tam, J. and Williams, C. and Yang, Y. and Drobniak, S. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {Harnessing meta-analyses' insights in ecology and evolution research},&#10;  journal = {Royal Society Open Science},&#10;  year    = {2025},&#10;  volume  = {12},&#10;  number  = {10},&#10;  pages   = {250759}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><a class="publication-link btn btn-outline-primary" href="https://doi.org/10.32942/X2PW5P"><i class="bi bi-unlock-fill" aria-hidden="true"></i> Pre-print</a></li>
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@article{pollo2025harnessing,&#10;  author  = {Pollo, P. and Martinig, A. and Mizuno, A. and Morrison, K. and Pottier, P. and Ricolfi, L. and Tam, J. and Williams, C. and Yang, Y. and Drobniak, S. and Lagisz, M. and Nakagawa, S.},&#10;  title   = {Harnessing meta-analyses' insights in ecology and evolution research},&#10;  journal = {Royal Society Open Science},&#10;  year    = {2025},&#10;  volume  = {12},&#10;  number  = {10},&#10;  pages   = {250759}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

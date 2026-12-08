@@ -31,9 +31,9 @@ bibtex: |
 Nakagawa, S., Mizuno, A., **Morrison, K.**, Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y. (2025). Location-scale meta-analysis and meta-regression as a tool to capture large-scale changes in biological and methodological heterogeneity: A spotlight on heteroscedasticity. *Global Change Biology*, 31(5), e70204.
 
 ```{=html}
-<ul class="chip-list">
-  <li><a class="chip" href="https://doi.org/10.32942/X2263F">Pre-print</a></li>
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@article{nakagawa2025locationscale,&#10;  author  = {Nakagawa, Shinichi and Mizuno, Ayumi and Morrison, Kyle and Ricolfi, Lorenzo and Williams, Coralie and Drobniak, Szymon M and Lagisz, Malgorzata and Yang, Yefeng},&#10;  title   = {Location-scale meta-analysis and meta-regression as a tool to capture large-scale changes in biological and methodological heterogeneity: A spotlight on heteroscedasticity},&#10;  journal = {Global Change Biology},&#10;  year    = {2025},&#10;  volume  = {31},&#10;  number  = {5},&#10;  pages   = {e70204}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><a class="publication-link btn btn-outline-primary" href="https://doi.org/10.32942/X2263F"><i class="bi bi-unlock-fill" aria-hidden="true"></i> Pre-print</a></li>
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@article{nakagawa2025locationscale,&#10;  author  = {Nakagawa, Shinichi and Mizuno, Ayumi and Morrison, Kyle and Ricolfi, Lorenzo and Williams, Coralie and Drobniak, Szymon M and Lagisz, Malgorzata and Yang, Yefeng},&#10;  title   = {Location-scale meta-analysis and meta-regression as a tool to capture large-scale changes in biological and methodological heterogeneity: A spotlight on heteroscedasticity},&#10;  journal = {Global Change Biology},&#10;  year    = {2025},&#10;  volume  = {31},&#10;  number  = {5},&#10;  pages   = {e70204}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

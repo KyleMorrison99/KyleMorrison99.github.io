@@ -73,14 +73,15 @@ website:
 
 format:
   html:
-    # Light = cosmo, dark = darkly; both are re-coloured by styles/custom.scss.
+    # Light = sandstone (as on jepusto.com), dark = darkly; both are re-coloured
+    # by styles/custom.scss.
     # custom-dark.scss only overrides the colour variables for dark mode.
     theme:
-      light: [cosmo, styles/custom.scss]
+      light: [sandstone, styles/custom.scss]
       dark: [darkly, styles/custom.scss, styles/custom-dark.scss]
     toc: false
     smooth-scroll: true
     link-external-newwindow: false
-    # Fonts (Roboto body, Poppins headings) and the BibTeX copy-button script.
+    # Font (Roboto) and the BibTeX copy-button script.
     include-in-header: scripts/fonts.html
     include-after-body: scripts/bibtex-copy.html

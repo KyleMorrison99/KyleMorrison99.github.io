@@ -25,8 +25,8 @@ bibtex: |
 **Morrison, K.**, Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S. (2026). Integrating primary and meta-analytic effect size estimates on the effects of PFAS and organochlorine pesticides on human health outcomes. *EcoEvoRxiv*. [Preprint]{.pub-status}
 
 ```{=html}
-<ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@misc{morrison2026integrating,&#10;  author  = {Morrison, Kyle and Ricolfi, Lorenzo and Gross, Iwo and Mizuno, Ayumi and Pollo, Pietro and Purgar, Marija and Lagisz, Malgorzata and Nakagawa, Shinichi},&#10;  title   = {Integrating primary and meta-analytic effect size estimates on the effects of PFAS and organochlorine pesticides on human health outcomes},&#10;  howpublished = {EcoEvoRxiv},&#10;  year    = {2026}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@misc{morrison2026integrating,&#10;  author  = {Morrison, Kyle and Ricolfi, Lorenzo and Gross, Iwo and Mizuno, Ayumi and Pollo, Pietro and Purgar, Marija and Lagisz, Malgorzata and Nakagawa, Shinichi},&#10;  title   = {Integrating primary and meta-analytic effect size estimates on the effects of PFAS and organochlorine pesticides on human health outcomes},&#10;  howpublished = {EcoEvoRxiv},&#10;  year    = {2026}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

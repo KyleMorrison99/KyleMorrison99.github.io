@@ -9,7 +9,7 @@ toc: false
 about:
   id: about
   template: trestles
-  image-shape: round
+  image-shape: rounded
   links:
     - icon: envelope
       text: Email
@@ -37,7 +37,8 @@ about:
     #   text: LinkedIn
     #   href: https://www.linkedin.com/in/HANDLE
 listing:
-  # Featured work: the three tool pages, in the order set by `order:` in each.
+  # Featured work: the three tool pages (order set by `order:` in each),
+  # shown like the Software page on jepusto.com.
   - id: featured-work
     contents:
       - tools/mates.qmd
@@ -45,7 +46,7 @@ listing:
       - tools/roses.qmd
     sort: "order"
     type: custom
-    template: _ejs/cards.ejs
+    template: _ejs/featured.ejs
   # Latest three news items.
   - id: recent-news
     contents:
@@ -53,17 +54,16 @@ listing:
       - "!news/index.qmd"   # don't list the News page itself
     sort: ["date desc", "title"]
     max-items: 3
-    type: custom
-    template: _ejs/cards.ejs
-    template-params:
-      show_date: true
-  # Latest three posts.
+    type: default
+    fields: [date, title, description]
+    date-format: "YYYY"   # TODO KYLE: "D MMMM YYYY" once news items have real dates
+  # Latest posts (as on jepusto.com).
   - id: recent-posts
     contents: "posts/*/index.qmd"
     sort: "date desc"
-    max-items: 3
-    type: custom
-    template: _ejs/post-list.ejs
+    max-items: 5
+    type: default
+    fields: [date, title, description, categories]
     date-format: "D MMMM YYYY"
 ---
 
@@ -77,26 +77,21 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 
 [TODO: draft bio — please review and rewrite]{.todo}
 
-::: {.two-col}
-::: {}
-### Education
+:::: {.grid}
 
-::: {.edu-list}
-- **PhD, Environmental Sciences**
-  [University of Alberta, Canada · [2025–present]{.nowrap}]{.edu-meta}
-- **PhD, Environmental Sciences**
-  [UNSW Sydney, Australia · [2022–2025]{.nowrap} (continued at Alberta)]{.edu-meta}
-- **MSc, Zoology** (First Class)
-  [Queen's University Belfast, UK · [2017–2021]{.nowrap}]{.edu-meta}
-:::
+::: {.g-col-12 .g-col-md-6}
+## Education
+
+- PhD, Environmental Sciences | [2025–present]{.nowrap} <br> [University of Alberta, Canada]{.edu-meta}
+- PhD, Environmental Sciences | [2022–2025]{.nowrap} <br> [UNSW Sydney, Australia (continued at Alberta)]{.edu-meta}
+- MSc, Zoology (First Class) | [2017–2021]{.nowrap} <br> [Queen's University Belfast, UK]{.edu-meta}
 :::
 
-::: {}
-### Interests
+::: {.g-col-12 .g-col-md-6}
+## Interests
 
 <!-- TODO KYLE: confirm this list. -->
 
-::: {.tag-list}
 - Meta-analysis
 - Evidence synthesis
 - Reporting guidelines
@@ -105,33 +100,28 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 - Ecotoxicology
 - Open science
 :::
-:::
+
+::::
 
 :::
-:::
 
-::: {.band}
-::: {.section-head}
-## Featured work
-[All tools →](tools/index.qmd)
-:::
+# Featured work
 
 ::: {#featured-work}
 :::
-:::
 
-::: {.section-head}
-## Recent news
-[All news →](news/index.qmd)
-:::
+#### [All tools...](tools/index.qmd)
+
+# Recent news
 
 ::: {#recent-news}
 :::
 
-::: {.section-head}
-## Recent posts
-[More posts →](posts/index.qmd)
-:::
+#### [More news...](news/index.qmd)
+
+# Recent posts
 
 ::: {#recent-posts}
 :::
+
+#### [More posts...](posts/index.qmd)

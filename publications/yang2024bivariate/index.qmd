@@ -25,8 +25,8 @@ bibtex: |
 Yang, Y., Williams, C., Senior, A.M., **Morrison, K.**, Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S. (2024). Bivariate multilevel meta-analysis of log response ratio and standardized mean difference for robust and reproducible environmental and biological sciences. *bioRxiv*. [Preprint]{.pub-status}
 
 ```{=html}
-<ul class="chip-list">
-  <li><button type="button" class="chip bibtex-copy" data-bibtex="@misc{yang2024bivariate,&#10;  author  = {Yang, Yefeng and Williams, Coralie and Senior, Alistair M and Morrison, Kyle and Ricolfi, Lorenzo and Pan, Jinming and Lagisz, Malgorzata and Nakagawa, Shinichi},&#10;  title   = {Bivariate multilevel meta-analysis of log response ratio and standardized mean difference for robust and reproducible environmental and biological sciences},&#10;  howpublished = {bioRxiv},&#10;  year    = {2024}&#10;}"><span class="bibtex-label">BibTeX</span></button></li>
+<ul class="publication-links">
+  <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="@misc{yang2024bivariate,&#10;  author  = {Yang, Yefeng and Williams, Coralie and Senior, Alistair M and Morrison, Kyle and Ricolfi, Lorenzo and Pan, Jinming and Lagisz, Malgorzata and Nakagawa, Shinichi},&#10;  title   = {Bivariate multilevel meta-analysis of log response ratio and standardized mean difference for robust and reproducible environmental and biological sciences},&#10;  howpublished = {bioRxiv},&#10;  year    = {2024}&#10;}"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
 </ul>
 ```
 

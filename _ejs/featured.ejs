@@ -1,0 +1,27 @@
+```{=html}
+<%
+// Featured work / tools, modelled on jepusto.com's Software page: a square
+// thumbnail on the left (a real `image:` if given, otherwise the `icon:`),
+// then title, one-line description and small link buttons.
+// Tool pages list their buttons under `links:` (text, url, icon).
+%>
+<div class="software publications">
+<% for (const item of items) { %>
+  <div class="package">
+    <a class="thumb" href="<%= item.path %>" tabindex="-1" aria-hidden="true">
+      <% if (item.image) { %><img src="<%= item.image %>" alt=""><% } else { %><span class="thumb-icon"><i class="bi bi-<%= item.icon || 'tools' %>"></i></span><% } %>
+    </a>
+    <div class="body">
+      <p class="title"><a href="<%= item.path %>"><%= item.title %></a><% if (item.status_label) { %> <span class="pub-status"><%= item.status_label %></span><% } %></p>
+      <% if (item.description) { %><p class="subtitle"><%= item.description %></p><% } %>
+      <ul class="publication-links">
+        <li><a class="publication-link btn btn-outline-primary" href="<%= item.path %>"><i class="bi bi-info-circle" aria-hidden="true"></i> About</a></li>
+        <% for (const link of (item.links || [])) { %>
+        <li><a class="publication-link btn btn-outline-primary" href="<%= link.url %>"><i class="bi bi-<%= link.icon || 'link-45deg' %>" aria-hidden="true"></i> <%= link.text %></a></li>
+        <% } %>
+      </ul>
+    </div>
+  </div>
+<% } %>
+</div>
+```

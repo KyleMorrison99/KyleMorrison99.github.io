@@ -1,20 +1,27 @@
 ```{=html}
 <%
-// "Selected publications" for one research theme (used on research.qmd).
-// template-params in the listing give the category to show and how many.
+// "Selected publications" for one research theme (research.qmd), same layout
+// as the Publications page but without link buttons.
+// template-params: category (which papers), max (how many).
 const wanted = templateParams.category;
 const max = templateParams.max || 5;
 const chosen = items.filter((i) => (i.categories || []).includes(wanted)).slice(0, max);
 %>
-<ul class="pub-list">
+<div class="publications">
+<ul class="list">
 <% for (const item of chosen) { %>
-  <li class="pub-item">
-    <p class="pub-title"><a href="<%= item.path %>"><%= item.title %></a></p>
-    <p class="pub-authors"><%= item.authors_short_html || item.authors_html %></p>
-    <p class="pub-venue"><%= item.venue_html %><% if (item.venue_html) { %>, <% } %><%= item.year %>
-      <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %><% if (item.status === "protocol") { %><span class="pub-status">Protocol</span><% } %>
-    </p>
+  <li class="paper">
+    <div class="metadata"><p class="listing-date"><%= item.year %></p></div>
+    <div class="body">
+      <p class="listing-title"><a href="<%= item.path %>"><%= item.title %></a></p>
+      <p class="listing-author"><%= item.authors_short_html || item.authors_html %></p>
+      <p class="citation"><%= item.venue_html %>
+        <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %>
+        <% if (item.status === "protocol") { %><span class="pub-status">Protocol</span><% } %>
+      </p>
+    </div>
   </li>
 <% } %>
 </ul>
+</div>
 ```

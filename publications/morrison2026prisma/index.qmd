@@ -10,6 +10,8 @@ authors_html: "<strong>Morrison, K.</strong>, Lagisz, M., Liu, M., Santana, M.S.
 authors_text: "Morrison, K., Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y."
 venue: "Nature Mental Health"
 venue_html: "<em>Nature Mental Health</em>, 4, 1164–1174"
+image: "/images/covers/nature-mental-health-4-7.png"
+image-alt: "Cover image for Nature Mental Health."
 categories:
   - "Reporting & appraisal"
   - "Meta-research"
@@ -27,6 +29,8 @@ bibtex: |
     doi     = {10.1038/s44220-026-00664-y}
   }
 ---
+
+![](/images/covers/nature-mental-health-4-7.png){.pub-cover-large fig-alt="Cover image for Nature Mental Health."}
 
 **Morrison, K.**, Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y. (2026). Assessing the diversity, transparency and accessibility of PRISMA guideline extensions. *Nature Mental Health*, 4, 1164–1174.
 

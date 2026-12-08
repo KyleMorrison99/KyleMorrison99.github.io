@@ -10,6 +10,8 @@ authors_html: "<strong>Morrison, K.</strong>, Pottier, P., Pollo, P., Ricolfi, L
 authors_text: "Morrison, K., Pottier, P., Pollo, P., Ricolfi, L., Williams, C., Yang, Y., Beillouin, D., Cardoso, S.J., Ferreira, V., Gallagher, B., Gan, J.L., Hao, G., Keikha, M., Kozlowsky-Suzuki, B., Kiran Kumara, T.M., Latterini, F., Leverkus, A.B., Macartney, E.L., Manrique, S.M., Martinig, A.R., Mizuno, A., Nanayakkara, S., Ntzani, E., Ouédraogo, D.-Y., Pursell, E., Simpson, Z., Sleight, H., Woon, K.S., Xia, Z., Ghannad, M., Grames, E., Hennessy, E.A., IntHout, J., Moher, D., O'Dea, R.E., Page, M.J., Whaley, P., Lagisz, M., Nakagawa, S."
 venue: "Environment International"
 venue_html: "<em>Environment International</em>, 207, 109935"
+image: "/images/covers/environment-international.webp"
+image-alt: "Cover image for Environment International."
 categories:
   - "Reporting & appraisal"
 links:
@@ -26,6 +28,8 @@ bibtex: |
     doi     = {10.1016/j.envint.2025.109935}
   }
 ---
+
+![](/images/covers/environment-international.webp){.pub-cover-large fig-alt="Cover image for Environment International."}
 
 **Morrison, K.**, Pottier, P., Pollo, P., Ricolfi, L., Williams, C., Yang, Y., Beillouin, D., Cardoso, S.J., Ferreira, V., Gallagher, B., Gan, J.L., Hao, G., Keikha, M., Kozlowsky-Suzuki, B., Kiran Kumara, T.M., Latterini, F., Leverkus, A.B., Macartney, E.L., Manrique, S.M., Martinig, A.R., Mizuno, A., Nanayakkara, S., Ntzani, E., Ouédraogo, D.-Y., Pursell, E., Simpson, Z., Sleight, H., Woon, K.S., Xia, Z., Ghannad, M., Grames, E., Hennessy, E.A., IntHout, J., Moher, D., O'Dea, R.E., Page, M.J., Whaley, P., Lagisz, M., Nakagawa, S. (2026). MATES: A tool for appraising the completeness with which a meta-analysis has been reported. *Environment International*, 207, 109935.
 

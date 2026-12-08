@@ -1,0 +1,194 @@
+/*-- scss:defaults --*/
+// =============================================================================
+// Kyle Morrison — site theme (light-mode values; dark overrides live in
+// custom-dark.scss). Palette sits next to cossee.org: off-white bands, dark
+// green text, green accent, gold nav underline.
+// Contrast ratios (WCAG AA needs 4.5:1 for text) are noted beside each colour.
+// =============================================================================
+
+// --- Palette (change colours here) ------------------------------------------
+$km-bg:        #FFFFFF !default;  // page background
+$km-band:      #F7F6EF !default;  // section bands and cards (COSSEE off-white)
+$km-text:      #203127 !default;  // body text       13.7:1 on bg, 12.7:1 on band
+$km-accent:    #3E7A4F !default;  // links, chips    5.1:1 on bg,  4.7:1 on band
+$km-on-accent: #FFFFFF !default;  // text on filled chip/button    5.1:1
+$km-muted:     #5A6B60 !default;  // dates, meta     5.7:1 on bg,  5.2:1 on band
+$km-gold:      #C9A227 !default;  // active nav underline; 5.7:1 on the navbar.
+                                  // Never use gold for text on white (2.4:1).
+$km-nav-bg:    #203127 !default;  // navbar background (white text = 13.7:1)
+$km-border:    #DAD8CC !default;
+
+// --- Map the palette onto Bootstrap / Quarto variables -----------------------
+$body-bg:      $km-bg;
+$body-color:   $km-text;
+$link-color:   $km-accent;
+$primary:      $km-accent;
+$navbar-bg:    $km-nav-bg;
+$navbar-fg:    #FFFFFF;
+$navbar-hl:    #FFFFFF;
+$footer-bg:    $km-band;
+$footer-fg:    $km-text;
+
+// --- Type ---------------------------------------------------------------------
+$font-family-sans-serif: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+$headings-font-family:   "Poppins", "Roboto", system-ui, sans-serif;
+$headings-font-weight:   600;
+$font-size-root:         17.5px;
+$line-height-base:       1.7;
+
+/*-- scss:rules --*/
+
+// Expose the palette as CSS variables so hand-written HTML can use it too.
+:root {
+  --km-bg: #{$km-bg};
+  --km-band: #{$km-band};
+  --km-text: #{$km-text};
+  --km-accent: #{$km-accent};
+  --km-muted: #{$km-muted};
+}
+
+body { color: $km-text; background-color: $km-bg; }
+h1, h2, h3, h4, .title { color: $km-text; }
+main a { text-decoration: underline; text-underline-offset: 0.15em; }
+
+// Visible keyboard focus everywhere (accessibility).
+a:focus-visible, button:focus-visible, .btn:focus-visible,
+input:focus-visible, .nav-link:focus-visible {
+  outline: 3px solid $km-gold;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px $km-nav-bg;
+}
+
+// --- Navbar: uppercase links, gold underline + bold on the active page -------
+.navbar {
+  .navbar-brand { font-family: $headings-font-family; font-weight: 600; }
+  .nav-link {
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.82rem;
+    border-bottom: 3px solid transparent;
+  }
+  .nav-link:hover { border-bottom-color: rgba(255, 255, 255, 0.6); }
+  // Active page is marked by weight as well as colour.
+  .nav-link.active { font-weight: 700; border-bottom-color: $km-gold; }
+}
+// In the collapsed (hamburger) menu, don't stretch underlines full width.
+@media (max-width: 991.98px) {
+  .navbar .nav-link { display: inline-block; }
+}
+
+// --- Visible placeholder marker: [TODO ...]{.todo} ----------------------------
+.todo {
+  display: inline-block;
+  padding: 0 0.4em;
+  border: 2px dashed $km-text;
+  border-radius: 4px;
+  background: $km-band;
+  color: $km-text;
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+// --- Section bands (full-width off-white strips on the home page) -------------
+.band {
+  background: $km-band;
+  padding: 2rem 1.25rem;
+  margin: 2.5rem 0;
+  border-radius: 8px;
+}
+.section-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;
+  h2 { margin: 0; border: 0; padding: 0; }
+}
+
+// --- Buttons / link chips (jepusto style: small, uppercase, outlined) ---------
+.chip-list { list-style: none; padding: 0; margin: 0.4rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip,
+main a.chip {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border: 1.5px solid $km-accent;
+  border-radius: 4px;
+  background: transparent;
+  color: $km-accent;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  &:hover, &:focus-visible { background: $km-accent; color: $km-on-accent; }
+}
+.btn-outline-primary { --bs-btn-hover-color: #{$km-on-accent}; --bs-btn-active-color: #{$km-on-accent}; }
+main a.btn { text-decoration: none; }
+
+// --- Publication / presentation lists -----------------------------------------
+.pub-list, .talk-list { list-style: none; padding: 0; margin: 0; }
+.pub-group h2 { margin-top: 2.2rem; font-size: 1.35rem; border-bottom: 2px solid $km-border; padding-bottom: 0.3rem; }
+.pub-item, .talk-item {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid $km-border;
+  p { margin: 0; }
+  .pub-title { font-weight: 500; font-size: 1.05rem; line-height: 1.4; }
+  .pub-authors { font-size: 0.92rem; }
+  .pub-venue, .talk-event { font-size: 0.92rem; color: $km-muted; }
+  .talk-date { font-size: 0.85rem; color: $km-muted; letter-spacing: 0.04em; }
+}
+.pub-status {
+  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;
+  border: 1px solid $km-muted; color: $km-muted; border-radius: 4px; padding: 0 0.4em; margin-left: 0.3em;
+}
+// BibTeX block on a publication's own page
+.bibtex-block pre { white-space: pre-wrap; word-break: break-word; font-size: 0.8rem; }
+
+// --- Cards (featured work, news): image on top, date, title, Read more → ------
+.km-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   // 3 per row on desktop
+  gap: 1.5rem;
+  list-style: none; padding: 0; margin: 0;
+}
+@media (max-width: 767.98px) { .km-cards { grid-template-columns: 1fr; } } // 1 on mobile
+.km-card {
+  display: flex; flex-direction: column;
+  background: $km-bg;
+  border: 1px solid $km-border;
+  border-radius: 8px;
+  overflow: hidden;
+  img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+  .km-card-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; flex: 1; }
+  .km-card-date { font-size: 0.8rem; color: $km-muted; letter-spacing: 0.04em; margin: 0 0 0.2rem; }
+  .km-card-title { font-family: $headings-font-family; font-weight: 600; font-size: 1.05rem; line-height: 1.35; margin: 0 0 0.4rem; }
+  .km-card-text { font-size: 0.92rem; margin: 0 0 0.8rem; }
+  .km-card-more { margin-top: auto; font-weight: 500; }
+}
+
+// --- Banner image (Research and Tools pages only) -----------------------------
+.page-banner {
+  margin: 0 0 2rem;
+  img { width: 100%; height: clamp(160px, 28vw, 320px); object-fit: cover; border-radius: 8px; display: block; }
+}
+
+// --- Home page "about" block ---------------------------------------------------
+.quarto-about-trestles {
+  .about-entity .about-image { border: 4px solid $km-band; }
+  .about-link { color: $km-accent; border-color: $km-accent; text-decoration: none; }
+  .about-link:hover { background: $km-accent; color: $km-on-accent; }
+  .about-contents h2 { border: 0; }
+}
+.subtitle-line { color: $km-muted; font-size: 1.05rem; margin-top: -0.4rem; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+@media (max-width: 575.98px) { .two-col { grid-template-columns: 1fr; } }
+.two-col h3 { margin-top: 0.5rem; font-size: 1.1rem; }
+.two-col ul { padding-left: 1.1rem; }
+.edu-meta { display: block; color: $km-muted; font-size: 0.9rem; }
+
+// Default Quarto listings: keep meta text readable in both modes.
+.quarto-listing .listing-date, .quarto-listing .listing-author,
+.quarto-post .metadata, div.quarto-post .listing-description { color: $km-muted; }
+.quarto-listing-category .category, .listing-categories .listing-category {
+  color: $km-accent; border-color: $km-accent;
+}
+.nav-footer { border-top: 1px solid $km-border; }

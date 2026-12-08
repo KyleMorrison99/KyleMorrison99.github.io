@@ -5,6 +5,7 @@ title: "Underappreciated role of environmental enrichment in alleviating depress
 date: 2025-01-01
 year: 2025
 status: preprint
+working_paper: true
 description: "Yang, Y., Liu, M., Morrison, K., Lagisz, M., Nakagawa, S. (2025). bioRxiv."
 authors_html: "Yang, Y., Liu, M., <strong>Morrison, K.</strong>, Lagisz, M., Nakagawa, S."
 authors_text: "Yang, Y., Liu, M., Morrison, K., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "Yang, Y., Liu, M., <strong>Morrison, K.</strong>, Lagisz, M
 venue: "bioRxiv"
 venue_html: "<em>bioRxiv</em>"
 categories:
-  - "Other evidence syntheses"
+  - "Other"
 bibtex: |
   @misc{yang2025enrichment,
     author  = {Yang, Yefeng and Liu, Manman and Morrison, Kyle and Lagisz, Malgorzata and Nakagawa, Shinichi},

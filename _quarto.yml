@@ -42,13 +42,16 @@ website:
 
   navbar:
     # Order agreed in the brief. Search and the light/dark toggle are added
-    # automatically on the right. Collapses to a hamburger below the lg width.
-    collapse-below: lg
+    # automatically on the right. Collapses to a hamburger menu below the xl width
+    # (1200px): the ten links do not fit beside the site title on narrower screens.
+    collapse-below: xl
     left:
       - text: Research
         href: research.qmd
       - text: Tools
         href: tools/index.qmd
+      - text: Working Papers
+        href: working-papers.qmd
       - text: Publications
         href: publications/index.qmd
       - text: Presentations
@@ -82,6 +85,9 @@ format:
     toc: false
     smooth-scroll: true
     link-external-newwindow: false
-    # Font (Roboto) and the BibTeX copy-button script.
+    # Font (Roboto); the BibTeX copy-button script; a screen-reader label for
+    # the filter box on listing pages.
     include-in-header: scripts/fonts.html
-    include-after-body: scripts/bibtex-copy.html
+    include-after-body:
+      - scripts/bibtex-copy.html
+      - scripts/filter-label.html

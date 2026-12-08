@@ -5,6 +5,7 @@ title: "The impacts of pesticide exposure on fish conspecific interactions: A sy
 date: 2025-01-01
 year: 2025
 status: published
+working_paper: false
 description: "Morrison, K., Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., Michelangeli, M., Ozeki, S., Wong, B.B.M., Yang, Y., et al. (2025). Environmental Pollution."
 authors_html: "<strong>Morrison, K.</strong>, Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., Michelangeli, M., Ozeki, S., Wong, B.B.M., Yang, Y., et al."
 authors_text: "Morrison, K., Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., Michelangeli, M., Ozeki, S., Wong, B.B.M., Yang, Y., et al."
@@ -14,7 +15,7 @@ venue_html: "<em>Environmental Pollution</em>, 376, 126353"
 image: "/images/covers/environmental-pollution-376.png"
 image-alt: "Cover image for Environmental Pollution."
 categories:
-  - "Chemical pollution & health"
+  - "Ecotoxicology"
 bibtex: |
   @article{morrison2025fishmeta,
     author  = {Morrison, Kyle and Melhado, Gabriel and Bose, Aneesh PH and Eastment, Rhiannon and Lagisz, Malgorzata and Manera, Jack L and Michelangeli, Marcus and Ozeki, Shiho and Wong, Bob BM and Yang, Yefeng and others},

@@ -5,6 +5,7 @@ title: "Mapping meta-analyses on organochlorine pesticides reveals low methodolo
 date: 2025-01-01
 year: 2025
 status: published
+working_paper: false
 description: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Nature Sustainability."
 authors_html: "<strong>Morrison, K.</strong>, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
@@ -14,8 +15,7 @@ venue_html: "<em>Nature Sustainability</em>, 8(11), 1270–1279"
 image: "/images/covers/nature-sustainability-8-11.png"
 image-alt: "Cover image for Nature Sustainability."
 categories:
-  - "Chemical pollution & health"
-  - "Reporting & appraisal"
+  - "Evidence synthesis methods"
 links:
   - text: "Journal"
     url: "https://doi.org/10.1038/s41893-025-01634-5"

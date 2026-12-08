@@ -5,6 +5,7 @@ title: "An item bank of reporting items and concepts in evidence synthesis repor
 date: 2026-01-01
 year: 2026
 status: preprint
+working_paper: true
 description: "Morrison, K., Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B. (2026). OSF."
 authors_html: "<strong>Morrison, K.</strong>, Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B."
 authors_text: "Morrison, K., Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B."
@@ -12,7 +13,7 @@ authors_short_html: "<strong>Morrison, K.</strong>, Ivimey-Cook, E., Lagisz, M.,
 venue: "OSF"
 venue_html: "<em>OSF</em>"
 categories:
-  - "Reporting & appraisal"
+  - "Reporting guidance"
 bibtex: |
   @misc{morrison2026itembank,
     author  = {Morrison, Kyle and Ivimey-Cook, Edward and Lagisz, Malgorzata and Mizuno, Ayumi and Santana, Manuela and Santos, Eduardo and Sánchez-Tójar, Alfredo and Simpson, Zachary and Grainger, Matthew and Macura, Biljana},

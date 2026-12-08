@@ -2,23 +2,24 @@
 <%
 // Publications listing, laid out like jepusto.com: year in a narrow left
 // column (with the cover thumbnail, if any), then title, authors, citation and
-// small outlined link buttons. In-review/preprint items come first under their
-// own heading. Each item keeps Quarto's metadata attributes so the search box
-// and category filter work.
+// small outlined link buttons. Each item keeps Quarto's metadata attributes so
+// the search box and category filter work.
 const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\n/g, "&#10;");
 // Icon for each link label (Bootstrap icons, as on jepusto.com).
 const icons = { "Journal": "newspaper", "Pre-print": "unlock-fill", "Code": "code-slash", "Data": "table",
                 "Supplement": "box2", "Protocol": "file-earmark-text" };
-const pending = items.filter((i) => i.status === "in-review" || i.status === "preprint");
-const published = items.filter((i) => !(i.status === "in-review" || i.status === "preprint"));
+// Headings only when the list mixes finished and unfinished work (normally the
+// Publications page holds published papers only, so it shows a single list).
+const pending = items.filter((i) => i.working_paper);
+const published = items.filter((i) => !i.working_paper);
 const groups = [];
-if (pending.length) groups.push({ label: "In review & preprints", items: pending });
-if (published.length) groups.push({ label: "Published", items: published });
+if (pending.length) groups.push({ label: "Working papers", items: pending });
+if (published.length) groups.push({ label: pending.length ? "Published" : "", items: published });
 %>
 <div class="publications">
 <ul class="list">
 <% for (const group of groups) { %>
-  <li class="pub-group"><h2><%= group.label %></h2></li>
+  <% if (group.label) { %><li class="pub-group"><h2><%= group.label %></h2></li><% } %>
   <% for (const item of group.items) { %>
   <li class="paper" <%= metadataAttrs(item) %>>
     <div class="metadata">

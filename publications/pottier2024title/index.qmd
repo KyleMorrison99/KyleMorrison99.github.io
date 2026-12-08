@@ -5,6 +5,7 @@ title: "Title, abstract and keywords: a practical guide to maximize the visibili
 date: 2024-01-01
 year: 2024
 status: published
+working_paper: false
 description: "Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., Morrison, K., Pollo, P., et al. (2024). Proceedings of the Royal Society B."
 authors_html: "Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., <strong>Morrison, K.</strong>, Pollo, P., et al."
 authors_text: "Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., Morrison, K., Pollo, P., et al."
@@ -12,7 +13,7 @@ authors_short_html: "Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing
 venue: "Proceedings of the Royal Society B"
 venue_html: "<em>Proceedings of the Royal Society B</em>, 291(2027), 20241222"
 categories:
-  - "Meta-research"
+  - "Other"
 bibtex: |
   @article{pottier2024title,
     author  = {Pottier, P. and Lagisz, M. and Burke, S. and Drobniak, S.M. and Downing, P.A. and Macartney, E.L. and Martinig, A.R. and Mizuno, A. and Morrison, K. and Pollo, P. and others},

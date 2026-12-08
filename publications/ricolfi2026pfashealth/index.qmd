@@ -5,6 +5,7 @@ title: "Human health impacts of PFAS exposure: A second-order meta-analysis"
 date: 2026-01-01
 year: 2026
 status: preprint
+working_paper: true
 description: "Ricolfi, L., Yang, Y., Morrison, K., Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S. (2026). EarthArXiv."
 authors_html: "Ricolfi, L., Yang, Y., <strong>Morrison, K.</strong>, Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S."
 authors_text: "Ricolfi, L., Yang, Y., Morrison, K., Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "Ricolfi, L., Yang, Y., <strong>Morrison, K.</strong>, Marje
 venue: "EarthArXiv"
 venue_html: "<em>EarthArXiv</em>"
 categories:
-  - "Chemical pollution & health"
+  - "Environmental health"
 bibtex: |
   @misc{ricolfi2026pfashealth,
     author  = {Ricolfi, Lorenzo and Yang, Yefeng and Morrison, Kyle and Marjerrison, Niki and Wojewodzic, Marcin W and Lagisz, Malgorzata and Nakagawa, Shinichi},

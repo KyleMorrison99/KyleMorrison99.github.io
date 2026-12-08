@@ -5,6 +5,7 @@ title: "A systematic evidence map and bibliometric analysis of the behavioural i
 date: 2024-01-01
 year: 2024
 status: published
+working_paper: false
 description: "Morrison, K., Yang, Y., Santana, M., Lagisz, M., Nakagawa, S. (2024). Environmental Pollution."
 authors_html: "<strong>Morrison, K.</strong>, Yang, Y., Santana, M., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Yang, Y., Santana, M., Lagisz, M., Nakagawa, S."
@@ -14,7 +15,7 @@ venue_html: "<em>Environmental Pollution</em>, 347, 123630"
 image: "/images/covers/environmental-pollution-376.png"
 image-alt: "Cover image for Environmental Pollution."
 categories:
-  - "Chemical pollution & health"
+  - "Ecotoxicology"
 bibtex: |
   @article{morrison2024zebrafish,
     author  = {Morrison, K. and Yang, Y. and Santana, M. and Lagisz, M. and Nakagawa, S.},

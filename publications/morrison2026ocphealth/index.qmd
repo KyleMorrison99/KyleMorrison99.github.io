@@ -5,6 +5,7 @@ title: "The impacts of organochlorine pesticides on adverse human health outcome
 date: 2026-01-01
 year: 2026
 status: published
+working_paper: false
 description: "Morrison, K., Ricolfi, L., Yang, Y., Mizuno, A., Pollo, P., Lagisz, M., Nakagawa, S. (2026). Journal of Hazardous Materials."
 authors_html: "<strong>Morrison, K.</strong>, Ricolfi, L., Yang, Y., Mizuno, A., Pollo, P., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Ricolfi, L., Yang, Y., Mizuno, A., Pollo, P., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "<strong>Morrison, K.</strong>, Ricolfi, L., Yang, Y., Mizun
 venue: "Journal of Hazardous Materials"
 venue_html: "<em>Journal of Hazardous Materials</em>, 509, 141794"
 categories:
-  - "Chemical pollution & health"
+  - "Environmental health"
 links:
   - text: "Journal"
     url: "https://doi.org/10.1016/j.jhazmat.2026.141794"

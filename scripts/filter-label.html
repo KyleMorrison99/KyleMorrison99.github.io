@@ -1,0 +1,7 @@
+<script>
+// Quarto's listing filter box (Publications, Working Papers) has only a
+// placeholder and an icon. Give it a proper name for screen readers.
+document.querySelectorAll(".quarto-listing-filter input").forEach(function (input) {
+  if (!input.getAttribute("aria-label")) input.setAttribute("aria-label", "Filter this list");
+});
+</script>

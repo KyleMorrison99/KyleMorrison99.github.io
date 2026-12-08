@@ -5,6 +5,7 @@ title: "A geometric perspective for marginal R2: estimation and inference in gen
 date: 2026-01-01
 year: 2026
 status: preprint
+working_paper: true
 description: "Qin, H., Mizuno, A., Morrison, K., White, A.K., Nakagawa, S. (2026). arXiv."
 authors_html: "Qin, H., Mizuno, A., <strong>Morrison, K.</strong>, White, A.K., Nakagawa, S."
 authors_text: "Qin, H., Mizuno, A., Morrison, K., White, A.K., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "Qin, H., Mizuno, A., <strong>Morrison, K.</strong>, White, 
 venue: "arXiv"
 venue_html: "<em>arXiv</em>"
 categories:
-  - "Methods"
+  - "Other"
 links:
   - text: "Pre-print"
     url: "https://arxiv.org/abs/2611.14830"

@@ -5,6 +5,7 @@ title: "ROSES (RepOrting standards for Systematic Evidence Syntheses): a protoco
 date: 2026-01-01
 year: 2026
 status: protocol
+working_paper: true
 description: "Morrison, K., Macura, B., Grainger, M., Nakagawa, S. (2026). EQUATOR Network."
 authors_html: "<strong>Morrison, K.</strong>, Macura, B., Grainger, M., Nakagawa, S."
 authors_text: "Morrison, K., Macura, B., Grainger, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "<strong>Morrison, K.</strong>, Macura, B., Grainger, M., Na
 venue: "EQUATOR Network"
 venue_html: "<em>EQUATOR Network</em>"
 categories:
-  - "Reporting & appraisal"
+  - "Reporting guidance"
 links:
   - text: "Protocol"
     url: "https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-systematic-reviews/#ROSES"

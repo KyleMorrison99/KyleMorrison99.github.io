@@ -5,6 +5,7 @@ title: "A meta-analysis on the evolution of the Lombard effect reveals that ampl
 date: 2022-01-01
 year: 2022
 status: published
+working_paper: false
 description: "Kunc, H.P., Morrison, K., Schmidt, R. (2022). Proceedings of the National Academy of Sciences."
 authors_html: "Kunc, H.P., <strong>Morrison, K.</strong>, Schmidt, R."
 authors_text: "Kunc, H.P., Morrison, K., Schmidt, R."
@@ -12,7 +13,7 @@ authors_short_html: "Kunc, H.P., <strong>Morrison, K.</strong>, Schmidt, R."
 venue: "Proceedings of the National Academy of Sciences"
 venue_html: "<em>Proceedings of the National Academy of Sciences</em>, 119(30), e2117809119"
 categories:
-  - "Ecology & evolution"
+  - "Other"
 bibtex: |
   @article{kunc2022lombard,
     author  = {Kunc, H.P. and Morrison, K. and Schmidt, R.},

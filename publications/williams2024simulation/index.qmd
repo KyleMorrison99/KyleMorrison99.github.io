@@ -5,6 +5,7 @@ title: "Transparent reporting items for simulation studies evaluating statistica
 date: 2024-01-01
 year: 2024
 status: published
+working_paper: false
 description: "Williams, C., Yang, Y., Lagisz, M., Morrison, K., Ricolfi, L., Warton, D.I., Nakagawa, S. (2024). Methods in Ecology and Evolution."
 authors_html: "Williams, C., Yang, Y., Lagisz, M., <strong>Morrison, K.</strong>, Ricolfi, L., Warton, D.I., Nakagawa, S."
 authors_text: "Williams, C., Yang, Y., Lagisz, M., Morrison, K., Ricolfi, L., Warton, D.I., Nakagawa, S."
@@ -12,8 +13,7 @@ authors_short_html: "Williams, C., Yang, Y., Lagisz, M., <strong>Morrison, K.</s
 venue: "Methods in Ecology and Evolution"
 venue_html: "<em>Methods in Ecology and Evolution</em>, 15(11), 1926–1939"
 categories:
-  - "Reporting & appraisal"
-  - "Methods"
+  - "Reporting guidance"
 bibtex: |
   @article{williams2024simulation,
     author  = {Williams, C. and Yang, Y. and Lagisz, M. and Morrison, K. and Ricolfi, L. and Warton, D.I. and Nakagawa, S.},

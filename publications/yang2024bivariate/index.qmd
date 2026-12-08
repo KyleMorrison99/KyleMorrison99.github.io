@@ -5,6 +5,7 @@ title: "Bivariate multilevel meta-analysis of log response ratio and standardize
 date: 2024-01-01
 year: 2024
 status: preprint
+working_paper: true
 description: "Yang, Y., Williams, C., Senior, A.M., Morrison, K., Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S. (2024). bioRxiv."
 authors_html: "Yang, Y., Williams, C., Senior, A.M., <strong>Morrison, K.</strong>, Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S."
 authors_text: "Yang, Y., Williams, C., Senior, A.M., Morrison, K., Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "Yang, Y., Williams, C., Senior, A.M., <strong>Morrison, K.<
 venue: "bioRxiv"
 venue_html: "<em>bioRxiv</em>"
 categories:
-  - "Methods"
+  - "Evidence synthesis methods"
 bibtex: |
   @misc{yang2024bivariate,
     author  = {Yang, Yefeng and Williams, Coralie and Senior, Alistair M and Morrison, Kyle and Ricolfi, Lorenzo and Pan, Jinming and Lagisz, Malgorzata and Nakagawa, Shinichi},

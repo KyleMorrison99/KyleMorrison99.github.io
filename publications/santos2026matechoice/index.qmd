@@ -5,6 +5,7 @@ title: "Mate choice copying in non-human animals: an update of two meta-analyses
 date: 2026-01-01
 year: 2026
 status: published
+working_paper: false
 description: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al. (2026). Biology Open."
 authors_html: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al."
 authors_text: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al."
@@ -12,7 +13,7 @@ authors_short_html: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno,
 venue: "Biology Open"
 venue_html: "<em>Biology Open</em>, 15(10), bio062878"
 categories:
-  - "Ecology & evolution"
+  - "Other"
 bibtex: |
   @article{santos2026matechoice,
     author  = {Santos, Eduardo SA and Milenović, Aleksandra and Arct, Aneta and Lenz, Anna and Mizuno, Ayumi and Schneider, Cassidy and Sosiak, Christine and Lundgren, Erick and Qin, Hao and Gross, Iwo and others},

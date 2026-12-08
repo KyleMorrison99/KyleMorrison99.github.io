@@ -5,6 +5,7 @@ title: "Dragon Kill Points: applying a transparent working template to relieve a
 date: 2026-01-01
 year: 2026
 status: published
+working_paper: false
 description: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., Morrison, K., Petersohn, M., Pottier, P., Nakagawa, S., Pollo, P., Ricolfi, L., et al. (2026). BMC Biology."
 authors_html: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., <strong>Morrison, K.</strong>, Petersohn, M., Pottier, P., Nakagawa, S., Pollo, P., Ricolfi, L., et al."
 authors_text: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., Morrison, K., Petersohn, M., Pottier, P., Nakagawa, S., Pollo, P., Ricolfi, L., et al."
@@ -12,7 +13,7 @@ authors_short_html: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., <s
 venue: "BMC Biology"
 venue_html: "<em>BMC Biology</em>, 24(1), 48"
 categories:
-  - "Meta-research"
+  - "Other"
 links:
   - text: "Pre-print"
     url: "https://doi.org/10.32942/X2W05K"

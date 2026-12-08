@@ -5,6 +5,7 @@ title: "Using Elicit AI research assistant for data extraction in systematic rev
 date: 2026-01-01
 year: 2026
 status: published
+working_paper: false
 description: "Lagisz, M., Mizuno, A., Morrison, K., Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S. (2026). Research Synthesis Methods."
 authors_html: "Lagisz, M., Mizuno, A., <strong>Morrison, K.</strong>, Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S."
 authors_text: "Lagisz, M., Mizuno, A., Morrison, K., Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "Lagisz, M., Mizuno, A., <strong>Morrison, K.</strong>, Poll
 venue: "Research Synthesis Methods"
 venue_html: "<em>Research Synthesis Methods</em>"
 categories:
-  - "Meta-research"
+  - "Evidence synthesis methods"
 bibtex: |
   @article{lagisz2026elicit,
     author  = {Lagisz, Malgorzata and Mizuno, Ayumi and Morrison, Kyle and Pollo, Pietro and Ricolfi, Lorenzo and Yang, Yefeng and Nakagawa, Shinichi},

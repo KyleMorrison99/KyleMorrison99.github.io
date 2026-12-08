@@ -1,27 +1,27 @@
 key,status,preprint,code,data,supplement,categories,cover
-morrison2026tenrules,,,,,,Reporting & appraisal,
-morrison2026prisma,,,,,,Reporting & appraisal; Meta-research,images/covers/nature-mental-health-4-7.png
-morrison2026ocphealth,,,,,,Chemical pollution & health,
-morrison2026mates,,,,,,Reporting & appraisal,images/covers/environment-international.webp
-nakagawa2025locationscale,,https://doi.org/10.32942/X2263F,,,,Methods,
-ricolfi2025pfas,,,,,,Chemical pollution & health,
-morrison2025ocpmap,,,,,,Chemical pollution & health; Reporting & appraisal,images/covers/nature-sustainability-8-11.png
-pollo2025harnessing,,https://doi.org/10.32942/X2PW5P,,,,Meta-research,
-martinig2026dkp,,https://doi.org/10.32942/X2W05K,,,,Meta-research,
-williams2024simulation,,,,,,Reporting & appraisal; Methods,
-pottier2024title,,,,,,Meta-research,
-morrison2024zebrafish,,,,,,Chemical pollution & health,images/covers/environmental-pollution-376.png
-nakagawa2023merit,,,,,,Meta-research,
-kunc2022lombard,,,,,,Ecology & evolution,
-morrison2025fishmeta,,,,,,Chemical pollution & health,images/covers/environmental-pollution-376.png
-macartney2024ejaculate,,,,,,Ecology & evolution,
-yang2024bivariate,,,,,,Methods,
-lagisz2026elicit,,,,,,Meta-research,
-lenz2026noise,,,,,,Reporting & appraisal,
-qin2026marginalr2,,,,,,Methods,
-yang2025enrichment,,,,,,Other evidence syntheses,
-morrison2026integrating,,,,,,Chemical pollution & health,
-santos2026matechoice,,,,,,Ecology & evolution,
-morrison2026roses,protocol,,,,,Reporting & appraisal,
-morrison2026itembank,,,,,,Reporting & appraisal,
-ricolfi2026pfashealth,,,,,,Chemical pollution & health,
+morrison2026tenrules,,,,,,Reporting guidance,
+morrison2026prisma,,,,,,Reporting guidance,images/covers/nature-mental-health-4-7.png
+morrison2026ocphealth,,,,,,Environmental health,
+morrison2026mates,,,,,,Reporting guidance,images/covers/environment-international.webp
+nakagawa2025locationscale,,https://doi.org/10.32942/X2263F,,,,Evidence synthesis methods,
+ricolfi2025pfas,,,,,,Ecotoxicology,
+morrison2025ocpmap,,,,,,Evidence synthesis methods,images/covers/nature-sustainability-8-11.png
+pollo2025harnessing,,https://doi.org/10.32942/X2PW5P,,,,Evidence synthesis methods,
+martinig2026dkp,,https://doi.org/10.32942/X2W05K,,,,Other,
+williams2024simulation,,,,,,Reporting guidance,
+pottier2024title,,,,,,Other,
+morrison2024zebrafish,,,,,,Ecotoxicology,images/covers/environmental-pollution-376.png
+nakagawa2023merit,,,,,,Reporting guidance,
+kunc2022lombard,,,,,,Other,
+morrison2025fishmeta,,,,,,Ecotoxicology,images/covers/environmental-pollution-376.png
+macartney2024ejaculate,,,,,,Other,
+yang2024bivariate,,,,,,Evidence synthesis methods,
+lagisz2026elicit,,,,,,Evidence synthesis methods,
+lenz2026noise,,,,,,Ecotoxicology; Evidence synthesis methods,
+qin2026marginalr2,,,,,,Other,
+yang2025enrichment,,,,,,Other,
+morrison2026integrating,,,,,,Environmental health,
+santos2026matechoice,,,,,,Other,
+morrison2026roses,protocol,,,,,Reporting guidance,
+morrison2026itembank,,,,,,Reporting guidance,
+ricolfi2026pfashealth,,,,,,Environmental health,

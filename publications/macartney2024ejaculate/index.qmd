@@ -5,6 +5,7 @@ title: "Intra-specific correlations between ejaculate traits and competitive fer
 date: 2024-01-01
 year: 2024
 status: published
+working_paper: false
 description: "Macartney, E.L., Morrison, K., Snook, R.R., Lagisz, M., Nakagawa, S. (2024). Evolution."
 authors_html: "Macartney, E.L., <strong>Morrison, K.</strong>, Snook, R.R., Lagisz, M., Nakagawa, S."
 authors_text: "Macartney, E.L., Morrison, K., Snook, R.R., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "Macartney, E.L., <strong>Morrison, K.</strong>, Snook, R.R.
 venue: "Evolution"
 venue_html: "<em>Evolution</em>, 78(3), 497–510"
 categories:
-  - "Ecology & evolution"
+  - "Other"
 bibtex: |
   @article{macartney2024ejaculate,
     author  = {Macartney, Erin L and Morrison, Kyle and Snook, Rhonda R and Lagisz, Malgorzata and Nakagawa, Shinichi},

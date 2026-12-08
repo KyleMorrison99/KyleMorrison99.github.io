@@ -5,6 +5,7 @@ title: "Harnessing meta-analyses' insights in ecology and evolution research"
 date: 2025-01-01
 year: 2025
 status: published
+working_paper: false
 description: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). Royal Society Open Science."
 authors_html: "Pollo, P., Martinig, A., Mizuno, A., <strong>Morrison, K.</strong>, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
 authors_text: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "Pollo, P., Martinig, A., Mizuno, A., <strong>Morrison, K.</
 venue: "Royal Society Open Science"
 venue_html: "<em>Royal Society Open Science</em>, 12(10), 250759"
 categories:
-  - "Meta-research"
+  - "Evidence synthesis methods"
 links:
   - text: "Pre-print"
     url: "https://doi.org/10.32942/X2PW5P"

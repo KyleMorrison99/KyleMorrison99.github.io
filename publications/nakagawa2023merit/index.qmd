@@ -5,6 +5,7 @@ title: "Method Reporting with Initials for Transparency (MeRIT) promotes more gr
 date: 2023-01-01
 year: 2023
 status: published
+working_paper: false
 description: "Nakagawa, S., Ivimey-Cook, E.R., Grainger, M.J., O'Dea, R.E., Burke, S., Drobniak, S.M., Gould, E., Macartney, E.L., Martinig, A.R., Morrison, K., Paquet, M., Pick, J.L., Pottier, P., Ricolfi, L., Wilkinson, D.P., Willcox, A., Williams, C., Wilson, L.A.B., Windecker, S.M., Yang, Y., Lagisz, M. (2023). Nature Communications."
 authors_html: "Nakagawa, S., Ivimey-Cook, E.R., Grainger, M.J., O'Dea, R.E., Burke, S., Drobniak, S.M., Gould, E., Macartney, E.L., Martinig, A.R., <strong>Morrison, K.</strong>, Paquet, M., Pick, J.L., Pottier, P., Ricolfi, L., Wilkinson, D.P., Willcox, A., Williams, C., Wilson, L.A.B., Windecker, S.M., Yang, Y., Lagisz, M."
 authors_text: "Nakagawa, S., Ivimey-Cook, E.R., Grainger, M.J., O'Dea, R.E., Burke, S., Drobniak, S.M., Gould, E., Macartney, E.L., Martinig, A.R., Morrison, K., Paquet, M., Pick, J.L., Pottier, P., Ricolfi, L., Wilkinson, D.P., Willcox, A., Williams, C., Wilson, L.A.B., Windecker, S.M., Yang, Y., Lagisz, M."
@@ -12,7 +13,7 @@ authors_short_html: "Nakagawa, S., Ivimey-Cook, E.R., Grainger, M.J., O'Dea, R.E
 venue: "Nature Communications"
 venue_html: "<em>Nature Communications</em>, 14(1), 1788"
 categories:
-  - "Meta-research"
+  - "Reporting guidance"
 bibtex: |
   @article{nakagawa2023merit,
     author  = {Nakagawa, S. and Ivimey-Cook, E.R. and Grainger, M.J. and O'Dea, R.E. and Burke, S. and Drobniak, S.M. and Gould, E. and Macartney, E.L. and Martinig, A.R. and Morrison, K. and Paquet, M. and Pick, J.L. and Pottier, P. and Ricolfi, L. and Wilkinson, D.P. and Willcox, A. and Williams, C. and Wilson, L.A.B. and Windecker, S.M. and Yang, Y. and Lagisz, M.},

@@ -5,6 +5,7 @@ title: "Unravelling the magnitude and drivers of PFAS trophic magnification: a m
 date: 2025-01-01
 year: 2025
 status: published
+working_paper: false
 description: "Ricolfi, L., Yang, Y., Pottier, P., Morrison, K., Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M. (2025). Nature Communications."
 authors_html: "Ricolfi, L., Yang, Y., Pottier, P., <strong>Morrison, K.</strong>, Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M."
 authors_text: "Ricolfi, L., Yang, Y., Pottier, P., Morrison, K., Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M."
@@ -12,7 +13,7 @@ authors_short_html: "Ricolfi, L., Yang, Y., Pottier, P., <strong>Morrison, K.</s
 venue: "Nature Communications"
 venue_html: "<em>Nature Communications</em>, 16(1), 10720"
 categories:
-  - "Chemical pollution & health"
+  - "Ecotoxicology"
 links:
   - text: "Journal"
     url: "https://doi.org/10.1038/s41467-025-65746-4"

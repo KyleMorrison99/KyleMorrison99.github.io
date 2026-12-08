@@ -5,6 +5,7 @@ title: "Integrating primary and meta-analytic effect size estimates on the effec
 date: 2026-01-01
 year: 2026
 status: preprint
+working_paper: true
 description: "Morrison, K., Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S. (2026). EcoEvoRxiv."
 authors_html: "<strong>Morrison, K.</strong>, Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,7 @@ authors_short_html: "<strong>Morrison, K.</strong>, Ricolfi, L., Gross, I., Mizu
 venue: "EcoEvoRxiv"
 venue_html: "<em>EcoEvoRxiv</em>"
 categories:
-  - "Chemical pollution & health"
+  - "Environmental health"
 bibtex: |
   @misc{morrison2026integrating,
     author  = {Morrison, Kyle and Ricolfi, Lorenzo and Gross, Iwo and Mizuno, Ayumi and Pollo, Pietro and Purgar, Marija and Lagisz, Malgorzata and Nakagawa, Shinichi},

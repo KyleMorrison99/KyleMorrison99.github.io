@@ -1,0 +1,28 @@
+---
+title: "Working Papers"
+page-layout: article
+# Preprints, papers in review and registered protocols: every publication
+# whose status (from data/publication_links.csv or the .bib entry type) is
+# preprint, in-review or protocol. Once a paper is published, set its status
+# to published (or make it an @article in the .bib), re-run
+# R/build_publications.R, and it moves to the Publications page.
+listing:
+  contents: "publications/*/index.qmd"
+  include:
+    working_paper: true
+  sort: "date desc"
+  type: custom
+  template: _ejs/working-paper.ejs
+  categories: false
+  filter-ui: true
+  sort-ui: false
+  page-size: 1000
+  fields: [title, authors_text, venue, date]
+---
+
+Preprints, papers under review, and registered protocols. My name is in **bold**. Published papers are on the [Publications](publications/index.qmd) page.
+
+<!-- TODO KYLE: confirm each entry is still unpublished, say which are under
+     review (status = in-review in data/publication_links.csv), and add the
+     missing preprint links. See TODO.md. -->
+[TODO: status of each paper to be confirmed · preprint links to add — see TODO.md]{.todo}

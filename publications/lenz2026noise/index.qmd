@@ -5,6 +5,7 @@ title: "A systematic map of syntheses on anthropogenic noise impacts on wildlife
 date: 2026-01-01
 year: 2026
 status: published
+working_paper: false
 description: "Lenz, A., Mizuno, A., Lundgren, E., Morrison, K., Ortega, S., Lagisz, M., Nakagawa, S. (2026). Environmental Science and Pollution Research."
 authors_html: "Lenz, A., Mizuno, A., Lundgren, E., <strong>Morrison, K.</strong>, Ortega, S., Lagisz, M., Nakagawa, S."
 authors_text: "Lenz, A., Mizuno, A., Lundgren, E., Morrison, K., Ortega, S., Lagisz, M., Nakagawa, S."
@@ -12,7 +13,8 @@ authors_short_html: "Lenz, A., Mizuno, A., Lundgren, E., <strong>Morrison, K.</s
 venue: "Environmental Science and Pollution Research"
 venue_html: "<em>Environmental Science and Pollution Research</em>"
 categories:
-  - "Reporting & appraisal"
+  - "Ecotoxicology"
+  - "Evidence synthesis methods"
 bibtex: |
   @article{lenz2026noise,
     author  = {Lenz, Anna and Mizuno, Ayumi and Lundgren, Erick and Morrison, Kyle and Ortega, Santiago and Lagisz, Malgorzata and Nakagawa, Shinichi},

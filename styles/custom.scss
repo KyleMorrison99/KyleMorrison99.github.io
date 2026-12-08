@@ -84,7 +84,14 @@ input:focus-visible, .nav-link:focus-visible {
   // Active page is marked by weight as well as the underline.
   .nav-link.active { font-weight: 700; border-bottom-color: $km-nav-active; }
 }
-@media (max-width: 991.98px) { .navbar .nav-link { display: inline-block; } }
+// Collapsed (hamburger) menu, below the xl width set in _quarto.yml.
+@media (max-width: 1199.98px) { .navbar .nav-link { display: inline-block; } }
+// Quarto only moves the dark-mode toggle and search to the top row below
+// 992px; do the same for the rest of the collapsed range.
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .quarto-navbar-tools { order: 3; }
+  .navbar #quarto-search { order: 4; margin-left: auto; }
+}
 
 // --- Visible placeholder marker: [TODO ...]{.todo} ----------------------------
 .todo {
@@ -235,3 +242,44 @@ main h2 { border-bottom-color: $km-border; }
 .nav-footer { border-top: 1px solid $km-border; }
 // Footer links: underlined so they stand out from the footer text.
 .nav-footer a { text-decoration: underline; text-decoration-color: rgba($km-accent, 0.4); text-underline-offset: 0.18em; color: $km-accent; }
+
+// --- Working papers (jepusto's Working Papers page: thumbnail + entry) ------------
+.working-papers ul.list { list-style: none; padding: 0; margin: 0; }
+.working-papers .wp-item {
+  display: flex; column-gap: 1.2em; align-items: flex-start; line-height: 1.35; margin-bottom: 1.6em;
+  p { margin: 0; }
+  .thumb { flex: 0 0 auto; }
+  .thumb img, .thumb-icon { width: 72px; height: 72px; border-radius: 6px; object-fit: cover; display: block; border: 1px solid $km-border; }
+  .thumb-icon { display: flex; align-items: center; justify-content: center; background: $km-band; color: $km-accent; font-size: 1.8rem; }
+  .body { flex: 1 1 auto; min-width: 0; }
+  .listing-title { font-weight: 500; font-size: 1em; line-height: 1.3; margin-bottom: 0.2em; }
+  .listing-author, .citation { font-weight: 300; font-size: 0.85em; margin-bottom: 0.15em; }
+  .listing-author strong { font-weight: 700; }
+  .citation { color: $km-muted; }
+}
+@media (max-width: 575.98px) { .working-papers .wp-item .thumb img, .working-papers .wp-item .thumb-icon { width: 52px; height: 52px; font-size: 1.4rem; } }
+
+// --- Home: interests in two columns beside the bio; education at the foot of the page
+.two-col-list ul { columns: 2; column-gap: 2rem; padding-left: 1.2rem; }
+@media (max-width: 575.98px) { .two-col-list ul { columns: 1; } }
+.edu-list ul { padding-left: 1.2rem; }
+.edu-list li { margin-bottom: 0.4rem; font-size: 0.95rem; }
+
+// Listings always print a pager, even when everything fits on one page (a
+// lone "1" box). Hide it unless there is a second page to go to.
+.listing-pagination .pagination > li:only-child { display: none; }
+.listing-pagination:not(:has(.pagination > li + li)) { display: none; }
+
+// Quarto fades h4 headings to 90% opacity, which takes the green "More..."
+// links on the home page below 4.5:1. Keep them at full strength.
+#quarto-content main h4 { opacity: 1; }
+
+// Filter box on the Publications and Working Papers pages: its placeholder is
+// the visible label, so it needs readable contrast in both themes.
+.quarto-listing-filter .form-control::placeholder { color: $km-muted; opacity: 1; }
+
+// Category labels on default listings (e.g. "Site news" under Recent posts):
+// Bootstrap's grey is too faint on the dark background.
+// (Selectors mirror Quarto's own so that this rule wins.)
+div.quarto-post .listing-categories .listing-category,
+.quarto-grid-item .listing-categories .listing-category { color: $km-muted; border-color: $km-border; }

@@ -1,0 +1,45 @@
+```{=html}
+<%
+// Working papers (preprints, papers in review, registered protocols), modelled
+// on jepusto.com/working-papers: a thumbnail on the left (the item's cover image
+// if it has one, otherwise an icon for its kind), then title, authors, where and
+// when it appeared, and link buttons. Grouped by kind. Each entry also carries
+// its own status label, because the group headings are hidden while someone
+// is typing in the filter box.
+const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\n/g, "&#10;");
+const icons = { "Journal": "newspaper", "Pre-print": "unlock-fill", "Code": "code-slash", "Data": "table",
+                "Supplement": "box2", "Protocol": "file-earmark-text" };
+const kinds = [
+  { status: "in-review", label: "In review",  one: "In review", icon: "hourglass-split" },
+  { status: "preprint",  label: "Preprints",  one: "Preprint",  icon: "file-earmark-text" },
+  { status: "protocol",  label: "Protocols",  one: "Protocol",  icon: "clipboard-data" },
+];
+%>
+<div class="working-papers">
+<ul class="list">
+<% for (const kind of kinds) { const group = items.filter((i) => i.status === kind.status); if (!group.length) continue; %>
+  <li class="pub-group"><h2><%= kind.label %></h2></li>
+  <% for (const item of group) { %>
+  <li class="wp-item" <%= metadataAttrs(item) %>>
+    <a class="thumb" href="<%= item.path %>" tabindex="-1" aria-hidden="true">
+      <% if (item.image) { %><img src="<%= item.image %>" alt=""><% } else { %><span class="thumb-icon"><i class="bi bi-<%= kind.icon %>"></i></span><% } %>
+    </a>
+    <div class="body">
+      <p class="listing-title"><a href="<%= item.path %>"><%= item.title %></a></p>
+      <p class="listing-author listing-authors_text"><%= item.authors_short_html || item.authors_html %></p>
+      <p class="citation"><span class="listing-venue"><%= item.venue_html %></span><% if (item.venue_html) { %>, <% } %><%= item.year %> <span class="pub-status"><%= kind.one %></span></p>
+      <ul class="publication-links">
+        <% for (const link of (item.links || [])) { %>
+        <li><a class="publication-link btn btn-outline-primary" href="<%= link.url %>"><i class="bi bi-<%= icons[link.text] || 'link-45deg' %>" aria-hidden="true"></i> <%= link.text %></a></li>
+        <% } %>
+        <% if (item.bibtex) { %>
+        <li><button type="button" class="publication-link btn btn-outline-primary bibtex-copy" data-bibtex="<%= esc(item.bibtex.trim()) %>"><i class="bi bi-quote" aria-hidden="true"></i> <span class="bibtex-label">BibTeX</span></button></li>
+        <% } %>
+      </ul>
+    </div>
+  </li>
+  <% } %>
+<% } %>
+</ul>
+</div>
+```

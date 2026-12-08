@@ -3,7 +3,8 @@
 #
 # Turns data/publications.bib into one Quarto page per publication:
 #     publications/<citekey>/index.qmd
-# The Publications listing (publications/index.qmd) then picks these up.
+# Three pages then pick these up: Publications (publications/index.qmd),
+# Working Papers (working-papers.qmd) and Research (research.qmd).
 #
 # How to use
 #   1. Export / edit data/publications.bib (Zotero, Google Scholar, by hand).
@@ -38,9 +39,11 @@ my_family  <- "Morrison"
 my_initial <- "K"
 
 # Columns of the links CSV. `status` is one of: published, in-review, preprint,
-# protocol (a registered protocol; listed under its year with a PROTOCOL chip)
-# (blank = decided from the BibTeX entry type). `categories` is a
-# semicolon-separated list, e.g. "Reporting & appraisal; Meta-research".
+# protocol (a registered protocol). Blank = decided from the BibTeX entry type.
+# Anything other than published is listed on the Working Papers page instead of
+# Publications. `categories` is a semicolon-separated list, e.g.
+# "Ecotoxicology; Evidence synthesis methods". The names must match the section
+# names in research.qmd exactly, or be "Other".
 # `cover` is an optional image path such as images/covers/pnas-119-30.jpg (the
 # journal cover or a figure); it is shown as a thumbnail beside the entry.
 link_cols <- c("key", "status", "preprint", "code", "data", "supplement", "categories", "cover")
@@ -99,7 +102,7 @@ parse_fields <- function(body) {
 }
 
 # Parse a whole .bib file into a tibble: one row per entry, one column per field,
-# plus `type`, `key` and `raw` (the original entry text, used for the BibTeX chip).
+# plus `type`, `key` and `raw` (the original entry text, used for the BibTeX button).
 parse_bib <- function(path) {
   # Drop % comment lines, then work on one long string.
   text  <- read_lines(path) |> discard(\(x) str_detect(x, "^\\s*%")) |> str_c(collapse = "\n")
@@ -259,13 +262,18 @@ write_publication <- function(p) {
   venue_html   <- format_venue(p$journal, p$volume, p$number, p$pages)
   venue_md     <- format_venue(p$journal, p$volume, p$number, p$pages, em = c("*", "*"))
 
-  # Link chips, in display order. A DOI is the PRE-PRINT link for preprints and
-  # the JOURNAL link otherwise. BibTeX is added by the page templates.
-  doi_label <- switch(p$status, "preprint" = "Pre-print", "protocol" = "Protocol", "Journal")
+  # Link buttons, in display order. The entry's own DOI/URL is the PRE-PRINT
+  # link for preprints and papers in review (they have no journal version yet),
+  # the PROTOCOL link for protocols, and the JOURNAL link otherwise. BibTeX is
+  # added by the page templates.
+  doi_label <- switch(p$status, "preprint" = , "in-review" = "Pre-print", "protocol" = "Protocol", "Journal")
+  # Skip the CSV's `preprint` link when the entry's own link is already
+  # labelled PRE-PRINT, so the same button is not shown twice.
+  own_link_is_preprint <- doi_label == "Pre-print" && !is.na(p$doi_url)
   chips <- tribble(
     ~text,        ~url,
     doi_label,    p$doi_url,
-    "Pre-print",  if (p$status == "preprint") NA_character_ else p$preprint,
+    "Pre-print",  if (own_link_is_preprint) NA_character_ else p$preprint,
     "Code",       p$code,
     "Data",       p$data,
     "Supplement", p$supplement
@@ -281,6 +289,9 @@ write_publication <- function(p) {
     str_c("date: ", p$date),
     str_c("year: ", p$year),
     str_c("status: ", p$status),
+    # Unfinished work (preprints, in review, protocols) goes on the Working
+    # Papers page; everything else on Publications.
+    str_c("working_paper: ", if (p$status %in% c("preprint", "in-review", "protocol")) "true" else "false"),
     str_c("description: ", yaml_str(str_c(authors_text, " (", p$year, "). ", coalesce(p$journal, ""), "."))),
     str_c("authors_html: ", yaml_str(authors_html)),
     str_c("authors_text: ", yaml_str(authors_text)),

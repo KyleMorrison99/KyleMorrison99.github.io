@@ -5,6 +5,7 @@ title: "Location-scale meta-analysis and meta-regression as a tool to capture la
 date: 2025-01-01
 year: 2025
 status: published
+working_paper: false
 description: "Nakagawa, S., Mizuno, A., Morrison, K., Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y. (2025). Global Change Biology."
 authors_html: "Nakagawa, S., Mizuno, A., <strong>Morrison, K.</strong>, Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y."
 authors_text: "Nakagawa, S., Mizuno, A., Morrison, K., Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y."
@@ -12,7 +13,7 @@ authors_short_html: "Nakagawa, S., Mizuno, A., <strong>Morrison, K.</strong>, Ri
 venue: "Global Change Biology"
 venue_html: "<em>Global Change Biology</em>, 31(5), e70204"
 categories:
-  - "Methods"
+  - "Evidence synthesis methods"
 links:
   - text: "Pre-print"
     url: "https://doi.org/10.32942/X2263F"

@@ -1,6 +1,6 @@
 # Defaults for every news item.
 page-layout: article
 date-format: "YYYY"   # TODO KYLE: change to "D MMMM YYYY" once items have real dates
-# News cards are text-only. To give an item a thumbnail, add to its YAML:
+# News items are text-only. To give an item a thumbnail, add to its YAML:
 #   image: /images/your-image.jpg
 #   image-alt: "Describe the image"

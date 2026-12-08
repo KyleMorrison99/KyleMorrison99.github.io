@@ -3,7 +3,7 @@ title: "MATES"
 subtitle: "A tool for appraising the completeness with which a meta-analysis has been reported"
 description: "A 14-item tool for appraising how completely a meta-analysis has been reported."
 order: 1
-# Card header: a Bootstrap icon until a real image is supplied.
+# Tile next to the tool name: a Bootstrap icon until a real image is supplied.
 # TODO KYLE: for a picture instead, replace `icon:` with
 #   image: /images/your-image.jpg
 #   image-alt: "Describe the image"

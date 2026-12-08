@@ -8,7 +8,7 @@ kind: "Discussion session"
 event: "AIMOS conference"
 # TODO KYLE: add the city and country, e.g. location: "Edmonton, Canada"
 location: ""
-# Link chips. Uncomment and fill in (put files in /files/):
+# Link buttons. Uncomment and fill in (put files in /files/):
 # links:
 #   - text: Slides
 #     url: /files/your-slides.pdf

@@ -17,9 +17,11 @@ You need Quarto, and R with `tidyverse` and `here` (only for the publications sc
 | What | Where |
 |---|---|
 | Navbar, footer, theme, search | `_quarto.yml` |
-| Colours, fonts, chips, cards | `styles/custom.scss` (dark-mode colours: `styles/custom-dark.scss`) |
+| Colours, fonts, link buttons, list layouts | `styles/custom.scss` (dark-mode colours: `styles/custom-dark.scss`) |
 | Home page | `index.qmd` |
-| Listing layouts (publications, talks, cards) | `_ejs/*.ejs` |
+| Research sections | `research.qmd` |
+| Working Papers page | `working-papers.qmd` (filled automatically, see below) |
+| Listing layouts (publications, working papers, talks, tools) | `_ejs/*.ejs` |
 | Publication source data | `data/publications.bib`, `data/publication_links.csv` |
 | Images, CV and slides | `images/`, `files/` |
 
@@ -30,15 +32,23 @@ You need Quarto, and R with `tidyverse` and `here` (only for the publications sc
 1. Add the entry to `data/publications.bib` (export from Zotero or Google Scholar). Journal articles use `@article`; preprints use `@misc` with `howpublished = {Server name}`.
 2. Run `Rscript R/build_publications.R`. It writes `publications/<citekey>/index.qmd` and adds a blank row for the new key to `data/publication_links.csv`.
 3. Optional: fill in that row, then re-run the script.
-   - `status`: `published`, `in-review`, `preprint` or `protocol` (blank = decided from the entry type)
-   - `preprint`, `code`, `data`, `supplement`: URLs, each becomes a link chip
+   - `status`: `published`, `in-review`, `preprint` or `protocol` (blank = decided from the entry type). Anything not `published` is listed on the Working Papers page instead of Publications; change it to `published` when the paper is out.
+   - `preprint`, `code`, `data`, `supplement`: URLs, each becomes a link button
    - `cover`: path to an image in the repo, e.g. `images/covers/pnas-119-30.jpg` (journal cover or a figure); shown as a thumbnail
-   - `categories`: separated by `;`. The Research page uses `Reporting & appraisal`, `Chemical pollution & health` and `Meta-research`.
+   - `categories`: separated by `;`. Use the research section names exactly: `Ecotoxicology`, `Environmental health`, `Evidence synthesis methods`, `Reporting guidance`, or `Other` for papers that fit none. A paper can have more than one. They decide which section of the Research page lists the paper, and they are the filter on the Publications page.
 4. Commit the `.bib`, the `.csv` and the `publications/` folder.
 
 Never edit `publications/<citekey>/index.qmd` by hand: it is overwritten on every run. The script never changes existing rows of the CSV.
 
 To remove a publication, delete it from the `.bib` and delete its folder in `publications/`.
+
+### Move a working paper to Publications
+
+The Working Papers page lists every entry whose status is `preprint`, `in-review` or `protocol`; the Publications page lists the rest. When a paper comes out: update its entry in `data/publications.bib` (change `@misc` to `@article`, add the journal, volume, pages and DOI), set `status` to `published` (or leave it blank) in `data/publication_links.csv`, put the preprint's URL in the `preprint` column if you want to keep that link, and re-run `Rscript R/build_publications.R`.
+
+### Add or rename a research section
+
+Sections live in `research.qmd`: each has a `listing` block in the YAML at the top (with a `category`) and a heading, paragraph and `::: {#id}` block in the text. The `category` must match, letter for letter, a name used in the `categories` column of `data/publication_links.csv`. To rename a section, change the name in both places and re-run the script.
 
 ### Add a talk
 
@@ -58,7 +68,7 @@ Replace `files/Morrison_CV.pdf` with the new PDF, keeping the same file name.
 
 ### Change the photo or banners
 
-Put the image in `images/` and update the path and alt text in `index.qmd` (headshot), `research.qmd` or `tools/index.qmd` (banners), or the `image:` line of a tool page (cards).
+Put the image in `images/` and update the path and alt text in `index.qmd` (headshot), `research.qmd` or `tools/index.qmd` (banners), or a tool page: swap its `icon:` line for `image:` and `image-alt:` (the comment at the top of each tool page shows how).
 
 ### Redeploy
 
@@ -66,6 +76,6 @@ Commit and push to `main`. The workflow in `.github/workflows/publish.yml` build
 
 ## One-time GitHub setup
 
-1. Create the repo as `KyleMorrison99/KyleMorrison99.github.io` so the site is served from `https://kylemorrison99.github.io`.
+1. The repo is `KyleMorrison99/KyleMorrison99.github.io`, so the site is served from `https://kylemorrison99.github.io`.
 2. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. Custom domain (optional): add a file called `CNAME` containing the domain, add `CNAME` under `resources:` in `_quarto.yml`, set the domain in Settings → Pages, and update `site-url`.

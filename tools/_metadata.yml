@@ -1,4 +1,4 @@
 # Defaults for the tool pages.
 # Lets the CSS hide the duplicated description in the title block
-# (the description is still used on the cards).
+# (the description is still used in the Tools list and on the home page).
 body-classes: tool-page

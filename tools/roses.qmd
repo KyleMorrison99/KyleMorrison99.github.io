@@ -3,7 +3,7 @@ title: "ROSES update"
 subtitle: "Updating the ROSES reporting standards for environmental evidence syntheses"
 description: "An update of the ROSES reporting standards for environmental evidence syntheses, which I am leading."
 order: 3
-# Card header: a Bootstrap icon until a real image is supplied.
+# Tile next to the tool name: a Bootstrap icon until a real image is supplied.
 # TODO KYLE: for a picture instead, replace `icon:` with
 #   image: /images/your-image.jpg
 #   image-alt: "Describe the image"

@@ -1,0 +1,9 @@
+# Quarto build output and caches (the site is built by GitHub Actions)
+/.quarto/
+/_site/
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+# OS
+.DS_Store

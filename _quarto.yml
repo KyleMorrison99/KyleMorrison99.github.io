@@ -1,0 +1,87 @@
+# =============================================================================
+# Site-wide configuration for Kyle Morrison's personal academic website.
+# Docs: https://quarto.org/docs/websites/
+# =============================================================================
+
+project:
+  type: website
+  # Files that are not referenced from a .qmd but must still be copied into
+  # _site/ (CV, slides, posters; add CNAME here if a custom domain is set up).
+  resources:
+    - "files/**"
+    - ".nojekyll"
+  # Rendered explicitly so helper folders (README, TODO, templates) are skipped.
+  render:
+    - "*.qmd"
+    - "tools/"
+    - "publications/"
+    - "presentations/"
+    - "posts/"
+    - "news/"
+    - "!README.md"
+    - "!TODO.md"
+
+# Posts that run R code are executed once on your machine and the results are
+# cached in _freeze/ (commit that folder). GitHub Actions then never needs R.
+execute:
+  freeze: auto
+
+website:
+  title: "Kyle Morrison"
+  description: "PhD candidate in evidence synthesis and meta-research for environmental science and toxicology."
+  # TODO KYLE: confirm GitHub username / repo name. For the site to live at the
+  # root URL the repo must be called <username>.github.io exactly. The RSS
+  # feeds and social cards use this URL.
+  site-url: https://kylemorrison.github.io
+  # TODO KYLE: uncomment once the repo exists (adds the "Source" link target).
+  # repo-url: https://github.com/kylemorrison/kylemorrison.github.io
+  open-graph: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+
+  navbar:
+    # Order agreed in the brief. Search and the light/dark toggle are added
+    # automatically on the right. Collapses to a hamburger below the lg width.
+    collapse-below: lg
+    left:
+      - text: Research
+        href: research.qmd
+      - text: Tools
+        href: tools/index.qmd
+      - text: Publications
+        href: publications/index.qmd
+      - text: Presentations
+        href: presentations/index.qmd
+      - text: Posts
+        href: posts/index.qmd
+      - text: News
+        href: news/index.qmd
+      - text: Service
+        href: service.qmd
+      - text: CV
+        # Direct link to the PDF. To update the CV, replace this file.
+        href: files/Morrison_CV.pdf
+      - text: Contact
+        href: contact.qmd
+
+  page-footer:
+    left: |
+      © Kyle Morrison · Member of [COSSEE](https://cossee.org)
+    right: |
+      [Posts RSS](/posts/index.xml) · [Publications RSS](/publications/index.xml) · Made with [Quarto](https://quarto.org/)
+
+format:
+  html:
+    # Light = cosmo, dark = darkly; both are re-coloured by styles/custom.scss.
+    # custom-dark.scss only overrides the colour variables for dark mode.
+    theme:
+      light: [cosmo, styles/custom.scss]
+      dark: [darkly, styles/custom.scss, styles/custom-dark.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: false
+    # Fonts (Roboto body, Poppins headings) and the BibTeX copy-button script.
+    include-in-header: scripts/fonts.html
+    include-after-body: scripts/bibtex-copy.html

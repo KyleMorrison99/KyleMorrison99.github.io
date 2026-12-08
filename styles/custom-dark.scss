@@ -1,0 +1,12 @@
+/*-- scss:defaults --*/
+// Dark-mode colour overrides. Loaded after custom.scss (see _quarto.yml), so
+// these values replace the light-mode defaults; all rules stay in custom.scss.
+$km-bg:      #1B2420;   // page background (green-tinted dark)
+$km-band:    #243029;   // section bands and cards
+$km-text:    #E8EDE9;   // body text      (13.4:1 on bg)
+$km-accent:  #7FC796;   // links, chips   (8.0:1 on bg, 6.9:1 on band)
+$km-on-accent: #1B2420; // text on a filled chip/button
+$km-muted:   #A9B8AE;   // dates, meta    (7.7:1 on bg)
+$km-gold:    #D9B84A;   // active nav underline
+$km-nav-bg:  #141B18;
+$km-border:  #3A4A41;

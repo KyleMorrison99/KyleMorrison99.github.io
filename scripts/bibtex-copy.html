@@ -1,0 +1,22 @@
+<script>
+// BibTeX chip: copies the entry stored in the button's data-bibtex attribute
+// to the clipboard and confirms in text (not by colour alone). If the
+// clipboard is unavailable, falls back to showing the entry in a prompt.
+document.addEventListener("click", function (e) {
+  const btn = e.target.closest(".bibtex-copy");
+  if (!btn) return;
+  const entry = btn.getAttribute("data-bibtex");
+  const label = btn.querySelector(".bibtex-label");
+  const done = function () {
+    label.textContent = "Copied ✓";
+    setTimeout(function () { label.textContent = "BibTeX"; }, 2000);
+  };
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(entry).then(done, function () {
+      window.prompt("Copy the BibTeX entry:", entry);
+    });
+  } else {
+    window.prompt("Copy the BibTeX entry:", entry);
+  }
+});
+</script>

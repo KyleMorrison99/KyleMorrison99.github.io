@@ -1,10 +1,11 @@
 ```{=html}
 <%
-// "Selected publications" for one research theme (research.qmd), same layout
-// as the Publications page but without link buttons.
-// template-params: category (which papers), max (how many).
+// Papers for one research section (research.qmd), same layout as the
+// Publications page but without link buttons.
+// template-params: category (which papers; must match a category in
+// data/publication_links.csv), max (optional: show only the newest N).
 const wanted = templateParams.category;
-const max = templateParams.max || 5;
+const max = templateParams.max || Infinity;
 const chosen = items.filter((i) => (i.categories || []).includes(wanted)).slice(0, max);
 %>
 <div class="publications">
@@ -17,6 +18,7 @@ const chosen = items.filter((i) => (i.categories || []).includes(wanted)).slice(
       <p class="listing-author"><%= item.authors_short_html || item.authors_html %></p>
       <p class="citation"><%= item.venue_html %>
         <% if (item.status === "preprint") { %><span class="pub-status">Preprint</span><% } %>
+        <% if (item.status === "in-review") { %><span class="pub-status">In review</span><% } %>
         <% if (item.status === "protocol") { %><span class="pub-status">Protocol</span><% } %>
       </p>
     </div>

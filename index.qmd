@@ -77,21 +77,11 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 
 [TODO: draft bio — please review and rewrite]{.todo}
 
-:::: {.grid}
-
-::: {.g-col-12 .g-col-md-6}
-## Education
-
-- PhD, Environmental Sciences | [2025–present]{.nowrap} <br> [University of Alberta, Canada]{.edu-meta}
-- PhD, Environmental Sciences | [2022–2025]{.nowrap} <br> [UNSW Sydney, Australia (continued at Alberta)]{.edu-meta}
-- MSc, Zoology (First Class) | [2017–2021]{.nowrap} <br> [Queen's University Belfast, UK]{.edu-meta}
-:::
-
-::: {.g-col-12 .g-col-md-6}
 ## Interests
 
 <!-- TODO KYLE: confirm this list. -->
 
+::: {.two-col-list}
 - Meta-analysis
 - Evidence synthesis
 - Reporting guidelines
@@ -100,8 +90,6 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 - Ecotoxicology
 - Open science
 :::
-
-::::
 
 :::
 
@@ -125,3 +113,14 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 :::
 
 #### [More posts...](posts/index.qmd)
+
+# Education
+
+<!-- Kept at the bottom of the page on purpose (not front and centre).
+     TODO KYLE: confirm how the two PhD entries should read (see TODO.md). -->
+
+::: {.edu-list}
+- PhD, Environmental Sciences | [2025–present]{.nowrap} <br> [University of Alberta, Canada]{.edu-meta}
+- PhD, Environmental Sciences | [2022–2025]{.nowrap} <br> [UNSW Sydney, Australia (continued at Alberta)]{.edu-meta}
+- MSc, Zoology (First Class) | [2017–2021]{.nowrap} <br> [Queen's University Belfast, UK]{.edu-meta}
+:::

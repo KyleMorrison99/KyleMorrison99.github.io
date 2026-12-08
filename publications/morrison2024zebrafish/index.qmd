@@ -10,6 +10,8 @@ authors_html: "<strong>Morrison, K.</strong>, Yang, Y., Santana, M., Lagisz, M.,
 authors_text: "Morrison, K., Yang, Y., Santana, M., Lagisz, M., Nakagawa, S."
 venue: "Environmental Pollution"
 venue_html: "<em>Environmental Pollution</em>, 347, 123630"
+image: "/images/covers/environmental-pollution-376.png"
+image-alt: "Cover image for Environmental Pollution."
 categories:
   - "Chemical pollution & health"
 bibtex: |
@@ -22,6 +24,8 @@ bibtex: |
     pages   = {123630}
   }
 ---
+
+![](/images/covers/environmental-pollution-376.png){.pub-cover-large fig-alt="Cover image for Environmental Pollution."}
 
 **Morrison, K.**, Yang, Y., Santana, M., Lagisz, M., Nakagawa, S. (2024). A systematic evidence map and bibliometric analysis of the behavioural impacts of pesticide exposure on zebrafish. *Environmental Pollution*, 347, 123630.
 

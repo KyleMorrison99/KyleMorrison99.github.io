@@ -8,6 +8,7 @@ status: published
 description: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). Royal Society Open Science."
 authors_html: "Pollo, P., Martinig, A., Mizuno, A., <strong>Morrison, K.</strong>, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
 authors_text: "Pollo, P., Martinig, A., Mizuno, A., Morrison, K., Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S."
+authors_short_html: "Pollo, P., Martinig, A., Mizuno, A., <strong>Morrison, K.</strong>, Pottier, P., Ricolfi, L., … Nakagawa, S. <span class=\"author-count\">(12 authors)</span>"
 venue: "Royal Society Open Science"
 venue_html: "<em>Royal Society Open Science</em>, 12(10), 250759"
 categories:

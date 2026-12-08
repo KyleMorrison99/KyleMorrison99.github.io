@@ -8,6 +8,7 @@ status: protocol
 description: "Morrison, K., Macura, B., Grainger, M., Nakagawa, S. (2026). EQUATOR Network."
 authors_html: "<strong>Morrison, K.</strong>, Macura, B., Grainger, M., Nakagawa, S."
 authors_text: "Morrison, K., Macura, B., Grainger, M., Nakagawa, S."
+authors_short_html: "<strong>Morrison, K.</strong>, Macura, B., Grainger, M., Nakagawa, S."
 venue: "EQUATOR Network"
 venue_html: "<em>EQUATOR Network</em>"
 categories:

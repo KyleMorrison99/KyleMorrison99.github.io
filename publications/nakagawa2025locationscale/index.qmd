@@ -8,6 +8,7 @@ status: published
 description: "Nakagawa, S., Mizuno, A., Morrison, K., Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y. (2025). Global Change Biology."
 authors_html: "Nakagawa, S., Mizuno, A., <strong>Morrison, K.</strong>, Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y."
 authors_text: "Nakagawa, S., Mizuno, A., Morrison, K., Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y."
+authors_short_html: "Nakagawa, S., Mizuno, A., <strong>Morrison, K.</strong>, Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y."
 venue: "Global Change Biology"
 venue_html: "<em>Global Change Biology</em>, 31(5), e70204"
 categories:

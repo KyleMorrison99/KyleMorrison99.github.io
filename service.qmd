@@ -20,35 +20,41 @@ toc: true
 
 I have reviewed for:
 
-- *Biological Reviews*
-- *Environmental Evidence*
-- *Journal of Applied Ecology*
-- *Environment International*
+::: {.tag-list .journal-tags}
 - *Aquatic Toxicology*
-- *Environmental Pollution*
-- *Functional Ecology*
 - *Applied Ecology*
+- *Biological Reviews*
+- *Environment International*
+- *Environmental Evidence*
+- *Environmental Pollution*
 - *Environmental Science & Technology*
+- *Functional Ecology*
+- *Journal of Applied Ecology*
+:::
 
 <!-- TODO KYLE: "Applied Ecology" is listed in your CV as well as "Journal of Applied Ecology" - confirm it is a separate journal. -->
 
 ## Teaching
 
-- Teaching seminar, "How to transparently design a meta-science project", International Society of Limnology (2025)
-- Teaching seminar, "How to transparently design a meta-science project", BEES, UNSW Sydney (2024)
-- Teaching Assistant [TODO: courses and years]{.todo}
+::: {.dated-list}
+- [2025]{.yr} Teaching seminar, "How to transparently design a meta-science project", International Society of Limnology
+- [2024]{.yr} Teaching seminar, "How to transparently design a meta-science project", BEES, UNSW Sydney
+- [—]{.yr} Teaching Assistant [TODO: courses and years]{.todo}
+:::
 
 ## Awards and grants
 
 <!-- Amounts from the CV are left out here on purpose; add them back if you want them public. -->
 
-- Donald M Ross Scholarship, research excellence award [TODO: year]{.todo}
-- SETAC: Best student oral presentation (2025)
-- SETAC: Travel grant (2025)
-- Society for Experimental Biology (SEB): Travel grant (2024)
-- UNSW Evolution & Ecology Research Centre (E&ERC): Best student paper award, runner-up (2024)
-- SETAC: Travel grant (2023)
-- UNSW Evolution & Ecology Research Centre (E&ERC): Research grant (2023)
-- UNSW Evolution & Ecology Research Centre (E&ERC): Travel grant (2023)
-- UNSW HDR Development and Research Training Grant (2023)
-- Queen's University Belfast: Travel grant (2020)
+::: {.dated-list}
+- [—]{.yr} Donald M Ross Scholarship, research excellence award [TODO: year]{.todo}
+- [2025]{.yr} SETAC: Best student oral presentation
+- [2025]{.yr} SETAC: Travel grant
+- [2024]{.yr} Society for Experimental Biology (SEB): Travel grant
+- [2024]{.yr} UNSW Evolution & Ecology Research Centre (E&ERC): Best student paper award, runner-up
+- [2023]{.yr} SETAC: Travel grant
+- [2023]{.yr} UNSW Evolution & Ecology Research Centre (E&ERC): Research grant
+- [2023]{.yr} UNSW Evolution & Ecology Research Centre (E&ERC): Travel grant
+- [2023]{.yr} UNSW HDR Development and Research Training Grant
+- [2020]{.yr} Queen's University Belfast: Travel grant
+:::

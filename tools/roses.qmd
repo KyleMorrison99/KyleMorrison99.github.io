@@ -1,10 +1,14 @@
 ---
 title: "ROSES update"
 subtitle: "Updating the ROSES reporting standards for environmental evidence syntheses"
-description: "In progress: an update of the ROSES reporting standards, which I am leading."
+description: "An update of the ROSES reporting standards for environmental evidence syntheses, which I am leading."
 order: 3
-image: /images/card-roses.svg
-image-alt: "Placeholder illustration for the ROSES update."
+# Card header: a Bootstrap icon until a real image is supplied.
+# TODO KYLE: for a picture instead, replace `icon:` with
+#   image: /images/your-image.jpg
+#   image-alt: "Describe the image"
+icon: arrow-repeat
+status_label: "In progress"
 page-layout: article
 toc: true
 ---

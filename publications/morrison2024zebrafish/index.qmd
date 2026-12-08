@@ -8,6 +8,7 @@ status: published
 description: "Morrison, K., Yang, Y., Santana, M., Lagisz, M., Nakagawa, S. (2024). Environmental Pollution."
 authors_html: "<strong>Morrison, K.</strong>, Yang, Y., Santana, M., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Yang, Y., Santana, M., Lagisz, M., Nakagawa, S."
+authors_short_html: "<strong>Morrison, K.</strong>, Yang, Y., Santana, M., Lagisz, M., Nakagawa, S."
 venue: "Environmental Pollution"
 venue_html: "<em>Environmental Pollution</em>, 347, 123630"
 image: "/images/covers/environmental-pollution-376.png"

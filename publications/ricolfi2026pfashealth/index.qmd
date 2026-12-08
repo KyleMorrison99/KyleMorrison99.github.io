@@ -8,6 +8,7 @@ status: preprint
 description: "Ricolfi, L., Yang, Y., Morrison, K., Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S. (2026). EarthArXiv."
 authors_html: "Ricolfi, L., Yang, Y., <strong>Morrison, K.</strong>, Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S."
 authors_text: "Ricolfi, L., Yang, Y., Morrison, K., Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S."
+authors_short_html: "Ricolfi, L., Yang, Y., <strong>Morrison, K.</strong>, Marjerrison, N., Wojewodzic, M.W., Lagisz, M., Nakagawa, S."
 venue: "EarthArXiv"
 venue_html: "<em>EarthArXiv</em>"
 categories:

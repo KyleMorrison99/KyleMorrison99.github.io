@@ -8,6 +8,7 @@ status: published
 description: "Lagisz, M., Mizuno, A., Morrison, K., Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S. (2026). Research Synthesis Methods."
 authors_html: "Lagisz, M., Mizuno, A., <strong>Morrison, K.</strong>, Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S."
 authors_text: "Lagisz, M., Mizuno, A., Morrison, K., Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S."
+authors_short_html: "Lagisz, M., Mizuno, A., <strong>Morrison, K.</strong>, Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S."
 venue: "Research Synthesis Methods"
 venue_html: "<em>Research Synthesis Methods</em>"
 categories:

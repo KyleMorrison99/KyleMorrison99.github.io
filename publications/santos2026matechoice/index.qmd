@@ -8,6 +8,7 @@ status: published
 description: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al. (2026). Biology Open."
 authors_html: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al."
 authors_text: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al."
+authors_short_html: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., et al."
 venue: "Biology Open"
 venue_html: "<em>Biology Open</em>, 15(10), bio062878"
 categories:

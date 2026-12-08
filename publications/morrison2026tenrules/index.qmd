@@ -8,6 +8,7 @@ status: published
 description: "Morrison, K., Lagisz, M. (2026). PLOS Computational Biology."
 authors_html: "<strong>Morrison, K.</strong>, Lagisz, M."
 authors_text: "Morrison, K., Lagisz, M."
+authors_short_html: "<strong>Morrison, K.</strong>, Lagisz, M."
 venue: "PLOS Computational Biology"
 venue_html: "<em>PLOS Computational Biology</em>, 22(10), e1014841"
 categories:

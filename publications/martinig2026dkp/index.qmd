@@ -8,6 +8,7 @@ status: published
 description: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., Morrison, K., Petersohn, M., Pottier, P., Nakagawa, S., Pollo, P., Ricolfi, L., et al. (2026). BMC Biology."
 authors_html: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., <strong>Morrison, K.</strong>, Petersohn, M., Pottier, P., Nakagawa, S., Pollo, P., Ricolfi, L., et al."
 authors_text: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., Morrison, K., Petersohn, M., Pottier, P., Nakagawa, S., Pollo, P., Ricolfi, L., et al."
+authors_short_html: "Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., <strong>Morrison, K.</strong>, Petersohn, M., et al."
 venue: "BMC Biology"
 venue_html: "<em>BMC Biology</em>, 24(1), 48"
 categories:

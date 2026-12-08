@@ -8,6 +8,7 @@ status: published
 description: "Lenz, A., Mizuno, A., Lundgren, E., Morrison, K., Ortega, S., Lagisz, M., Nakagawa, S. (2026). Environmental Science and Pollution Research."
 authors_html: "Lenz, A., Mizuno, A., Lundgren, E., <strong>Morrison, K.</strong>, Ortega, S., Lagisz, M., Nakagawa, S."
 authors_text: "Lenz, A., Mizuno, A., Lundgren, E., Morrison, K., Ortega, S., Lagisz, M., Nakagawa, S."
+authors_short_html: "Lenz, A., Mizuno, A., Lundgren, E., <strong>Morrison, K.</strong>, Ortega, S., Lagisz, M., Nakagawa, S."
 venue: "Environmental Science and Pollution Research"
 venue_html: "<em>Environmental Science and Pollution Research</em>"
 categories:

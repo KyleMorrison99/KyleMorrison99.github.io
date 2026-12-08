@@ -1,16 +1,26 @@
 ```{=html}
 <%
-// Cards (featured work, news): image on top, optional date, title, text,
-// "Read more →". 3 per row on desktop, 1 on mobile (see .km-cards in the SCSS).
+// Cards (featured work, news). 3 per row on desktop, 1 on mobile.
+// Header, in order of preference:
+//   image:  a real photo/illustration (image-alt required)
+//   icon:   a Bootstrap icon name (https://icons.getbootstrap.com), shown in a
+//           green header band. Used until real images exist.
+//   neither: a compact text-only card (news items).
 // template-params: show_date (true/false).
+const showDate = typeof templateParams !== "undefined" && templateParams && templateParams.show_date;
 %>
 <ul class="km-cards">
 <% for (const item of items) { %>
-  <li class="km-card">
-    <% if (item.image) { %><img src="<%= item.image %>" alt="<%= item['image-alt'] || '' %>"><% } %>
+  <li class="km-card<% if (!item.image && !item.icon) { %> km-card-text-only<% } %>">
+    <% if (item.image) { %>
+      <img src="<%= item.image %>" alt="<%= item['image-alt'] || '' %>">
+    <% } else if (item.icon) { %>
+      <div class="km-card-icon" aria-hidden="true"><i class="bi bi-<%= item.icon %>"></i></div>
+    <% } %>
     <div class="km-card-body">
-      <% if (typeof templateParams !== "undefined" && templateParams && templateParams.show_date && (item.date_display || item.date)) { %><p class="km-card-date"><%= item.date_display || item.date %></p><% } %>
-      <p class="km-card-title"><%= item.title %></p>
+      <% if (showDate && (item.date_display || item.date)) { %><p class="km-card-date"><%= item.date_display || item.date %></p><% } %>
+      <% if (item.status_label) { %><p class="km-card-status"><%= item.status_label %></p><% } %>
+      <p class="km-card-title"><a href="<%= item.path %>"><%= item.title %></a></p>
       <% if (item.description) { %><p class="km-card-text"><%= item.description %></p><% } %>
       <a class="km-card-more" href="<%= item.path %>" aria-label="Read more: <%= item.title %>">Read more →</a>
     </div>

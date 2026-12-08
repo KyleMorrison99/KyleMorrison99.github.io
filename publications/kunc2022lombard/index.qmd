@@ -8,6 +8,7 @@ status: published
 description: "Kunc, H.P., Morrison, K., Schmidt, R. (2022). Proceedings of the National Academy of Sciences."
 authors_html: "Kunc, H.P., <strong>Morrison, K.</strong>, Schmidt, R."
 authors_text: "Kunc, H.P., Morrison, K., Schmidt, R."
+authors_short_html: "Kunc, H.P., <strong>Morrison, K.</strong>, Schmidt, R."
 venue: "Proceedings of the National Academy of Sciences"
 venue_html: "<em>Proceedings of the National Academy of Sciences</em>, 119(30), e2117809119"
 categories:

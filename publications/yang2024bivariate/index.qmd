@@ -8,6 +8,7 @@ status: preprint
 description: "Yang, Y., Williams, C., Senior, A.M., Morrison, K., Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S. (2024). bioRxiv."
 authors_html: "Yang, Y., Williams, C., Senior, A.M., <strong>Morrison, K.</strong>, Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S."
 authors_text: "Yang, Y., Williams, C., Senior, A.M., Morrison, K., Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S."
+authors_short_html: "Yang, Y., Williams, C., Senior, A.M., <strong>Morrison, K.</strong>, Ricolfi, L., Pan, J., Lagisz, M., Nakagawa, S."
 venue: "bioRxiv"
 venue_html: "<em>bioRxiv</em>"
 categories:

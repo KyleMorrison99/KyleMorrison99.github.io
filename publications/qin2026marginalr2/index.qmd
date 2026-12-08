@@ -8,6 +8,7 @@ status: preprint
 description: "Qin, H., Mizuno, A., Morrison, K., White, A.K., Nakagawa, S. (2026). arXiv."
 authors_html: "Qin, H., Mizuno, A., <strong>Morrison, K.</strong>, White, A.K., Nakagawa, S."
 authors_text: "Qin, H., Mizuno, A., Morrison, K., White, A.K., Nakagawa, S."
+authors_short_html: "Qin, H., Mizuno, A., <strong>Morrison, K.</strong>, White, A.K., Nakagawa, S."
 venue: "arXiv"
 venue_html: "<em>arXiv</em>"
 categories:

@@ -8,6 +8,7 @@ status: published
 description: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Nature Sustainability."
 authors_html: "<strong>Morrison, K.</strong>, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
+authors_short_html: "<strong>Morrison, K.</strong>, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S."
 venue: "Nature Sustainability"
 venue_html: "<em>Nature Sustainability</em>, 8(11), 1270–1279"
 image: "/images/covers/nature-sustainability-8-11.png"

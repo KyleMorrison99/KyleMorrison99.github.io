@@ -3,8 +3,11 @@ title: "The OCP map"
 subtitle: "A map of meta-analyses on organochlorine pesticides and their methodological quality"
 description: "A map of meta-analyses on organochlorine pesticides, and an assessment of their methodological quality."
 order: 2
-image: /images/card-ocp-map.svg
-image-alt: "Placeholder illustration for the organochlorine pesticide map."
+# Card header: a Bootstrap icon until a real image is supplied.
+# TODO KYLE: for a picture instead, replace `icon:` with
+#   image: /images/your-image.jpg
+#   image-alt: "Describe the image"
+icon: map
 page-layout: article
 toc: true
 ---

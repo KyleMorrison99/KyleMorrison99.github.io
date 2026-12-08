@@ -8,6 +8,7 @@ status: published
 description: "Macartney, E.L., Morrison, K., Snook, R.R., Lagisz, M., Nakagawa, S. (2024). Evolution."
 authors_html: "Macartney, E.L., <strong>Morrison, K.</strong>, Snook, R.R., Lagisz, M., Nakagawa, S."
 authors_text: "Macartney, E.L., Morrison, K., Snook, R.R., Lagisz, M., Nakagawa, S."
+authors_short_html: "Macartney, E.L., <strong>Morrison, K.</strong>, Snook, R.R., Lagisz, M., Nakagawa, S."
 venue: "Evolution"
 venue_html: "<em>Evolution</em>, 78(3), 497–510"
 categories:

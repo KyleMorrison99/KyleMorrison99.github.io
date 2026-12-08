@@ -1,6 +1,6 @@
 ---
 title: "Kyle Morrison"
-subtitle: "PhD candidate · Evidence synthesis & meta-research"
+subtitle: "PhD candidate · Evidence synthesis & meta‑research"
 # TODO KYLE: replace with your own photo (e.g. images/headshot.jpg) and update the alt text.
 image: images/headshot-placeholder.svg
 image-alt: "Placeholder for a portrait photo of Kyle Morrison."
@@ -62,8 +62,8 @@ listing:
     contents: "posts/*/index.qmd"
     sort: "date desc"
     max-items: 3
-    type: default
-    fields: [date, title, description, categories]
+    type: custom
+    template: _ejs/post-list.ejs
     date-format: "D MMMM YYYY"
 ---
 
@@ -81,12 +81,14 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 ::: {}
 ### Education
 
-- **PhD, Environmental Sciences** | 2025 – present
-  [University of Alberta, Edmonton, Canada]{.edu-meta}
-- **PhD, Environmental Sciences** | 2022 – 2025
-  [University of New South Wales, Sydney, Australia (continued at Alberta)]{.edu-meta}
-- **Master of Science, Zoology** (First Class) | 2017 – 2021
-  [Queen's University Belfast, Northern Ireland]{.edu-meta}
+::: {.edu-list}
+- **PhD, Environmental Sciences**
+  [University of Alberta, Canada · [2025–present]{.nowrap}]{.edu-meta}
+- **PhD, Environmental Sciences**
+  [UNSW Sydney, Australia · [2022–2025]{.nowrap} (continued at Alberta)]{.edu-meta}
+- **MSc, Zoology** (First Class)
+  [Queen's University Belfast, UK · [2017–2021]{.nowrap}]{.edu-meta}
+:::
 :::
 
 ::: {}
@@ -94,6 +96,7 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 
 <!-- TODO KYLE: confirm this list. -->
 
+::: {.tag-list}
 - Meta-analysis
 - Evidence synthesis
 - Reporting guidelines
@@ -104,6 +107,7 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 :::
 :::
 
+:::
 :::
 
 ::: {.band}

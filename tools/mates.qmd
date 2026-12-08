@@ -3,8 +3,11 @@ title: "MATES"
 subtitle: "A tool for appraising the completeness with which a meta-analysis has been reported"
 description: "A 14-item tool for appraising how completely a meta-analysis has been reported."
 order: 1
-image: /images/card-mates.svg
-image-alt: "Placeholder illustration for MATES."
+# Card header: a Bootstrap icon until a real image is supplied.
+# TODO KYLE: for a picture instead, replace `icon:` with
+#   image: /images/your-image.jpg
+#   image-alt: "Describe the image"
+icon: clipboard2-check
 page-layout: article
 toc: true
 ---
@@ -15,6 +18,21 @@ toc: true
   <li><a class="chip" href="../publications/morrison2026mates/index.html">Citation &amp; BibTeX</a></li>
 </ul>
 ```
+
+::: {.fact-tiles}
+::: {.fact}
+[14]{.fact-num}
+[reporting items]{.fact-label}
+:::
+::: {.fact}
+[Delphi]{.fact-num}
+[developed with experts and journal editors]{.fact-label}
+:::
+::: {.fact}
+[50]{.fact-num}
+[meta-analyses used to test repeatability]{.fact-label}
+:::
+:::
 
 ## What it is
 

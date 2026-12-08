@@ -8,6 +8,7 @@ status: preprint
 description: "Morrison, K., Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S. (2026). EcoEvoRxiv."
 authors_html: "<strong>Morrison, K.</strong>, Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S."
 authors_text: "Morrison, K., Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S."
+authors_short_html: "<strong>Morrison, K.</strong>, Ricolfi, L., Gross, I., Mizuno, A., Pollo, P., Purgar, M., Lagisz, M., Nakagawa, S."
 venue: "EcoEvoRxiv"
 venue_html: "<em>EcoEvoRxiv</em>"
 categories:

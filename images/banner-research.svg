@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" width="1600" height="480" role="img" aria-label="Research banner placeholder image">
-  <rect width="1600" height="480" fill="#DCE5DB"/>
-  <path d="M0 360.0 Q 400.0 264.0 800.0 345.59999999999997 T 1600 297.6 V 480 H 0 Z" fill="#3E7A4F" opacity="0.35"/>
-  <path d="M0 422.4 Q 480.0 336.0 960.0 412.8 T 1600 384.0 V 480 H 0 Z" fill="#203127" opacity="0.35"/>
-  <text x="800.0" y="201.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="53" font-weight="bold" fill="#203127">Research banner</text>
-  <text x="800.0" y="249.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" fill="#203127">placeholder image</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" width="1600" height="420" role="img" aria-label="Banner illustration of rolling green hills (placeholder until a photograph is supplied)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4EFE6"/><stop offset="1" stop-color="#CFE0D3"/></linearGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#sky)"/>
+  <path d="M0 250 C 260 170 470 230 720 200 S 1180 120 1600 190 V 420 H 0 Z" fill="#9DC2A6"/>
+  <path d="M0 310 C 300 250 560 320 860 280 S 1320 230 1600 270 V 420 H 0 Z" fill="#5E9A6E"/>
+  <path d="M0 370 C 340 330 640 390 980 350 S 1400 330 1600 345 V 420 H 0 Z" fill="#2F5E3D"/>
+  <text x="800" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#203127" opacity="0.6">placeholder — replace with your photo</text>
 </svg>

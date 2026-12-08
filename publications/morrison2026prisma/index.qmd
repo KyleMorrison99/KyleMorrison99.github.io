@@ -8,6 +8,7 @@ status: published
 description: "Morrison, K., Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y. (2026). Nature Mental Health."
 authors_html: "<strong>Morrison, K.</strong>, Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y."
 authors_text: "Morrison, K., Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y."
+authors_short_html: "<strong>Morrison, K.</strong>, Lagisz, M., Liu, M., Santana, M.S., Nakagawa, S., Yang, Y."
 venue: "Nature Mental Health"
 venue_html: "<em>Nature Mental Health</em>, 4, 1164–1174"
 image: "/images/covers/nature-mental-health-4-7.png"

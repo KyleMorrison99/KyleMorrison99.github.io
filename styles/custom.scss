@@ -16,6 +16,7 @@ $km-muted:     #5A6B60 !default;  // dates, meta     5.7:1 on bg,  5.1:1 on band
 $km-nav-active: #FFFFFF !default; // active nav underline (white on the green navbar, 13.7:1)
 $km-nav-bg:    #203127 !default;  // navbar background (white text = 13.7:1)
 $km-border:    #D5E0D8 !default;
+$km-icon-from: #3E7A4F !default;  // start of the card icon-header gradient
 
 // --- Map the palette onto Bootstrap / Quarto variables -----------------------
 $body-bg:      $km-bg;
@@ -143,7 +144,7 @@ main a.btn { text-decoration: none; }
   border: 1px solid $km-muted; color: $km-muted; border-radius: 4px; padding: 0 0.4em; margin-left: 0.3em;
 }
 // BibTeX block on a publication's own page
-.bibtex-block pre { white-space: pre-wrap; word-break: break-word; font-size: 0.8rem; }
+.bibtex-block pre, .bibtex-block pre code { white-space: pre-wrap !important; word-break: break-word; font-size: 0.8rem; }
 
 // --- Cards (featured work, news): image on top, date, title, Read more → ------
 .km-cards {
@@ -170,7 +171,7 @@ main a.btn { text-decoration: none; }
 // --- Banner image (Research and Tools pages only) -----------------------------
 .page-banner {
   margin: 0 0 2rem;
-  img { width: 100%; height: clamp(160px, 28vw, 320px); object-fit: cover; border-radius: 8px; display: block; }
+  img { width: 100%; height: clamp(120px, 20vw, 240px); object-fit: cover; border-radius: 8px; display: block; }
 }
 
 // --- Home page "about" block ---------------------------------------------------
@@ -201,3 +202,99 @@ main a.btn { text-decoration: none; }
 .pub-cover { width: 84px; height: auto; border: 1px solid $km-border; border-radius: 4px; flex-shrink: 0; }
 @media (max-width: 575.98px) { .pub-cover { width: 60px; } }
 .pub-cover-large { float: right; width: 180px; max-width: 40%; margin: 0 0 1rem 1.25rem; border: 1px solid $km-border; border-radius: 4px; }
+
+
+// =============================================================================
+// Visual refinements (round 2)
+// =============================================================================
+
+// Lighter section rules under h2, and a little more air above them.
+main h2 { border-bottom-color: $km-border; }
+main h2:not(:first-child) { margin-top: 2.2rem; }
+
+// Title block: duplicated descriptions hidden on tool and publication pages
+// (the description is still used by cards, listings and RSS).
+.tool-page #title-block-header .description,
+.pub-page #title-block-header .description { display: none; }
+#title-block-header .subtitle { color: $km-muted; font-size: 1.15rem; text-wrap: balance; }
+#title-block-header { margin-bottom: 1.5rem; }
+.chip-list + h2, .fact-tiles + h2 { margin-top: 1.8rem; }
+
+// --- Home: about block ---------------------------------------------------------
+.quarto-about-trestles {
+  .about-entity .quarto-title .subtitle, .about-entity .subtitle { text-wrap: balance; }
+  .about-entity .about-links { gap: 0.4rem; }
+}
+.edu-list ul { list-style: none; padding-left: 0; }
+.edu-list li { margin-bottom: 0.7rem; line-height: 1.45; padding-left: 0.85rem; border-left: 3px solid $km-accent; }
+.edu-meta { display: block; color: $km-muted; font-size: 0.88rem; margin-top: 0.15rem; }
+
+// Pill tags (interests, reviewed journals, post categories)
+.tag-list ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.tag-list li, .tag {
+  display: inline-block; padding: 0.15rem 0.75rem; border-radius: 999px;
+  background: $km-band; border: 1px solid $km-border; color: $km-text; font-size: 0.9rem; line-height: 1.6;
+}
+.tag { font-size: 0.75rem; padding: 0.05rem 0.55rem; margin-right: 0.3rem; }
+
+// --- Cards: icon headers and text-only cards --------------------------------------
+.km-card-icon {
+  display: flex; align-items: center; justify-content: center;
+  height: 112px; background: linear-gradient(135deg, $km-icon-from, $km-nav-bg);
+  i { font-size: 2.4rem; color: #FFFFFF; width: 72px; height: 72px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.14);
+      border: 2px solid rgba(255,255,255,0.45); }
+}
+.km-card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.km-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(32, 49, 39, 0.12); }
+@media (prefers-reduced-motion: reduce) { .km-card, .km-card:hover { transition: none; transform: none; } }
+.km-card .km-card-title a { color: $km-text; text-decoration: none; }
+.km-card .km-card-title a:hover { color: $km-accent; text-decoration: underline; }
+.km-card-text-only { border-top: 4px solid $km-accent; }
+.km-card .km-card-status {
+  display: inline-block; align-self: flex-start; margin: 0 0 0.4rem; padding: 0 0.5rem;
+  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;
+  border: 1px solid $km-muted; color: $km-muted; border-radius: 4px;
+}
+
+// --- Home: recent posts --------------------------------------------------------
+.post-list { list-style: none; padding: 0; margin: 0; }
+.post-list li { padding: 0.8rem 0; border-bottom: 1px solid $km-border; }
+.post-list p { margin: 0; }
+.post-list .post-date { font-size: 0.82rem; color: $km-muted; }
+.post-list .post-title { font-family: $headings-font-family; font-weight: 600; font-size: 1.1rem; }
+.post-list .post-title a { text-decoration: none; }
+.post-list .post-desc { font-size: 0.95rem; }
+.post-list .post-cats { margin-top: 0.3rem; }
+
+// --- Publications & presentations: jump list, badges, short author lists ---------
+.year-jump { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.5rem 0 0.5rem; }
+.year-jump a {
+  padding: 0.1rem 0.6rem; border-radius: 999px; border: 1px solid $km-border;
+  font-size: 0.85rem; text-decoration: none; color: $km-accent; background: $km-bg;
+}
+.year-jump a:hover { background: $km-accent; color: $km-on-accent; border-color: $km-accent; }
+.pub-group { scroll-margin-top: 5rem; }
+.author-count { color: $km-muted; font-size: 0.85em; white-space: nowrap; }
+.talk-item .talk-meta { margin-bottom: 0.2rem; }
+.kind-badge {
+  display: inline-block; padding: 0 0.5rem; border-radius: 4px; font-size: 0.72rem;
+  text-transform: uppercase; letter-spacing: 0.08em; background: $km-band; color: $km-text; border: 1px solid $km-border;
+}
+.talk-event i { color: $km-accent; }
+
+// --- MATES key facts ---------------------------------------------------------------
+.fact-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0 2rem; }
+@media (max-width: 575.98px) { .fact-tiles { grid-template-columns: 1fr; } }
+.fact { background: $km-band; border-radius: 8px; padding: 1rem 1.1rem; border-left: 4px solid $km-accent; }
+.fact p { margin: 0; }
+.fact-num { display: block; font-family: $headings-font-family; font-weight: 600; font-size: 1.9rem; line-height: 1.2; color: $km-accent; }
+.fact-label { display: block; font-size: 0.9rem; color: $km-text; }
+
+// --- Service: dated lists ---------------------------------------------------------
+.dated-list ul { list-style: none; padding-left: 0; }
+// Year sits in a fixed left gutter; everything else (including TODO markers) flows in the text column.
+.dated-list li { position: relative; padding: 0.35rem 0 0.35rem 4.2rem; border-bottom: 1px solid $km-border; }
+.dated-list .yr { position: absolute; left: 0; top: 0.45rem; color: $km-muted; font-variant-numeric: tabular-nums; font-size: 0.92rem; }
+
+.nowrap { white-space: nowrap; }

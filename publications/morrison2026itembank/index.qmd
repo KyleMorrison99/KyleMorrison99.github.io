@@ -8,6 +8,7 @@ status: preprint
 description: "Morrison, K., Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B. (2026). OSF."
 authors_html: "<strong>Morrison, K.</strong>, Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B."
 authors_text: "Morrison, K., Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B."
+authors_short_html: "<strong>Morrison, K.</strong>, Ivimey-Cook, E., Lagisz, M., Mizuno, A., Santana, M., Santos, E., Sánchez-Tójar, A., Simpson, Z., Grainger, M., Macura, B."
 venue: "OSF"
 venue_html: "<em>OSF</em>"
 categories:

@@ -8,6 +8,7 @@ status: published
 description: "Ricolfi, L., Yang, Y., Pottier, P., Morrison, K., Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M. (2025). Nature Communications."
 authors_html: "Ricolfi, L., Yang, Y., Pottier, P., <strong>Morrison, K.</strong>, Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M."
 authors_text: "Ricolfi, L., Yang, Y., Pottier, P., Morrison, K., Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M."
+authors_short_html: "Ricolfi, L., Yang, Y., Pottier, P., <strong>Morrison, K.</strong>, Williams, C., Pollo, P., … Lagisz, M. <span class=\"author-count\">(11 authors)</span>"
 venue: "Nature Communications"
 venue_html: "<em>Nature Communications</em>, 16(1), 10720"
 categories:

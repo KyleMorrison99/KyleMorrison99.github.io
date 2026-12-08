@@ -8,6 +8,7 @@ status: published
 description: "Morrison, K., Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., Michelangeli, M., Ozeki, S., Wong, B.B.M., Yang, Y., et al. (2025). Environmental Pollution."
 authors_html: "<strong>Morrison, K.</strong>, Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., Michelangeli, M., Ozeki, S., Wong, B.B.M., Yang, Y., et al."
 authors_text: "Morrison, K., Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., Michelangeli, M., Ozeki, S., Wong, B.B.M., Yang, Y., et al."
+authors_short_html: "<strong>Morrison, K.</strong>, Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., et al."
 venue: "Environmental Pollution"
 venue_html: "<em>Environmental Pollution</em>, 376, 126353"
 image: "/images/covers/environmental-pollution-376.png"

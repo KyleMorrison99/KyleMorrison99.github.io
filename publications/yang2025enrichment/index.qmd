@@ -8,6 +8,7 @@ status: preprint
 description: "Yang, Y., Liu, M., Morrison, K., Lagisz, M., Nakagawa, S. (2025). bioRxiv."
 authors_html: "Yang, Y., Liu, M., <strong>Morrison, K.</strong>, Lagisz, M., Nakagawa, S."
 authors_text: "Yang, Y., Liu, M., Morrison, K., Lagisz, M., Nakagawa, S."
+authors_short_html: "Yang, Y., Liu, M., <strong>Morrison, K.</strong>, Lagisz, M., Nakagawa, S."
 venue: "bioRxiv"
 venue_html: "<em>bioRxiv</em>"
 categories:

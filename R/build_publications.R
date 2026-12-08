@@ -160,6 +160,25 @@ format_authors <- function(author_field, bold = c("", "")) {
   str_c(out, collapse = ", ")
 }
 
+# Shortened author list for listings: long lists (more than `max_n` names)
+# keep the first names up to and including mine, then "…" and the last author,
+# plus a muted count, e.g. "A, B, Morrison, K., … Nakagawa, S. (39 authors)".
+# The publication's own page always shows the full list.
+format_authors_short <- function(author_field, max_n = 10, keep = 6) {
+  if (is.na(author_field)) return("")
+  names <- str_split(author_field, "\\s+and\\s+")[[1]]
+  real  <- names[str_to_lower(str_trim(names)) != "others"]
+  if (length(names) <= max_n) return(format_authors(author_field, c("<strong>", "</strong>")))
+  is_me <- map_lgl(real, \(nm) { p <- split_name(nm); p$family == my_family && str_starts(p$given, my_initial) })
+  upto  <- max(keep, if (any(is_me)) which(is_me)[1] else 0)
+  first <- format_authors(str_c(real[seq_len(min(upto, length(real)))], collapse = " and "), c("<strong>", "</strong>"))
+  has_others <- length(real) < length(names)
+  tail_txt <- if (has_others || upto >= length(real) - 1) " et al." else
+    str_c(" … ", format_authors(last(real)))
+  count <- if (has_others) "" else str_c(" <span class=\"author-count\">(", length(real), " authors)</span>")
+  str_c(first, ",", tail_txt, count)
+}
+
 # "Journal, 22(10), e1014841" - journal wrapped in `em` (HTML tags or markdown *).
 format_venue <- function(journal, volume, number, pages, em = c("<em>", "</em>")) {
   if (is.na(journal)) return("")
@@ -265,6 +284,7 @@ write_publication <- function(p) {
     str_c("description: ", yaml_str(str_c(authors_text, " (", p$year, "). ", coalesce(p$journal, ""), "."))),
     str_c("authors_html: ", yaml_str(authors_html)),
     str_c("authors_text: ", yaml_str(authors_text)),
+    str_c("authors_short_html: ", yaml_str(format_authors_short(p$author))),
     str_c("venue: ", yaml_str(coalesce(p$journal, ""))),
     str_c("venue_html: ", yaml_str(venue_html)),
     # Optional cover thumbnail (root-relative so it works from any page).

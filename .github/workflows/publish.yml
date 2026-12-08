@@ -1,0 +1,44 @@
+# Builds the site with Quarto and deploys it to GitHub Pages on every push to
+# main. One-time repo setting: Settings -> Pages -> Source = "GitHub Actions".
+#
+# R is NOT installed here on purpose: publication pages are generated on your
+# machine (R/build_publications.R) and committed, and posts with R code are
+# cached in _freeze/ (also committed).
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:      # lets you re-run it by hand from the Actions tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never run two deployments at once; let a running one finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render site
+        run: quarto render
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

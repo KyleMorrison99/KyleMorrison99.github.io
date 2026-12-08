@@ -19,5 +19,6 @@ listing:
 
 My name is in **bold**. Click a title for the full citation and BibTeX entry.
 
-<!-- TODO KYLE: add your Google Scholar URL here, e.g. "A full list is also on [Google Scholar](...)". -->
-[TODO: Google Scholar link · DOIs for five older papers · full author list for the PRISMA extensions paper — see TODO.md]{.todo}
+A full list is also on [Google Scholar](https://scholar.google.com/citations?user=kGCDwfcAAAAJ&hl=en).
+
+[TODO: DOIs for five older papers · full author list for the PRISMA extensions paper — see TODO.md]{.todo}

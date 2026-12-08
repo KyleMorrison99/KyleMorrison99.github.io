@@ -1,22 +1,21 @@
 /*-- scss:defaults --*/
 // =============================================================================
 // Kyle Morrison — site theme (light-mode values; dark overrides live in
-// custom-dark.scss). Palette sits next to cossee.org: off-white bands, dark
-// green text, green accent, gold nav underline.
+// custom-dark.scss). Green and white only: white pages, dark green text and
+// navbar, green accent, pale green bands (sits comfortably next to cossee.org).
 // Contrast ratios (WCAG AA needs 4.5:1 for text) are noted beside each colour.
 // =============================================================================
 
 // --- Palette (change colours here) ------------------------------------------
 $km-bg:        #FFFFFF !default;  // page background
-$km-band:      #F7F6EF !default;  // section bands and cards (COSSEE off-white)
-$km-text:      #203127 !default;  // body text       13.7:1 on bg, 12.7:1 on band
-$km-accent:    #3E7A4F !default;  // links, chips    5.1:1 on bg,  4.7:1 on band
+$km-band:      #EEF5F0 !default;  // section bands and footer (pale green tint)
+$km-text:      #203127 !default;  // body text       13.7:1 on bg, 12.4:1 on band
+$km-accent:    #3E7A4F !default;  // links, chips    5.1:1 on bg,  4.6:1 on band
 $km-on-accent: #FFFFFF !default;  // text on filled chip/button    5.1:1
-$km-muted:     #5A6B60 !default;  // dates, meta     5.7:1 on bg,  5.2:1 on band
-$km-gold:      #C9A227 !default;  // active nav underline; 5.7:1 on the navbar.
-                                  // Never use gold for text on white (2.4:1).
+$km-muted:     #5A6B60 !default;  // dates, meta     5.7:1 on bg,  5.1:1 on band
+$km-nav-active: #FFFFFF !default; // active nav underline (white on the green navbar, 13.7:1)
 $km-nav-bg:    #203127 !default;  // navbar background (white text = 13.7:1)
-$km-border:    #DAD8CC !default;
+$km-border:    #D5E0D8 !default;
 
 // --- Map the palette onto Bootstrap / Quarto variables -----------------------
 $body-bg:      $km-bg;
@@ -54,12 +53,13 @@ main a { text-decoration: underline; text-underline-offset: 0.15em; }
 // Visible keyboard focus everywhere (accessibility).
 a:focus-visible, button:focus-visible, .btn:focus-visible,
 input:focus-visible, .nav-link:focus-visible {
-  outline: 3px solid $km-gold;
+  outline: 3px solid $km-accent;
   outline-offset: 2px;
-  box-shadow: 0 0 0 5px $km-nav-bg;
 }
+// On the dark green navbar the focus ring is white instead.
+.navbar a:focus-visible, .navbar button:focus-visible { outline-color: #FFFFFF; }
 
-// --- Navbar: uppercase links, gold underline + bold on the active page -------
+// --- Navbar: uppercase links, white underline + bold on the active page -------
 .navbar {
   .navbar-brand { font-family: $headings-font-family; font-weight: 600; }
   .nav-link {
@@ -70,7 +70,7 @@ input:focus-visible, .nav-link:focus-visible {
   }
   .nav-link:hover { border-bottom-color: rgba(255, 255, 255, 0.6); }
   // Active page is marked by weight as well as colour.
-  .nav-link.active { font-weight: 700; border-bottom-color: $km-gold; }
+  .nav-link.active { font-weight: 700; border-bottom-color: $km-nav-active; }
 }
 // In the collapsed (hamburger) menu, don't stretch underlines full width.
 @media (max-width: 991.98px) {
@@ -90,6 +90,8 @@ input:focus-visible, .nav-link:focus-visible {
 }
 
 // --- Section bands (full-width off-white strips on the home page) -------------
+// Inside a band the heading sits at the top, so drop its extra top margin.
+.band .section-head { margin-top: 0; }
 .band {
   background: $km-band;
   padding: 2rem 1.25rem;
@@ -98,12 +100,12 @@ input:focus-visible, .nav-link:focus-visible {
 }
 .section-head {
   display: flex; justify-content: space-between; align-items: baseline;
-  flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;
+  flex-wrap: wrap; gap: 0.5rem; margin: 2.5rem 0 1rem;
   h2 { margin: 0; border: 0; padding: 0; }
 }
 
 // --- Buttons / link chips (jepusto style: small, uppercase, outlined) ---------
-.chip-list { list-style: none; padding: 0; margin: 0.4rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip-list { list-style: none; padding: 0; margin: 0.4rem 0 0.8rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .chip,
 main a.chip {
   display: inline-block;

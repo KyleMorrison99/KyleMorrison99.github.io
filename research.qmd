@@ -33,7 +33,7 @@ listing:
 
 ::: {.page-banner}
 <!-- TODO KYLE: replace with your own photo (keep it in images/) and describe it in the alt text. -->
-![Placeholder banner for the Research page; to be replaced with a nature photograph.](images/banner-research.svg)
+![](images/banner-research.svg){fig-alt="Placeholder banner for the Research page; to be replaced with a nature photograph."}
 :::
 
 <!-- TODO KYLE: the programme statement and theme paragraphs are drafts built

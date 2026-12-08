@@ -14,16 +14,16 @@ about:
     - icon: envelope
       text: Email
       href: "mailto:khtmorrison12@gmail.com"
+    - icon: github
+      text: GitHub
+      href: https://github.com/KyleMorrison99
+    - icon: mortarboard
+      text: Google Scholar
+      href: "https://scholar.google.com/citations?user=kGCDwfcAAAAJ&hl=en"
     - icon: people
       text: COSSEE
       href: https://cossee.org
     # TODO KYLE: uncomment the ones you want and add the URLs.
-    # - icon: github
-    #   text: GitHub
-    #   href: https://github.com/USERNAME
-    # - icon: mortarboard
-    #   text: Google Scholar
-    #   href: https://scholar.google.com/citations?user=XXXX
     # - icon: person-badge
     #   text: ORCID
     #   href: https://orcid.org/0000-0000-0000-0000
@@ -48,7 +48,9 @@ listing:
     template: _ejs/cards.ejs
   # Latest three news items.
   - id: recent-news
-    contents: "news/*.qmd"
+    contents:
+      - "news/*.qmd"
+      - "!news/index.qmd"   # don't list the News page itself
     sort: ["date desc", "title"]
     max-items: 3
     type: custom

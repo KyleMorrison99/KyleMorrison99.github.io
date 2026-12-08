@@ -29,12 +29,11 @@ execute:
 website:
   title: "Kyle Morrison"
   description: "PhD candidate in evidence synthesis and meta-research for environmental science and toxicology."
-  # TODO KYLE: confirm GitHub username / repo name. For the site to live at the
-  # root URL the repo must be called <username>.github.io exactly. The RSS
-  # feeds and social cards use this URL.
-  site-url: https://kylemorrison.github.io
-  # TODO KYLE: uncomment once the repo exists (adds the "Source" link target).
-  # repo-url: https://github.com/kylemorrison/kylemorrison.github.io
+  # The repo must be called KyleMorrison99.github.io for the site to live at
+  # this root URL. The RSS feeds and social cards use it. If you add a custom
+  # domain, change site-url to match (see README).
+  site-url: https://kylemorrison99.github.io
+  repo-url: https://github.com/KyleMorrison99/KyleMorrison99.github.io
   open-graph: true
   back-to-top-navigation: true
   search:
@@ -70,7 +69,7 @@ website:
     left: |
       © Kyle Morrison · Member of [COSSEE](https://cossee.org)
     right: |
-      [Posts RSS](/posts/index.xml) · [Publications RSS](/publications/index.xml) · Made with [Quarto](https://quarto.org/)
+      [Posts RSS](/posts/index.xml) · [Publications RSS](/publications/index.xml) · Made with [Quarto](https://quarto.org/) · [Source](https://github.com/KyleMorrison99/KyleMorrison99.github.io)
 
 format:
   html:

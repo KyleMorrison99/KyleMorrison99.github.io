@@ -13,7 +13,7 @@ listing:
 
 ::: {.page-banner}
 <!-- TODO KYLE: replace with your own photo and describe it in the alt text. -->
-![Placeholder banner for the Tools page; to be replaced with a photograph.](../images/banner-tools.svg)
+![](../images/banner-tools.svg){fig-alt="Placeholder banner for the Tools page; to be replaced with a photograph."}
 :::
 
 Tools and resources I have led or am leading. Each has its own page explaining what it is, why it exists and where to find the materials.

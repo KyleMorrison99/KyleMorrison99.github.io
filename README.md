@@ -18,7 +18,8 @@ You need Quarto, and R with `tidyverse` and `here` (only for the publications sc
 |---|---|
 | Navbar, footer, theme, search | `_quarto.yml` |
 | Colours, fonts, link buttons, list layouts | `styles/custom.scss` (dark-mode colours: `styles/custom-dark.scss`) |
-| Home page | `index.qmd` |
+| Home page | `index.qmd` (hero, research-area cards, number tiles, lists) |
+| Header photo, name, one-line description, menu, footer icons | `_quarto.yml` (`navbar:` and `page-footer:`) |
 | Research sections | `research.qmd` |
 | Working Papers page | `working-papers.qmd` (filled automatically, see below) |
 | Listing layouts (publications, working papers, talks, tools) | `_ejs/*.ejs` |
@@ -34,7 +35,7 @@ You need Quarto, and R with `tidyverse` and `here` (only for the publications sc
 3. Optional: fill in that row, then re-run the script.
    - `status`: `published`, `in-review`, `preprint` or `protocol` (blank = decided from the entry type). Anything not `published` is listed on the Working Papers page instead of Publications; change it to `published` when the paper is out.
    - `preprint`, `code`, `data`, `supplement`: URLs, each becomes a link button
-   - `cover`: path to an image in the repo, e.g. `images/covers/pnas-119-30.jpg` (journal cover or a figure); shown as a thumbnail
+   - `cover`: path to an image in the repo, e.g. `images/covers/pnas-119-30.jpg` (journal cover or a figure); shown as a thumbnail. Published papers without one get a green tile with the journal's name, made by the script in `images/journal-tiles/` (don't edit those files).
    - `categories`: separated by `;`. Use the research section names exactly: `Ecotoxicology`, `Environmental health`, `Evidence synthesis methods`, `Reporting guidance`, or `Other` for papers that fit none. A paper can have more than one. They decide which section of the Research page lists the paper, and they are the filter on the Publications page.
 4. Commit the `.bib`, the `.csv` and the `publications/` folder.
 
@@ -68,11 +69,21 @@ Replace `files/Morrison_CV.pdf` with the new PDF, keeping the same file name.
 
 ### Change the photo or banners
 
-Put the image in `images/` and update the path and alt text in `index.qmd` (headshot), `research.qmd` or `tools/index.qmd` (banners), or a tool page: swap its `icon:` line for `image:` and `image-alt:` (the comment at the top of each tool page shows how).
+Put the image in `images/` and update the path and alt text in `_quarto.yml` (`logo:` and `logo-alt:`, the photo in the header; it is the only photo, as the home page hero shows artwork from `R/make_hero_art.R`), `research.qmd` (banner), or a tool page: swap its `icon:` line for `image:` and `image-alt:` (the comment at the top of each tool page shows how).
 
 ### Redeploy
 
 Commit and push to `main`. The workflow in `.github/workflows/publish.yml` builds and deploys the site; progress is under the repo's **Actions** tab.
+
+### Design notes
+
+The look borrows from four sites, without copying their files: the header and footer from Jekyll Now (github.com/barryclark/jekyll-now); the home page's small uppercase labels, cards, number tiles and round buttons from patricepottierlab.com; the thin rules between home-page sections from bobwonglab.org; and the publication, working-paper and featured-work lists from jepusto.com. Colours are set once at the top of `styles/custom.scss` (dark mode: `styles/custom-dark.scss`), with the contrast ratio noted beside each.
+
+The "At a glance" numbers on the home page are counted from the files (papers in `publications/`, talks and seminars in `presentations/`), so they update themselves.
+
+The artwork in the home page's hero (a funnel plot of green dots, in a light and a dark version) is drawn by `Rscript R/make_hero_art.R`, which writes `images/hero-art-light.svg` and `images/hero-art-dark.svg`. Change `seed` in that script for a different arrangement of dots.
+
+Dark mode: visitors whose device is set to dark mode see the dark theme first (`respect-user-color-scheme: true` in `_quarto.yml`); the switch in the header toggles it.
 
 ## One-time GitHub setup
 

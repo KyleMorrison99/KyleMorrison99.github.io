@@ -18,7 +18,7 @@ You need Quarto, and R with `tidyverse` and `here` (only for the publications sc
 |---|---|
 | Navbar, footer, theme, search | `_quarto.yml` |
 | Colours, fonts, link buttons, list layouts | `styles/custom.scss` (dark-mode colours: `styles/custom-dark.scss`) |
-| Home page | `index.qmd` (hero, research-area cards, number tiles, lists) |
+| Home page | `index.qmd` (bio beside the funnel-plot drawing, Interests and Education, Featured work, Recent news, Recent posts) |
 | Header photo, name, one-line description, menu, footer icons | `_quarto.yml` (`navbar:` and `page-footer:`) |
 | Research sections | `research.qmd` |
 | Working Papers page | `working-papers.qmd` (filled automatically, see below) |
@@ -61,7 +61,7 @@ Copy `posts/_template/` to `posts/yyyy-mm-dd-short-title/` and edit `index.qmd`.
 
 ### Post a news item
 
-Copy any `.qmd` in `news/`, rename it, and edit `title`, `date` and `description`. Add `image:` and `image-alt:` for your own thumbnail. The newest three appear on the home page.
+Copy any `.qmd` in `news/`, rename it, and edit `title`, `date` and (optionally) `description`. An item with `draft: true` in its YAML is left out of the site. Add `image:` and `image-alt:` for your own thumbnail. The newest three appear on the home page.
 
 ### Swap the CV
 
@@ -69,7 +69,7 @@ Replace `files/Morrison_CV.pdf` with the new PDF, keeping the same file name.
 
 ### Change the photo or banners
 
-Put the image in `images/` and update the path and alt text in `_quarto.yml` (`logo:` and `logo-alt:`, the photo in the header; it is the only photo, as the home page hero shows artwork from `R/make_hero_art.R`), `research.qmd` (banner), or a tool page: swap its `icon:` line for `image:` and `image-alt:` (the comment at the top of each tool page shows how).
+Put the image in `images/` and update the path and alt text in `_quarto.yml` (`logo:` and `logo-alt:`, the photo in the header; it is the only photo, as the home page shows a drawing from `R/make_hero_art.R`), `research.qmd` (banner), or a tool page: swap its `icon:` line for `image:` and `image-alt:` (the comment at the top of each tool page shows how).
 
 ### Redeploy
 
@@ -77,11 +77,9 @@ Commit and push to `main`. The workflow in `.github/workflows/publish.yml` build
 
 ### Design notes
 
-The look borrows from four sites, without copying their files: the header and footer from Jekyll Now (github.com/barryclark/jekyll-now); the home page's small uppercase labels, cards, number tiles and round buttons from patricepottierlab.com; the thin rules between home-page sections from bobwonglab.org; and the publication, working-paper and featured-work lists from jepusto.com. Colours are set once at the top of `styles/custom.scss` (dark mode: `styles/custom-dark.scss`), with the contrast ratio noted beside each.
+The look borrows from four sites, without copying their files: the header and footer from Jekyll Now (github.com/barryclark/jekyll-now); the home page layout and the publication, working-paper and featured-work lists from jepusto.com; and the idea of a field-related drawing on the home page from patricepottierlab.com and bobwonglab.org. It is kept plain on purpose: one font (Roboto), flat colours, no gradients. Colours are set once at the top of `styles/custom.scss` (dark mode: `styles/custom-dark.scss`), with the contrast ratio noted beside each.
 
-The "At a glance" numbers on the home page are counted from the files (papers in `publications/`, talks and seminars in `presentations/`), so they update themselves.
-
-The artwork in the home page's hero (a funnel plot of green dots, in a light and a dark version) is drawn by `Rscript R/make_hero_art.R`, which writes `images/hero-art-light.svg` and `images/hero-art-dark.svg`. Change `seed` in that script for a different arrangement of dots.
+The drawing on the home page (a funnel plot of green dots, in a light and a dark version) is drawn by `Rscript R/make_hero_art.R`, which writes `images/hero-art-light.svg` and `images/hero-art-dark.svg`. Change `seed` in that script for a different arrangement of dots.
 
 Dark mode: visitors whose device is set to dark mode see the dark theme first (`respect-user-color-scheme: true` in `_quarto.yml`); the switch in the header toggles it.
 

@@ -9,16 +9,15 @@ Every item here is marked in the source with `TODO KYLE` and, where it shows, wi
 
 ## Home (`index.qmd`)
 - [ ] Headshot (currently `images/headshot-placeholder.svg`): shown in the header only (`logo:` in `_quarto.yml`).
-- [ ] Home hero heading ("Evidence synthesis for environmental science and toxicology") and the four research-area one-liners: drafts taken from your bio and the Research page; reword as you like.
 - [ ] Footer icon links: ORCID, OSF, Bluesky, LinkedIn (commented out under `page-footer: center:` in `_quarto.yml`). Email, GitHub, Google Scholar and the posts RSS feed are live; COSSEE is linked in the footer text.
-- [ ] Review and rewrite the draft bio.
+- [ ] Write your bio (the page shows `[TODO: bio]`; nothing has been drafted for you).
 - [ ] Confirm the Interests list.
-- [ ] Confirm how the two PhD entries should read (UNSW 2022–2025, Alberta 2025–present). Education now sits at the bottom of the page.
+- [ ] Confirm how the two PhD entries should read (UNSW 2022–2025, Alberta 2025–present).
 - [ ] Confirm the email address to publish (the CV's Gmail address is used).
 
 ## Research (`research.qmd`)
 - [ ] Banner photo (`images/banner-research.svg` is a placeholder).
-- [ ] Rewrite the programme statement and the four section paragraphs (Ecotoxicology, Environmental health, Evidence synthesis methods, Reporting guidance). The drafts only restate paper titles and tool pages.
+- [ ] Write the programme statement and a paragraph for each of the four sections (Ecotoxicology, Environmental health, Evidence synthesis methods, Reporting guidance). They are `[TODO]` placeholders; nothing has been drafted for you.
 - [ ] Check which section each paper sits in (`categories` column of `data/publication_links.csv`; I assigned them from titles and journals only). The ones I was least sure of:
   - *Mapping meta-analyses on organochlorine pesticides* (the OCP map): under Evidence synthesis methods only. Should it also be under Ecotoxicology and/or Environmental health? The title does not say whether the mapped meta-analyses cover wildlife, human health or both.
   - *Integrating primary and meta-analytic effect size estimates … PFAS and organochlorine pesticides on human health*: under Environmental health only. Also Evidence synthesis methods?
@@ -26,7 +25,7 @@ Every item here is marked in the source with `TODO KYLE` and, where it shows, wi
   - *Title, abstract and keywords: a practical guide*: under Other. Would you rather have it under Reporting guidance?
   - Under Other because they fit none of the four: Dragon Kill Points (authorship), Lombard effect, ejaculate traits, mate choice copying, environmental enrichment in rodent models, marginal R2 for mixed models. Say if you want a fifth section (e.g. ecology and evolution) or a different name than "Other".
 
-## Tool pages (no longer in the menu; linked from the home page and Research)
+## Tool pages (no longer in the menu; linked from Featured work on the home page)
 - [ ] `tools/mates.qmd`: who it is for, motivation, the 14 items (or checklist link), how to use it, links to materials; optional picture in place of the icon.
 - [ ] `tools/ocp-map.qmd`: summary and findings, links to interactive map / data / code; optional picture in place of the icon.
 - [ ] `tools/roses.qmd`: decide what goes public (scope, timeline, how to take part); optional picture in place of the icon.
@@ -51,7 +50,7 @@ Every item here is marked in the source with `TODO KYLE` and, where it shows, wi
 - [ ] Add the SETAC Northern Prairie Chapter evidence-synthesis talk (not in the CV).
 
 ## News (`news/*.qmd`)
-- [ ] Exact dates and your own wording for the three seeded items (SORTEE election, MATES paper, Ten simple rules paper); delete any you don't want.
+- [ ] Three items (SORTEE election, MATES paper, Ten simple rules paper) are hidden with `draft: true` because you hadn't confirmed them. For each one you want shown: delete that line and set the exact date. Delete the files you don't want.
 - [ ] Thumbnails, if you want them (news items are text-only for now; see `news/_metadata.yml`).
 
 ## Posts
@@ -64,5 +63,6 @@ Every item here is marked in the source with `TODO KYLE` and, where it shows, wi
 - [ ] Year of the Donald M Ross Scholarship; decide whether award amounts should be shown (left out for now).
 
 ## Contact (`contact.qmd`)
+- [ ] A line inviting people to get in touch about collaborations (placeholder at the top of the page).
 - [ ] Department / building for the address.
 - [ ] Link to your COSSEE profile page.

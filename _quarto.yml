@@ -40,16 +40,25 @@ website:
     location: navbar
     type: overlay
 
+  # Header in the style of Jekyll Now (github.com/barryclark/jekyll-now): a
+  # white masthead with a small square photo, the name, a one-line description
+  # under it, and the page links on a row below. It never collapses into a
+  # hamburger menu: on narrow screens the links simply wrap onto more lines.
+  # The look is set in styles/custom.scss ("Masthead").
   navbar:
-    # Order agreed in the brief. Search and the light/dark toggle are added
-    # automatically on the right. Collapses to a hamburger menu below the xl width
-    # (1200px): the ten links do not fit beside the site title on narrower screens.
-    collapse-below: xl
+    # TODO KYLE: swap in your photo here (it is the only photo on the site;
+    # the home page hero shows artwork drawn by R/make_hero_art.R).
+    logo: images/headshot-placeholder.svg
+    logo-alt: "Kyle Morrison, home page"
+    # The bracketed part is the one-line description shown under the name.
+    title: "Kyle Morrison [PhD candidate · Evidence synthesis & meta‑research]{.site-description}"
+    collapse: false
+    # Order agreed in the brief (Tools dropped Dec 2026: the tool pages are
+    # reached from Featured work on the home page and from the Research page).
+    # Search and the light/dark toggle are added automatically on the right.
     left:
       - text: Research
         href: research.qmd
-      - text: Tools
-        href: tools/index.qmd
       - text: Working Papers
         href: working-papers.qmd
       - text: Publications
@@ -68,11 +77,40 @@ website:
       - text: Contact
         href: contact.qmd
 
+  # Grey footer band with round icon links in the middle, as on Jekyll Now.
+  # Each icon is a Bootstrap icon name (https://icons.getbootstrap.com); the
+  # aria-label is what screen readers say for it.
   page-footer:
     left: |
       © Kyle Morrison · Member of [COSSEE](https://cossee.org)
+    center:
+      - icon: envelope
+        href: "mailto:khtmorrison12@gmail.com"
+        aria-label: Email
+      - icon: github
+        href: https://github.com/KyleMorrison99
+        aria-label: GitHub
+      - icon: mortarboard
+        href: "https://scholar.google.com/citations?user=kGCDwfcAAAAJ&hl=en"
+        aria-label: Google Scholar
+      - icon: rss
+        href: /posts/index.xml
+        aria-label: Posts RSS feed
+      # TODO KYLE: uncomment the ones you want and fill in the address.
+      # - icon: person-badge
+      #   href: https://orcid.org/0000-0000-0000-0000
+      #   aria-label: ORCID
+      # - icon: box
+      #   href: https://osf.io/XXXX
+      #   aria-label: OSF
+      # - icon: chat
+      #   href: https://bsky.app/profile/HANDLE
+      #   aria-label: Bluesky
+      # - icon: linkedin
+      #   href: https://www.linkedin.com/in/HANDLE
+      #   aria-label: LinkedIn
     right: |
-      [Posts RSS](/posts/index.xml) · [Publications RSS](/publications/index.xml) · Made with [Quarto](https://quarto.org/) · [Source](https://github.com/KyleMorrison99/KyleMorrison99.github.io)
+      [Publications RSS](/publications/index.xml) · Made with [Quarto](https://quarto.org/) · [Source](https://github.com/KyleMorrison99/KyleMorrison99.github.io)
 
 format:
   html:
@@ -82,10 +120,13 @@ format:
     theme:
       light: [sandstone, styles/custom.scss]
       dark: [darkly, styles/custom.scss, styles/custom-dark.scss]
+    # Visitors whose device is set to dark mode get the dark theme first; the
+    # toggle in the header still switches. Set to false to always start light.
+    respect-user-color-scheme: true
     toc: false
     smooth-scroll: true
     link-external-newwindow: false
-    # Font (Roboto); the BibTeX copy-button script; a screen-reader label for
+    # Fonts (Roboto for text, Space Grotesk for headings); the BibTeX copy-button script; a screen-reader label for
     # the filter box on listing pages.
     include-in-header: scripts/fonts.html
     include-after-body:

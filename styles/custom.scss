@@ -1,24 +1,35 @@
 /*-- scss:defaults --*/
 // =============================================================================
 // Kyle Morrison — site theme (light-mode values; dark overrides live in
-// custom-dark.scss). Layout and typography follow jepusto.com (Quarto +
-// sandstone, Roboto, plain white page, primary-coloured navbar); the palette
-// is green and white so it sits next to cossee.org.
+// custom-dark.scss). Two references:
+//   * the page frame follows Jekyll Now (github.com/barryclark/jekyll-now):
+//     white masthead with a small photo, name and one-line description, plain
+//     page links, greys for text, a grey footer band with round icon links;
+//   * the content layouts (publication list, working papers, tools) follow
+//     jepusto.com.
+// Greys come from Jekyll Now; links and accents stay green (cossee.org).
 // Contrast ratios (WCAG AA needs 4.5:1 for text) are noted beside each colour.
 // =============================================================================
 
 // --- Palette (change colours here) ------------------------------------------
 $km-bg:        #FFFFFF !default;  // page background
-$km-band:      #EEF5F0 !default;  // light tint: TODO boxes, fact tiles, footer
-$km-text:      #203127 !default;  // body text          13.7:1 on bg
-$km-accent:    #3E7A4F !default;  // links, buttons     5.1:1 on bg, 4.6:1 on tint
+$km-band:      #EEEEEE !default;  // grey band: footer, TODO boxes, fact tiles
+$km-text:      #333333 !default;  // body text          12.6:1 on bg, 10.9:1 on band
+$km-heading:   #222222 !default;  // headings, site name 15.9:1 on bg
+$km-accent:    #3E7A4F !default;  // links, buttons     5.1:1 on bg
+$km-accent-dark: #2F6B41 !default; // links on the grey band 5.5:1; hover colour
 $km-on-accent: #FFFFFF !default;  // text on a filled button        5.1:1
-$km-muted:     #5A6B60 !default;  // dates, authors, meta 5.7:1 on bg
-$km-nav-bg:    #2F6B41 !default;  // navbar (white text 6.4:1), like jepusto's
-                                  // primary-coloured navbar
-$km-nav-active: #FFFFFF !default; // active nav underline
-$km-border:    #D5E0D8 !default;
+$km-muted:     #666666 !default;  // dates, authors, description 5.7:1 on bg, 5.0:1 on band
+$km-nav-bg:    #FFFFFF !default;  // masthead background
+$km-border:    #E5E5E5 !default;  // hairlines (masthead, list separators)
 $km-icon-from: #3E7A4F !default;  // thumbnail tile for tools without an image
+$km-icon-to:   #2F6B41 !default;
+$km-footer-icon: #666666 !default; // round footer icons (glyph in the band grey #EEE: 4.9:1)
+$km-card:      #FFFFFF !default;  // cards on the home page
+$km-grad-1:    #A8D5B5 !default;  // header rule and card accent bars:
+$km-grad-2:    #2E8B57 !default;  //   light, mid and dark green; mid and dark are
+                                  //   also the gradient lettering (4.3:1 and 10.1:1 on white)
+$km-grad-3:    #1F4A2C !default;
 
 // --- Map the palette onto Bootstrap / Quarto variables -----------------------
 $body-bg:      $km-bg;
@@ -26,24 +37,26 @@ $body-color:   $km-text;
 $link-color:   $km-accent;
 $primary:      $km-accent;
 $navbar-bg:    $km-nav-bg;
-$navbar-fg:    #FFFFFF;
-$navbar-hl:    #FFFFFF;
-$footer-bg:    $km-bg;
+$navbar-fg:    $km-text;
+$navbar-hl:    $km-accent;
+$footer-bg:    $km-band;
 $footer-fg:    $km-muted;
-$title-banner-bg:    $km-nav-bg;   // posts page title banner
-$title-banner-color: #FFFFFF;
+$title-banner-bg:    $km-bg;       // posts page title banner (plain, no band)
+$title-banner-color: $km-heading;
 
-// --- Type: Roboto throughout, as on jepusto.com -------------------------------
+// --- Type: Roboto for text (jepusto.com), Space Grotesk for headings
+// (patricepottierlab.com). Both load from Google Fonts (scripts/fonts.html).
 $font-family-sans-serif: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-$headings-font-family:   "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-$headings-font-weight:   500;
+$headings-font-family:   "Space Grotesk", "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+$headings-font-weight:   700;   // bold headings, as on Jekyll Now
 $font-size-root:         17px;
 $line-height-base:       1.6;
 
 /*-- scss:rules --*/
 
 body { color: $km-text; background-color: $km-bg; }
-h1, h2, h3, h4, .title { color: $km-text; }
+h1, h2, h3, h4, .title { color: $km-heading; }
+h1, h2 { letter-spacing: -0.02em; }
 
 // Links: no underline in navigation, listings and buttons (jepusto style).
 // In running text a light underline is kept so links are not marked by colour
@@ -64,33 +77,107 @@ input:focus-visible, .nav-link:focus-visible {
   outline: 3px solid $km-accent;
   outline-offset: 2px;
 }
-.navbar a:focus-visible, .navbar button:focus-visible { outline-color: #FFFFFF; }
 
-// --- Navbar (jepusto: bold title, wide container, uppercase links) -------------
-.navbar > .container-xxl, .navbar > .container-xl, .navbar > .container-lg,
-.navbar > .container-md, .navbar > .container-sm, .navbar > .container, .navbar > .container-fluid {
-  max-width: 1500px;
+// --- Masthead (Jekyll Now) -----------------------------------------------------
+// Quarto's navbar, rearranged: row 1 = photo + name + description on the left,
+// dark-mode toggle and search on the right; row 2 = the page links, which wrap
+// instead of collapsing into a hamburger menu (collapse: false in _quarto.yml).
+// The header scrolls away with the page instead of staying pinned at the top.
+$km-masthead-width: 1100px;   // also used by the footer
+#quarto-header { position: static; }
+// Quarto's hide-on-scroll script (headroom) still runs: stop it from sliding
+// the static header away (which left a blank band), and let the side menus
+// start at the top of the window.
+#quarto-header.headroom, #quarto-header.headroom--pinned, #quarto-header.headroom--unpinned { transform: none !important; transition: none !important; }
+#quarto-sidebar, #quarto-margin-sidebar, .sidebar, .headroom-target { top: 0 !important; max-height: 100vh !important; }
+// Quarto's script pads the page by the header's height (for a pinned header);
+// not needed for a header that scrolls with the page.
+body { padding-top: 0 !important; }
+#quarto-header .navbar {
+  padding: 22px 0 14px;
+  // Thin green gradient rule under the header (patricepottierlab.com).
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, $km-grad-1, $km-grad-2, $km-grad-3) 1;
+  margin-bottom: 2rem;
+  box-shadow: none;
+}
+#quarto-header .navbar-container {
+  max-width: $km-masthead-width;
   margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
 }
-.navbar {
-  .navbar-title { font-weight: bold; }
-  .nav-link {
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    font-size: 0.8rem;
-    border-bottom: 2px solid transparent;
-  }
-  .nav-link:hover { border-bottom-color: rgba(255, 255, 255, 0.6); }
-  // Active page is marked by weight as well as the underline.
-  .nav-link.active { font-weight: 700; border-bottom-color: $km-nav-active; }
+#quarto-header .navbar-brand-container {
+  order: 1;
+  margin: 0 auto 0 0 !important;   // Quarto centres it with mx-auto
+  display: flex;
+  align-items: center;
+  max-width: none;
 }
-// Collapsed (hamburger) menu, below the xl width set in _quarto.yml.
-@media (max-width: 1199.98px) { .navbar .nav-link { display: inline-block; } }
-// Quarto only moves the dark-mode toggle and search to the top row below
-// 992px; do the same for the rest of the collapsed range.
-@media (min-width: 992px) and (max-width: 1199.98px) {
-  .navbar .quarto-navbar-tools { order: 3; }
-  .navbar #quarto-search { order: 4; margin-left: auto; }
+#quarto-header .navbar-brand { margin: 0; padding: 0; white-space: normal; }
+#quarto-header .navbar-brand-logo { margin-right: 15px; }
+#quarto-header .navbar-logo {
+  width: 70px; height: 70px; max-height: 70px;
+  border-radius: 5px; object-fit: cover; padding: 0;
+}
+#quarto-header .navbar-title {
+  display: block;
+  color: $km-heading;
+  font-family: $headings-font-family;
+  font-weight: 400;
+  font-size: 1.65rem;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+#quarto-header .site-description {
+  display: block;
+  color: $km-muted;
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  margin-top: 0.15rem;
+}
+#quarto-header .quarto-navbar-tools { order: 2; }
+#quarto-header #quarto-search { order: 3; margin-left: 0.25rem; }
+#quarto-header .quarto-navbar-tools .quarto-navigation-tool,
+#quarto-header #quarto-search .aa-DetachedSearchButton { color: $km-muted; }
+#quarto-header .navbar-nav {
+  order: 4;
+  flex: 1 0 100%;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: 1rem 0 0 !important;
+  padding-left: 85px;                 // lines up with the name, past the photo
+  max-height: none;                   // Quarto limits the height and scrolls
+  overflow: visible;
+  column-gap: 1.25rem;
+  row-gap: 0.2rem;
+}
+#quarto-header .nav-link {
+  color: $km-text;
+  font-weight: 300;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  text-transform: none;
+  padding: 0 0 2px !important;
+  border-bottom: 2px solid transparent;
+}
+#quarto-header .nav-link:hover { color: $km-accent; }
+// Current page: heavier text and a green underline (not colour alone).
+#quarto-header .nav-link.active { color: $km-heading; font-weight: 500; border-bottom-color: $km-accent; }
+// Phones: everything centred, as on Jekyll Now; links turn green.
+@media (max-width: 640px) {
+  #quarto-header .navbar-container { position: relative; justify-content: center; }
+  #quarto-header .navbar-brand-container { margin: 0 !important; flex-direction: column; text-align: center; }
+  #quarto-header .navbar-brand-logo { margin: 0 0 0.5rem; }
+  #quarto-header .navbar-title { font-size: 1.45rem; }
+  #quarto-header .quarto-navbar-tools, #quarto-header #quarto-search { position: absolute; top: 0; }
+  #quarto-header .quarto-navbar-tools { right: 3.3rem; } // clear of the search button (24px+ tap target)
+  #quarto-header #quarto-search { right: 0.6rem; }
+  #quarto-header .navbar-nav { margin: 0.9rem 0 0 !important; padding-left: 0; justify-content: center; column-gap: 1rem; }
+  #quarto-header .nav-link { color: $km-accent; font-size: 1rem; }
 }
 
 // --- Visible placeholder marker: [TODO ...]{.todo} ----------------------------
@@ -171,7 +258,7 @@ ul.publication-links {
   .thumb img, .thumb-icon { width: 84px; height: 84px; border-radius: 6px; object-fit: cover; display: block; }
   .thumb-icon {
     display: flex; align-items: center; justify-content: center;
-    background: linear-gradient(135deg, $km-icon-from, $km-nav-bg); color: #FFFFFF; font-size: 2.1rem;
+    background: linear-gradient(135deg, $km-icon-from, $km-icon-to); color: #FFFFFF; font-size: 2.1rem;
   }
   .body { flex: 1 1 auto; min-width: 0; }
   .title { font-weight: 500; font-size: 1.15em; margin-bottom: 0.15em; }
@@ -190,24 +277,11 @@ div.quarto-post {
 }
 
 // --- Home page ----------------------------------------------------------------------
-.quarto-about-trestles {
-  .about-entity .about-image { border: 0; }
-  // Icon-only link buttons, as on jepusto.com. The text stays for screen readers.
-  .about-links { gap: 0.25rem; }
-  .about-link { color: $km-accent; border: 0; font-size: 1.35rem; padding: 0.1rem 0.4rem; }
-  .about-link:hover { color: $km-nav-bg; background: transparent; }
-  .about-link-text {
-    position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-  }
-  .about-contents h2 { border: 0; font-size: 1.35rem; margin-top: 1rem; }
-  .about-entity .subtitle { color: $km-muted; text-wrap: balance; }
-}
 .edu-meta { color: $km-muted; }
 #quarto-content main h1:not(.title) { font-size: 1.7rem; margin-top: 2.5rem; border-bottom: 0; }
 #quarto-content main h4 { font-size: 1rem; margin: 0.5rem 0 1.5rem; }
 
-// --- Banner image (Research and Tools pages only) ------------------------------------
+// --- Banner image (Research page only) ----------------------------------------------
 .page-banner {
   margin: 0 0 2rem;
   img { width: 100%; height: clamp(120px, 20vw, 240px); object-fit: cover; border-radius: 4px; display: block; }
@@ -239,9 +313,37 @@ main h2 { border-bottom-color: $km-border; }
 .dated-list .yr { position: absolute; left: 0; top: 0.4rem; color: $km-muted; font-variant-numeric: tabular-nums; font-size: 0.92rem; }
 
 .nowrap { white-space: nowrap; }
-.nav-footer { border-top: 1px solid $km-border; }
-// Footer links: underlined so they stand out from the footer text.
-.nav-footer a { text-decoration: underline; text-decoration-color: rgba($km-accent, 0.4); text-underline-offset: 0.18em; color: $km-accent; }
+// --- Footer (Jekyll Now: grey band, round icon links in the middle) -------------
+.nav-footer {
+  border-top: 1px solid darken($km-band, 6%);
+  border-bottom: 1px solid darken($km-band, 6%);
+  background: $km-band;
+  position: relative; z-index: 1001; // above the back-to-top button (z 1000)
+  margin-top: 3rem;
+  padding: 1.25rem 1rem;
+  max-width: none;
+  // Keep the three parts within the masthead's width on wide screens.
+  padding-left: max(1rem, calc((100vw - #{$km-masthead-width}) / 2 + 1rem));
+  padding-right: max(1rem, calc((100vw - #{$km-masthead-width}) / 2 + 1rem));
+}
+.nav-footer p { margin: 0; }
+// Footer text links: underlined so they stand out from the footer text.
+.nav-footer-left a, .nav-footer-right a {
+  color: $km-accent-dark;
+  text-decoration: underline; text-decoration-color: rgba($km-accent-dark, 0.45); text-underline-offset: 0.18em;
+}
+.nav-footer-center .footer-items { display: flex; gap: 0.5rem; justify-content: center; margin: 0; }
+.nav-footer-center .nav-link {
+  display: flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; padding: 0 !important; border-radius: 50%;
+  background: $km-footer-icon; color: $km-band !important; font-size: 1.1rem;
+  text-decoration: none;
+}
+.nav-footer-center .nav-link:hover { background: $km-accent-dark; }
+.nav-footer-center .nav-link i { color: inherit; }
+// Quarto's floating "Back to top" button sits in the middle of the window by
+// default, on top of the footer icons; move it to the right-hand corner.
+#quarto-back-to-top { left: auto !important; right: 1rem; transform: none !important; }
 
 // --- Working papers (jepusto's Working Papers page: thumbnail + entry) ------------
 .working-papers ul.list { list-style: none; padding: 0; margin: 0; }
@@ -259,9 +361,7 @@ main h2 { border-bottom-color: $km-border; }
 }
 @media (max-width: 575.98px) { .working-papers .wp-item .thumb img, .working-papers .wp-item .thumb-icon { width: 52px; height: 52px; font-size: 1.4rem; } }
 
-// --- Home: interests in two columns beside the bio; education at the foot of the page
-.two-col-list ul { columns: 2; column-gap: 2rem; padding-left: 1.2rem; }
-@media (max-width: 575.98px) { .two-col-list ul { columns: 1; } }
+// --- Home: education list at the foot of the page
 .edu-list ul { padding-left: 1.2rem; }
 .edu-list li { margin-bottom: 0.4rem; font-size: 0.95rem; }
 
@@ -270,8 +370,8 @@ main h2 { border-bottom-color: $km-border; }
 .listing-pagination .pagination > li:only-child { display: none; }
 .listing-pagination:not(:has(.pagination > li + li)) { display: none; }
 
-// Quarto fades h4 headings to 90% opacity, which takes the green "More..."
-// links on the home page below 4.5:1. Keep them at full strength.
+// Quarto fades h4 headings to 90% opacity, which can take green links in an h4
+// below 4.5:1. Keep h4s at full strength.
 #quarto-content main h4 { opacity: 1; }
 
 // Filter box on the Publications and Working Papers pages: its placeholder is
@@ -283,3 +383,126 @@ main h2 { border-bottom-color: $km-border; }
 // (Selectors mirror Quarto's own so that this rule wins.)
 div.quarto-post .listing-categories .listing-category,
 .quarto-grid-item .listing-categories .listing-category { color: $km-muted; border-color: $km-border; }
+
+// =============================================================================
+// Home page (index.qmd). Sources: patricepottierlab.com (hero, small uppercase
+// labels, accent-bar cards, number tiles, round buttons); bobwonglab.org (thin
+// rules and generous space between sections).
+// =============================================================================
+// The hero has its own heading, so Quarto's title block is hidden here.
+body.home #title-block-header { display: none; }
+// The hero art bleeds a little past its column; clip it at the window edge so
+// the page never scrolls sideways (clip, unlike hidden, keeps sticky parts working).
+body.home #quarto-content { overflow-x: clip; }
+body.home main.content { max-width: $km-masthead-width; margin-left: auto; margin-right: auto; padding: 0 1rem; }
+
+// Small uppercase label with a short rule before it, above a section heading.
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 0.7rem;
+  font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;
+  color: $km-accent;
+}
+.eyebrow::before { content: ""; width: 2rem; height: 1px; background: currentColor; }
+
+.home-hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 2rem; align-items: center;
+  margin: 1rem 0 0;
+}
+// (h1 only: Quarto also puts the class on the <section> around the heading.)
+#quarto-content main .home-hero h1.hero-title {   // id prefix: beats the generic main h1 rule
+  font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.1; font-weight: 700;
+  margin: 0.6rem 0 1.2rem; border: 0;
+}
+// Decorative funnel-plot artwork (R/make_hero_art.R), larger than its column
+// so it bleeds a little towards the edge of the page.
+.home-hero .hero-art figure, .home-hero .hero-art p { margin: 0; }
+.home-hero .hero-art img { width: 125%; max-width: none; margin-left: -12%; display: block; }
+// Green gradient lettering (patricepottierlab.com). Both ends of the gradient
+// pass AA against the page background; plain green is the fallback.
+.grad-text {
+  color: $km-accent;
+  background: linear-gradient(90deg, $km-grad-2, $km-grad-3);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media (forced-colors: active) { .grad-text { -webkit-text-fill-color: currentColor; background: none; } }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.4rem; }
+@media (max-width: 767.98px) {
+  .home-hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .home-hero .hero-art { order: -1; max-width: 320px; margin: 0 auto; }
+  .home-hero .hero-art img { width: 100%; margin-left: 0; }
+}
+
+// Round buttons. The main one has a green outline, the others a grey one.
+main a.pill {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.45rem 1.15rem; border-radius: 999px;
+  border: 1.5px solid $km-border; color: $km-heading; font-weight: 500; font-size: 0.95rem;
+  text-decoration: none; transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+main a.pill.pill-primary { border-color: $km-accent; }
+main a.pill:hover { background: $km-accent; border-color: $km-accent; color: $km-on-accent; }
+main a.more-link {
+  display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.5rem;
+  color: $km-accent; font-weight: 500; text-decoration: none;
+}
+main a.more-link:hover { color: $km-accent-dark; text-decoration: underline; }
+
+// Sections separated by a thin rule and plenty of space (bobwonglab.org).
+.home-section { border-top: 1px solid $km-border; margin-top: 3rem; padding-top: 2.5rem; }
+.home-section h2 { font-size: 1.9rem; margin: 0.5rem 0 1.4rem; border: 0; padding: 0; }
+.home-section .tag-list ul { margin: 0.9rem 0 0; }
+
+// Research areas: cards with a short accent bar (patricepottierlab.com).
+.area-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 767.98px) { .area-cards { grid-template-columns: 1fr; } }
+.area-card {
+  position: relative; background: $km-card;
+  border: 1px solid $km-border; border-radius: 14px; padding: 1.6rem 1.4rem 1.2rem;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+.area-card::before {
+  content: ""; position: absolute; top: 1.1rem; left: 1.4rem;
+  width: 2.5rem; height: 3px; border-radius: 3px; background: $km-grad-2;
+}
+.area-cards .area-card:nth-child(1)::before { background: $km-grad-1; }
+.area-cards .area-card:nth-child(3)::before { background: $km-grad-3; }
+.area-cards .area-card:nth-child(4)::before { background: linear-gradient(90deg, $km-grad-1, $km-grad-3); }
+.area-card:hover { border-color: $km-accent; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06); }
+.area-card h3 { font-size: 1.15rem; font-weight: 600; margin: 0.4rem 0 0.4rem; }
+.area-card h3 a { color: $km-heading; text-decoration: none !important; }
+.area-card h3 a:hover { color: $km-accent; }
+.area-card p { margin: 0; color: $km-muted; font-size: 0.95rem; padding-right: 2.5rem; }
+// Large faint icon in the card's top-right corner (decoration only).
+.area-card .card-icon {
+  position: absolute; top: 1rem; right: 1.2rem;
+  font-size: 2.1rem; line-height: 1; color: $km-accent; opacity: 0.35;
+  transition: opacity 0.15s;
+}
+.area-card:hover .card-icon { opacity: 0.8; }
+
+// "At a glance" number tiles (patricepottierlab.com).
+.stat-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.stat-tiles .quarto-listing { margin: 0; }
+main a.stat-tile {
+  display: block; height: 100%; text-decoration: none;
+  border: 1px solid $km-border; border-radius: 14px; padding: 1.2rem 1.4rem; background: $km-card;
+}
+main a.stat-tile:hover { border-color: $km-accent; }
+.stat-num {
+  display: block; font-family: $headings-font-family; font-size: 2.6rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em;
+  @extend .grad-text;
+}
+.stat-label { display: block; color: $km-text; font-size: 0.95rem; margin-top: 0.2rem; overflow-wrap: anywhere; hyphens: auto; }
+// Phone sizes: these must come after the rules above to win.
+@media (max-width: 575.98px) {
+  .stat-tiles { gap: 0.5rem; }
+  main a.stat-tile { padding: 0.8rem; }
+  .stat-num { font-size: 2rem; }
+  .stat-label { font-size: 0.8rem; }
+}
+@media (max-width: 399.98px) {
+  main a.stat-tile { padding: 0.6rem 0.5rem; }
+  .stat-num { font-size: 1.7rem; }
+  .stat-label { font-size: 0.75rem; }
+}

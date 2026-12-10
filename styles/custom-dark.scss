@@ -1,13 +1,21 @@
 /*-- scss:defaults --*/
 // Dark-mode colour overrides. Loaded after custom.scss (see _quarto.yml), so
 // these values replace the light-mode defaults; all rules stay in custom.scss.
-$km-bg:        #1B2420;   // page background (green-tinted dark)
-$km-band:      #243029;   // light tint equivalent
-$km-text:      #E8EDE9;   // body text      (13.4:1 on bg)
-$km-accent:    #7FC796;   // links, buttons (8.0:1 on bg, 6.9:1 on band)
-$km-on-accent: #1B2420;   // text on a filled button
-$km-muted:     #A9B8AE;   // dates, meta    (7.7:1 on bg)
-$km-nav-bg:    #1F4A2C;   // navbar (white text 10.1:1)
-$km-nav-active: #FFFFFF;
-$km-border:    #3A4A41;
+// Neutral greys to match the Jekyll Now frame; links stay green.
+$km-bg:        #1C1C1C;   // page and masthead background
+$km-band:      #2A2A2A;   // footer band, TODO boxes, fact tiles
+$km-text:      #DDDDDD;   // body text      12.1:1 on bg
+$km-heading:   #F2F2F2;   // headings       15.6:1 on bg
+$km-accent:    #7FC796;   // links, buttons  8.6:1 on bg
+$km-accent-dark: #8FD3A5; // links on the band 8.2:1; hover colour
+$km-on-accent: #1C1C1C;   // text on a filled button
+$km-muted:     #AAAAAA;   // dates, meta     7.3:1 on bg, 6.2:1 on band
+$km-nav-bg:    #1C1C1C;   // masthead
+$km-border:    #3A3A3A;
 $km-icon-from: #2F5E3D;
+$km-icon-to:   #1F4A2C;
+$km-footer-icon: #AAAAAA; // round footer icons (glyph in the band grey #2A2A2A: 6.2:1)
+$km-card:      #232323;   // cards on the home page
+$km-grad-1:    #A8D5B5;
+$km-grad-2:    #A8D5B5;
+$km-grad-3:    #7FC796;

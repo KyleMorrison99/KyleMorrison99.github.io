@@ -1,41 +1,15 @@
 ---
 title: "Kyle Morrison"
-subtitle: "PhD candidate · Evidence synthesis & meta‑research"
-# TODO KYLE: replace with your own photo (e.g. images/headshot.jpg) and update the alt text.
-image: images/headshot-placeholder.svg
-image-alt: "Placeholder for a portrait photo of Kyle Morrison."
+# The page has its own hero section (below), so Quarto's title block is off.
+title-block-style: none
 page-layout: full
 toc: false
-about:
-  id: about
-  template: trestles
-  image-shape: rounded
-  links:
-    - icon: envelope
-      text: Email
-      href: "mailto:khtmorrison12@gmail.com"
-    - icon: github
-      text: GitHub
-      href: https://github.com/KyleMorrison99
-    - icon: mortarboard
-      text: Google Scholar
-      href: "https://scholar.google.com/citations?user=kGCDwfcAAAAJ&hl=en"
-    - icon: people
-      text: COSSEE
-      href: https://cossee.org
-    # TODO KYLE: uncomment the ones you want and add the URLs.
-    # - icon: person-badge
-    #   text: ORCID
-    #   href: https://orcid.org/0000-0000-0000-0000
-    # - icon: box
-    #   text: OSF
-    #   href: https://osf.io/XXXX
-    # - icon: chat
-    #   text: Bluesky
-    #   href: https://bsky.app/profile/HANDLE
-    # - icon: linkedin
-    #   text: LinkedIn
-    #   href: https://www.linkedin.com/in/HANDLE
+body-classes: home
+# Design: masthead and footer after Jekyll Now; hero, small uppercase section
+# labels, accent-bar cards, number tiles and round buttons after
+# patricepottierlab.com; thin rules between sections after bobwonglab.org;
+# the featured-work and news lists after jepusto.com. Styles: styles/custom.scss
+# ("Home page").
 listing:
   # Featured work: the three tool pages (order set by `order:` in each),
   # shown like the Software page on jepusto.com.
@@ -65,9 +39,46 @@ listing:
     type: default
     fields: [date, title, description, categories]
     date-format: "D MMMM YYYY"
+  # "At a glance" number tiles. Each counts files, so the numbers update
+  # themselves: published papers, working papers, talks and seminars.
+  - id: stat-published
+    contents: "publications/*/index.qmd"
+    exclude:
+      working_paper: true
+    type: custom
+    template: _ejs/stat.ejs
+    template-params:
+      label: "Published papers"
+      href: "publications/index.html"
+  - id: stat-working
+    contents: "publications/*/index.qmd"
+    include:
+      working_paper: true
+    type: custom
+    template: _ejs/stat.ejs
+    template-params:
+      label: "Working papers"
+      href: "working-papers.html"
+  - id: stat-talks
+    contents:
+      - "presentations/*/index.qmd"
+    type: custom
+    template: _ejs/stat.ejs
+    template-params:
+      label: "Talks & seminars"
+      href: "presentations/index.html"
+
 ---
 
-::: {#about}
+::: {.home-hero}
+
+::: {.hero-text}
+
+[University of Alberta · COSSEE lab]{.eyebrow}
+
+<!-- TODO KYLE: draft heading, taken from your bio; reword as you like. -->
+
+# [Evidence synthesis]{.grad-text} for environmental science and toxicology {.hero-title}
 
 <!-- TODO KYLE: this bio is a draft assembled only from facts you gave me. Rewrite in your own voice. -->
 
@@ -75,13 +86,34 @@ I am a PhD candidate in evidence synthesis and meta-research for environmental s
 
 My work covers how evidence syntheses are reported and appraised, and what they tell us about chemical pollution and health. I led the development of [MATES](tools/mates.qmd), a 14-item tool for appraising how completely a meta-analysis has been reported. I serve on the Board of Directors of SORTEE and as an Associate Editor at *Evidence-Based Toxicology*.
 
-[TODO: draft bio — please review and rewrite]{.todo}
+[TODO: draft heading and bio — please review and rewrite]{.todo}
 
-## Interests
+::: {.hero-buttons}
+[My research <i class="bi bi-arrow-right" aria-hidden="true"></i>](research.qmd){.pill .pill-primary}
+[Publications](publications/index.qmd){.pill}
+[CV](files/Morrison_CV.pdf){.pill}
+:::
+
+:::
+
+::: {.hero-art}
+<!-- Decorative artwork drawn by R/make_hero_art.R: a light and a dark
+     version; Quarto shows the one that matches the colour scheme. Your photo
+     is in the header (logo: in _quarto.yml). -->
+![](images/hero-art-light.svg){.light-content fig-alt="Decorative illustration: green dots arranged as a funnel plot, the shape used to check meta-analyses for publication bias."}
+
+![](images/hero-art-dark.svg){.dark-content fig-alt="Decorative illustration: green dots arranged as a funnel plot, the shape used to check meta-analyses for publication bias."}
+:::
+
+:::
+
+::: {.home-section}
+
+[Interests]{.eyebrow}
 
 <!-- TODO KYLE: confirm this list. -->
 
-::: {.two-col-list}
+::: {.tag-list}
 - Meta-analysis
 - Evidence synthesis
 - Reporting guidelines
@@ -93,28 +125,108 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 
 :::
 
-# Featured work
+::: {.home-section}
+
+[Research]{.eyebrow}
+
+## What I work on
+
+<!-- TODO KYLE: the one-line summaries repeat the opening of each section on
+     the Research page (drafts there too); reword as you like. See TODO.md. -->
+
+::: {.area-cards}
+
+::: {.area-card}
+### [Ecotoxicology](research.qmd#ecotoxicology)
+<i class="bi bi-droplet-half card-icon" aria-hidden="true"></i>
+
+Evidence maps and meta-analyses on pesticides, PFAS and anthropogenic noise.
+:::
+
+::: {.area-card}
+### [Environmental health](research.qmd#environmental-health)
+<i class="bi bi-heart-pulse card-icon" aria-hidden="true"></i>
+
+Syntheses on chemical pollutants and human health outcomes, so far on organochlorine pesticides and PFAS.
+:::
+
+::: {.area-card}
+### [Evidence synthesis methods](research.qmd#evidence-synthesis-methods)
+<i class="bi bi-diagram-3 card-icon" aria-hidden="true"></i>
+
+How evidence syntheses are done: statistical models, AI-assisted data extraction, and appraisals of published syntheses.
+:::
+
+::: {.area-card}
+### [Reporting guidance](research.qmd#reporting-guidance)
+<i class="bi bi-card-checklist card-icon" aria-hidden="true"></i>
+
+How completely and transparently research is reported, and the tools and guidelines that support it.
+:::
+
+:::
+
+[TODO: draft summaries — please confirm wording]{.todo}
+
+:::
+
+::: {.home-section}
+
+[At a glance]{.eyebrow}
+
+::: {.stat-tiles}
+::: {#stat-published}
+:::
+::: {#stat-working}
+:::
+::: {#stat-talks}
+:::
+:::
+
+:::
+
+::: {.home-section}
+
+[Tools]{.eyebrow}
+
+## Featured work
 
 ::: {#featured-work}
 :::
 
-#### [All tools...](tools/index.qmd)
+:::
 
-# Recent news
+::: {.home-section}
+
+[Updates]{.eyebrow}
+
+## Recent news
 
 ::: {#recent-news}
 :::
 
-#### [More news...](news/index.qmd)
+[All news <i class="bi bi-arrow-right" aria-hidden="true"></i>](news/index.qmd){.more-link}
 
-# Recent posts
+:::
+
+::: {.home-section}
+
+[Writing]{.eyebrow}
+
+## Recent posts
 
 ::: {#recent-posts}
 :::
 
-#### [More posts...](posts/index.qmd)
+[All posts <i class="bi bi-arrow-right" aria-hidden="true"></i>](posts/index.qmd){.more-link}
 
-# Education
+:::
+
+::: {.home-section}
+
+[Background]{.eyebrow}
+
+## Education
 
 <!-- Kept at the bottom of the page on purpose (not front and centre).
      TODO KYLE: confirm how the two PhD entries should read (see TODO.md). -->
@@ -123,4 +235,6 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 - PhD, Environmental Sciences | [2025–present]{.nowrap} <br> [University of Alberta, Canada]{.edu-meta}
 - PhD, Environmental Sciences | [2022–2025]{.nowrap} <br> [UNSW Sydney, Australia (continued at Alberta)]{.edu-meta}
 - MSc, Zoology (First Class) | [2017–2021]{.nowrap} <br> [Queen's University Belfast, UK]{.edu-meta}
+:::
+
 :::

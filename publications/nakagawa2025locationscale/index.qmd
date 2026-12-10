@@ -12,6 +12,9 @@ authors_text: "Nakagawa, S., Mizuno, A., Morrison, K., Ricolfi, L., Williams, C.
 authors_short_html: "Nakagawa, S., Mizuno, A., <strong>Morrison, K.</strong>, Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y."
 venue: "Global Change Biology"
 venue_html: "<em>Global Change Biology</em>, 31(5), e70204"
+image: false
+tile: "/images/journal-tiles/global-change-biology.svg"
+tile-alt: "Tile showing the name of the journal, Global Change Biology."
 categories:
   - "Evidence synthesis methods"
 links:
@@ -28,6 +31,8 @@ bibtex: |
     pages   = {e70204}
   }
 ---
+
+![](/images/journal-tiles/global-change-biology.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Global Change Biology."}
 
 Nakagawa, S., Mizuno, A., **Morrison, K.**, Ricolfi, L., Williams, C., Drobniak, S.M., Lagisz, M., Yang, Y. (2025). Location-scale meta-analysis and meta-regression as a tool to capture large-scale changes in biological and methodological heterogeneity: A spotlight on heteroscedasticity. *Global Change Biology*, 31(5), e70204.
 

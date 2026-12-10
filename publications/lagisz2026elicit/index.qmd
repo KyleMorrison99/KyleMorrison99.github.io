@@ -12,6 +12,9 @@ authors_text: "Lagisz, M., Mizuno, A., Morrison, K., Pollo, P., Ricolfi, L., Yan
 authors_short_html: "Lagisz, M., Mizuno, A., <strong>Morrison, K.</strong>, Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S."
 venue: "Research Synthesis Methods"
 venue_html: "<em>Research Synthesis Methods</em>"
+image: false
+tile: "/images/journal-tiles/research-synthesis-methods.svg"
+tile-alt: "Tile showing the name of the journal, Research Synthesis Methods."
 categories:
   - "Evidence synthesis methods"
 bibtex: |
@@ -22,6 +25,8 @@ bibtex: |
     year    = {2026}
   }
 ---
+
+![](/images/journal-tiles/research-synthesis-methods.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Research Synthesis Methods."}
 
 Lagisz, M., Mizuno, A., **Morrison, K.**, Pollo, P., Ricolfi, L., Yang, Y., Nakagawa, S. (2026). Using Elicit AI research assistant for data extraction in systematic reviews: A feasibility study across environmental and life sciences. *Research Synthesis Methods*.
 

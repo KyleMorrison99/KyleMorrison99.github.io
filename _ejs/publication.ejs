@@ -24,7 +24,7 @@ if (published.length) groups.push({ label: pending.length ? "Published" : "", it
   <li class="paper" <%= metadataAttrs(item) %>>
     <div class="metadata">
       <p class="listing-date"><%= item.year %></p>
-      <% if (item.image) { %><img class="pub-cover" src="<%= item.image %>" alt="<%= item['image-alt'] || '' %>" loading="lazy"><% } %>
+      <% if (item.image || item.tile) { %><img class="pub-cover" src="<%= item.image || item.tile %>" alt="<%= item['image-alt'] || item['tile-alt'] || '' %>" loading="lazy"><% } %>
     </div>
     <div class="body">
       <p class="listing-title"><a href="<%= item.path %>"><%= item.title %></a></p>

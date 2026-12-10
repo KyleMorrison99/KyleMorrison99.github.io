@@ -12,6 +12,9 @@ authors_text: "Morrison, K., Lagisz, M."
 authors_short_html: "<strong>Morrison, K.</strong>, Lagisz, M."
 venue: "PLOS Computational Biology"
 venue_html: "<em>PLOS Computational Biology</em>, 22(10), e1014841"
+image: false
+tile: "/images/journal-tiles/plos-computational-biology.svg"
+tile-alt: "Tile showing the name of the journal, PLOS Computational Biology."
 categories:
   - "Reporting guidance"
 links:
@@ -29,6 +32,8 @@ bibtex: |
     doi     = {10.1371/journal.pcbi.1014841}
   }
 ---
+
+![](/images/journal-tiles/plos-computational-biology.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, PLOS Computational Biology."}
 
 **Morrison, K.**, Lagisz, M. (2026). Ten simple rules for developing a reporting appraisal tool. *PLOS Computational Biology*, 22(10), e1014841.
 

@@ -12,6 +12,9 @@ authors_text: "Lenz, A., Mizuno, A., Lundgren, E., Morrison, K., Ortega, S., Lag
 authors_short_html: "Lenz, A., Mizuno, A., Lundgren, E., <strong>Morrison, K.</strong>, Ortega, S., Lagisz, M., Nakagawa, S."
 venue: "Environmental Science and Pollution Research"
 venue_html: "<em>Environmental Science and Pollution Research</em>"
+image: false
+tile: "/images/journal-tiles/environmental-science-and-pollution-research.svg"
+tile-alt: "Tile showing the name of the journal, Environmental Science and Pollution Research."
 categories:
   - "Ecotoxicology"
   - "Evidence synthesis methods"
@@ -23,6 +26,8 @@ bibtex: |
     year    = {2026}
   }
 ---
+
+![](/images/journal-tiles/environmental-science-and-pollution-research.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Environmental Science and Pollution Research."}
 
 Lenz, A., Mizuno, A., Lundgren, E., **Morrison, K.**, Ortega, S., Lagisz, M., Nakagawa, S. (2026). A systematic map of syntheses on anthropogenic noise impacts on wildlife: evidence gaps, policy attention, and quality appraisal. *Environmental Science and Pollution Research*.
 

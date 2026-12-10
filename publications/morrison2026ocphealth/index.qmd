@@ -12,6 +12,9 @@ authors_text: "Morrison, K., Ricolfi, L., Yang, Y., Mizuno, A., Pollo, P., Lagis
 authors_short_html: "<strong>Morrison, K.</strong>, Ricolfi, L., Yang, Y., Mizuno, A., Pollo, P., Lagisz, M., Nakagawa, S."
 venue: "Journal of Hazardous Materials"
 venue_html: "<em>Journal of Hazardous Materials</em>, 509, 141794"
+image: false
+tile: "/images/journal-tiles/journal-of-hazardous-materials.svg"
+tile-alt: "Tile showing the name of the journal, Journal of Hazardous Materials."
 categories:
   - "Environmental health"
 links:
@@ -28,6 +31,8 @@ bibtex: |
     doi     = {10.1016/j.jhazmat.2026.141794}
   }
 ---
+
+![](/images/journal-tiles/journal-of-hazardous-materials.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Journal of Hazardous Materials."}
 
 **Morrison, K.**, Ricolfi, L., Yang, Y., Mizuno, A., Pollo, P., Lagisz, M., Nakagawa, S. (2026). The impacts of organochlorine pesticides on adverse human health outcomes: A second-order synthesis of mean effects and heterogeneity. *Journal of Hazardous Materials*, 509, 141794.
 

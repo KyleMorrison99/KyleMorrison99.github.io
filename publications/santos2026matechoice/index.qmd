@@ -12,6 +12,9 @@ authors_text: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., S
 authors_short_html: "Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., et al."
 venue: "Biology Open"
 venue_html: "<em>Biology Open</em>, 15(10), bio062878"
+image: false
+tile: "/images/journal-tiles/biology-open.svg"
+tile-alt: "Tile showing the name of the journal, Biology Open."
 categories:
   - "Other"
 bibtex: |
@@ -25,6 +28,8 @@ bibtex: |
     pages   = {bio062878}
   }
 ---
+
+![](/images/journal-tiles/biology-open.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Biology Open."}
 
 Santos, E.S.A., Milenović, A., Arct, A., Lenz, A., Mizuno, A., Schneider, C., Sosiak, C., Lundgren, E., Qin, H., Gross, I., et al. (2026). Mate choice copying in non-human animals: an update of two meta-analyses. *Biology Open*, 15(10), bio062878.
 

@@ -46,6 +46,8 @@ my_initial <- "K"
 # names in research.qmd exactly, or be "Other".
 # `cover` is an optional image path such as images/covers/pnas-119-30.jpg (the
 # journal cover or a figure); it is shown as a thumbnail beside the entry.
+# Published papers with no cover get a plain green tile with the journal's
+# name instead (written to images/journal-tiles/, see section 4b).
 link_cols <- c("key", "status", "preprint", "code", "data", "supplement", "categories", "cover")
 
 # ---- 1. A small BibTeX parser --------------------------------------------------
@@ -253,6 +255,54 @@ pubs <- bib |>
 bad_status <- setdiff(pubs$status, c("published", "in-review", "preprint", "protocol"))
 if (length(bad_status) > 0) stop("Unknown status value(s) in the CSV: ", str_c(bad_status, collapse = ", "))
 
+# ---- 4b. Journal-name tiles for papers without a cover ---------------------------
+# Real journal covers can't be downloaded automatically, so every published
+# paper without a `cover` in the CSV gets a simple tile (an SVG file) showing
+# the journal's name, one file per journal, in images/journal-tiles/. These
+# files are regenerated on every run: don't edit them. To use a real cover,
+# put the image in images/covers/ and its path in the CSV's `cover` column;
+# the tile is then no longer used.
+tile_dir <- here("images", "journal-tiles")
+
+journal_tile_svg <- function(journal) {
+  # Wrap the name onto short lines, then pick a font size that fits the tile
+  # (120 x 160 units; about 104 units of width and 110 of height for text).
+  # 0.68 em per character leaves room for wide bold serif fonts (Georgia,
+  # DejaVu Serif) as well as narrow ones.
+  lines <- str_split(str_wrap(journal, width = 11), "\n")[[1]]
+  size  <- min(17, 104 / (0.68 * max(nchar(lines))), 110 / (1.25 * length(lines)))
+  step  <- size * 1.25
+  first <- 80 - step * (length(lines) - 1) / 2 + size * 0.35   # centre the block
+  text  <- str_c(
+    "<tspan x=\"60\" y=\"", round(first + step * (seq_along(lines) - 1), 1), "\">",
+    html_escape(lines), "</tspan>", collapse = "")
+  str_c(
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" role=\"img\">",
+    "<rect width=\"120\" height=\"160\" fill=\"#2F6B41\"/>",
+    "<rect x=\"6\" y=\"6\" width=\"108\" height=\"148\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\"0.4\"/>",
+    "<line x1=\"40\" y1=\"138\" x2=\"80\" y2=\"138\" stroke=\"#FFFFFF\" stroke-opacity=\"0.6\"/>",
+    "<text fill=\"#FFFFFF\" font-family=\"Georgia, 'Times New Roman', serif\" font-weight=\"bold\" ",
+    "font-size=\"", round(size, 1), "\" text-anchor=\"middle\">", text, "</text></svg>")
+}
+
+pubs <- pubs |>
+  mutate(
+    tile = status == "published" & is.na(cover) & !is.na(journal),
+    tile_file = if_else(tile, str_c(str_replace_all(str_to_lower(journal), "[^a-z0-9]+", "-"), ".svg"), NA_character_),
+    cover_alt = case_when(
+      tile ~ str_c("Tile showing the name of the journal, ", journal, "."),
+      !is.na(cover) ~ str_c("Cover image for ", coalesce(journal, "this publication"), "."),
+      .default = NA_character_
+    ),
+    cover = if_else(tile, str_c("images/journal-tiles/", tile_file), cover)
+  )
+dir.create(tile_dir, showWarnings = FALSE)
+pubs |> filter(tile) |> distinct(journal, tile_file) |>
+  pwalk(\(journal, tile_file) write_lines(journal_tile_svg(journal), file.path(tile_dir, tile_file)))
+# Remove tiles for journals no longer used.
+unused <- setdiff(list.files(tile_dir, pattern = "\\.svg$"), pubs$tile_file)
+invisible(file.remove(file.path(tile_dir, unused)))
+
 # ---- 5. Write one index.qmd per publication ------------------------------------
 
 write_publication <- function(p) {
@@ -298,10 +348,15 @@ write_publication <- function(p) {
     str_c("authors_short_html: ", yaml_str(format_authors_short(p$author))),
     str_c("venue: ", yaml_str(coalesce(p$journal, ""))),
     str_c("venue_html: ", yaml_str(venue_html)),
-    # Optional cover thumbnail (root-relative so it works from any page).
+    # Thumbnail (root-relative so it works from any page). A real cover goes in
+    # `image:`, which Quarto also uses as the preview picture when the page is
+    # shared; a journal-name tile goes in `tile:` instead, because social sites
+    # can't show SVG previews. The listing templates show either. `image: false`
+    # stops Quarto picking the tile from the page body as the preview instead.
+    if (isTRUE(p$tile)) "image: false",
     if (!is.na(p$cover)) c(
-      str_c("image: ", yaml_str(str_c("/", str_remove(p$cover, "^/")))),
-      str_c("image-alt: ", yaml_str(str_c("Cover image for ", coalesce(p$journal, "this publication"), ".")))),
+      str_c(if (isTRUE(p$tile)) "tile: " else "image: ", yaml_str(str_c("/", str_remove(p$cover, "^/")))),
+      str_c(if (isTRUE(p$tile)) "tile-alt: " else "image-alt: ", yaml_str(p$cover_alt))),
     if (length(cats) > 0) c("categories:", str_c("  - ", map_chr(cats, yaml_str))),
     if (nrow(chips) > 0) c("links:", map2(chips$text, chips$url, \(t, u) c(
       str_c("  - text: ", yaml_str(t)), str_c("    url: ", yaml_str(u)))) |> unlist()),
@@ -334,8 +389,7 @@ write_publication <- function(p) {
   )
 
   cover_md <- if (is.na(p$cover)) character() else c(
-    str_c("![](/", str_remove(p$cover, "^/"), "){.pub-cover-large fig-alt=\"Cover image for ",
-          coalesce(p$journal, "this publication"), ".\"}"), "")
+    str_c("![](/", str_remove(p$cover, "^/"), "){.pub-cover-large fig-alt=\"", p$cover_alt, "\"}"), "")
 
   body <- c(
     "",

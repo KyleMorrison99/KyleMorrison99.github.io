@@ -8,7 +8,7 @@ order: 1
 #   image: /images/your-image.jpg
 #   image-alt: "Describe the image"
 icon: clipboard2-check
-# Buttons shown on the home page and Tools list (an About button is added automatically).
+# Buttons shown under Featured work on the home page (an About button is added automatically).
 links:
   - text: Journal
     url: https://doi.org/10.1016/j.envint.2025.109935

@@ -59,10 +59,10 @@ website:
     left:
       - text: Research
         href: research.qmd
-      - text: Working Papers
-        href: working-papers.qmd
       - text: Publications
         href: publications/index.qmd
+      - text: Working Papers
+        href: working-papers.qmd
       - text: Presentations
         href: presentations/index.qmd
       - text: Posts

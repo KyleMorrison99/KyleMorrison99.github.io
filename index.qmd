@@ -1,15 +1,15 @@
 ---
 title: "Kyle Morrison"
-# The page has its own hero section (below), so Quarto's title block is off.
+# Quarto's title block is off: the name is in the header, and a hidden h1
+# (below) gives screen readers a page heading.
 title-block-style: none
 page-layout: full
 toc: false
 body-classes: home
-# Design: masthead and footer after Jekyll Now; hero, small uppercase section
-# labels, accent-bar cards, number tiles and round buttons after
-# patricepottierlab.com; thin rules between sections after bobwonglab.org;
-# the featured-work and news lists after jepusto.com. Styles: styles/custom.scss
-# ("Home page").
+# Layout: Jekyll Now header and footer (_quarto.yml); below them your bio with
+# the funnel-plot drawing (R/make_hero_art.R), Interests and Education side by
+# side, then Featured work, Recent news and Recent posts, as on jepusto.com.
+# Styles: styles/custom.scss ("Home page").
 listing:
   # Featured work: the three tool pages (order set by `order:` in each),
   # shown like the Software page on jepusto.com.
@@ -39,81 +39,36 @@ listing:
     type: default
     fields: [date, title, description, categories]
     date-format: "D MMMM YYYY"
-  # "At a glance" number tiles. Each counts files, so the numbers update
-  # themselves: published papers, working papers, talks and seminars.
-  - id: stat-published
-    contents: "publications/*/index.qmd"
-    exclude:
-      working_paper: true
-    type: custom
-    template: _ejs/stat.ejs
-    template-params:
-      label: "Published papers"
-      href: "publications/index.html"
-  - id: stat-working
-    contents: "publications/*/index.qmd"
-    include:
-      working_paper: true
-    type: custom
-    template: _ejs/stat.ejs
-    template-params:
-      label: "Working papers"
-      href: "working-papers.html"
-  - id: stat-talks
-    contents:
-      - "presentations/*/index.qmd"
-    type: custom
-    template: _ejs/stat.ejs
-    template-params:
-      label: "Talks & seminars"
-      href: "presentations/index.html"
 
 ---
 
-::: {.home-hero}
+::: {.home-intro}
 
-::: {.hero-text}
+::: {.intro-text}
+<h1 class="visually-hidden">Kyle Morrison</h1>
 
-[University of Alberta · COSSEE lab]{.eyebrow}
-
-<!-- TODO KYLE: draft heading, taken from your bio; reword as you like. -->
-
-# [Evidence synthesis]{.grad-text} for environmental science and toxicology {.hero-title}
-
-<!-- TODO KYLE: this bio is a draft assembled only from facts you gave me. Rewrite in your own voice. -->
-
-I am a PhD candidate in evidence synthesis and meta-research for environmental science and toxicology. I work with Shinichi Nakagawa and Malgorzata Lagisz in the [COSSEE lab](https://cossee.org) (Collaboration for Open Science and Synthesis in Ecology and Evolution) at the University of Alberta. I began my PhD at UNSW Sydney and moved with the lab to Edmonton in 2025.
-
-My work covers how evidence syntheses are reported and appraised, and what they tell us about chemical pollution and health. I led the development of [MATES](tools/mates.qmd), a 14-item tool for appraising how completely a meta-analysis has been reported. I serve on the Board of Directors of SORTEE and as an Associate Editor at *Evidence-Based Toxicology*.
-
-[TODO: draft heading and bio — please review and rewrite]{.todo}
-
-::: {.hero-buttons}
-[My research <i class="bi bi-arrow-right" aria-hidden="true"></i>](research.qmd){.pill .pill-primary}
-[Publications](publications/index.qmd){.pill}
-[CV](files/Morrison_CV.pdf){.pill}
-:::
-
+<!-- TODO KYLE: write your home-page bio (a short paragraph or two). -->
+[TODO: bio]{.todo}
 :::
 
 ::: {.hero-art}
-<!-- Decorative artwork drawn by R/make_hero_art.R: a light and a dark
-     version; Quarto shows the one that matches the colour scheme. Your photo
-     is in the header (logo: in _quarto.yml). -->
-![](images/hero-art-light.svg){.light-content fig-alt="Decorative illustration: green dots arranged as a funnel plot, the shape used to check meta-analyses for publication bias."}
+<!-- Drawing made by R/make_hero_art.R, in a light and a dark version; Quarto
+     shows the one that matches the colour scheme. Your photo goes in the
+     header (logo: in _quarto.yml). -->
+![](images/hero-art-light.svg){.light-content fig-alt="Illustration: dots arranged as a funnel plot."}
 
-![](images/hero-art-dark.svg){.dark-content fig-alt="Decorative illustration: green dots arranged as a funnel plot, the shape used to check meta-analyses for publication bias."}
+![](images/hero-art-dark.svg){.dark-content fig-alt="Illustration: dots arranged as a funnel plot."}
 :::
 
 :::
 
-::: {.home-section}
+::: {.home-facts}
 
-[Interests]{.eyebrow}
+::: {}
+## Interests
 
-<!-- TODO KYLE: confirm this list. -->
+<!-- TODO KYLE: confirm this list (from your brief). -->
 
-::: {.tag-list}
 - Meta-analysis
 - Evidence synthesis
 - Reporting guidelines
@@ -123,71 +78,21 @@ My work covers how evidence syntheses are reported and appraised, and what they 
 - Open science
 :::
 
-:::
+::: {}
+## Education
 
-::: {.home-section}
+<!-- TODO KYLE: confirm how the two PhD entries should read (see TODO.md). -->
 
-[Research]{.eyebrow}
-
-## What I work on
-
-<!-- TODO KYLE: the one-line summaries repeat the opening of each section on
-     the Research page (drafts there too); reword as you like. See TODO.md. -->
-
-::: {.area-cards}
-
-::: {.area-card}
-### [Ecotoxicology](research.qmd#ecotoxicology)
-<i class="bi bi-droplet-half card-icon" aria-hidden="true"></i>
-
-Evidence maps and meta-analyses on pesticides, PFAS and anthropogenic noise.
-:::
-
-::: {.area-card}
-### [Environmental health](research.qmd#environmental-health)
-<i class="bi bi-heart-pulse card-icon" aria-hidden="true"></i>
-
-Syntheses on chemical pollutants and human health outcomes, so far on organochlorine pesticides and PFAS.
-:::
-
-::: {.area-card}
-### [Evidence synthesis methods](research.qmd#evidence-synthesis-methods)
-<i class="bi bi-diagram-3 card-icon" aria-hidden="true"></i>
-
-How evidence syntheses are done: statistical models, AI-assisted data extraction, and appraisals of published syntheses.
-:::
-
-::: {.area-card}
-### [Reporting guidance](research.qmd#reporting-guidance)
-<i class="bi bi-card-checklist card-icon" aria-hidden="true"></i>
-
-How completely and transparently research is reported, and the tools and guidelines that support it.
-:::
-
-:::
-
-[TODO: draft summaries — please confirm wording]{.todo}
-
-:::
-
-::: {.home-section}
-
-[At a glance]{.eyebrow}
-
-::: {.stat-tiles}
-::: {#stat-published}
-:::
-::: {#stat-working}
-:::
-::: {#stat-talks}
+::: {.edu-list}
+- PhD, Environmental Sciences | [2025–present]{.nowrap} <br> [University of Alberta, Edmonton, Canada]{.edu-meta}
+- PhD, Environmental Sciences | [2022–2025]{.nowrap} <br> [University of New South Wales, Sydney, Australia]{.edu-meta}
+- MSc, Zoology (First Class) | [2017–2021]{.nowrap} <br> [Queen's University Belfast, Northern Ireland]{.edu-meta}
 :::
 :::
 
 :::
 
 ::: {.home-section}
-
-[Tools]{.eyebrow}
 
 ## Featured work
 
@@ -198,43 +103,26 @@ How completely and transparently research is reported, and the tools and guideli
 
 ::: {.home-section}
 
-[Updates]{.eyebrow}
-
 ## Recent news
+
+<!-- TODO KYLE: the three news items are hidden (draft: true in each file)
+     until you confirm them; see TODO.md. -->
+[TODO: news items]{.todo}
 
 ::: {#recent-news}
 :::
 
-[All news <i class="bi bi-arrow-right" aria-hidden="true"></i>](news/index.qmd){.more-link}
+[More news…](news/index.qmd)
 
 :::
 
 ::: {.home-section}
-
-[Writing]{.eyebrow}
 
 ## Recent posts
 
 ::: {#recent-posts}
 :::
 
-[All posts <i class="bi bi-arrow-right" aria-hidden="true"></i>](posts/index.qmd){.more-link}
-
-:::
-
-::: {.home-section}
-
-[Background]{.eyebrow}
-
-## Education
-
-<!-- Kept at the bottom of the page on purpose (not front and centre).
-     TODO KYLE: confirm how the two PhD entries should read (see TODO.md). -->
-
-::: {.edu-list}
-- PhD, Environmental Sciences | [2025–present]{.nowrap} <br> [University of Alberta, Canada]{.edu-meta}
-- PhD, Environmental Sciences | [2022–2025]{.nowrap} <br> [UNSW Sydney, Australia (continued at Alberta)]{.edu-meta}
-- MSc, Zoology (First Class) | [2017–2021]{.nowrap} <br> [Queen's University Belfast, UK]{.edu-meta}
-:::
+[More posts…](posts/index.qmd)
 
 :::

@@ -3,7 +3,8 @@ title: "Contact"
 page-layout: article
 ---
 
-I am happy to hear from people interested in collaborating on evidence synthesis, reporting and appraisal tools, or meta-research. Please get in touch.
+<!-- TODO KYLE: a line inviting people to get in touch about collaborations (your brief asks for one). -->
+[TODO: invitation to get in touch]{.todo}
 
 <!-- TODO KYLE: this is the email from your CV. Swap for your university address if you prefer. -->
 **Email:** <khtmorrison12@gmail.com>
@@ -16,7 +17,7 @@ Edmonton, Alberta, Canada
 
 ## Lab
 
-I am a member of [COSSEE](https://cossee.org), the Collaboration for Open Science and Synthesis in Ecology and Evolution, at the University of Alberta.
+[COSSEE](https://cossee.org) (Collaboration for Open Science and Synthesis in Ecology and Evolution), University of Alberta.
 
 <!-- TODO KYLE: link to your profile page on cossee.org. -->
 [TODO: link to my COSSEE profile]{.todo}

@@ -1,7 +1,6 @@
 ---
 title: "ROSES update"
-subtitle: "Updating the ROSES reporting standards for environmental evidence syntheses"
-description: "An update of the ROSES reporting standards for environmental evidence syntheses, which I am leading."
+description: "A protocol for an update to reporting standards for systematic reviews, meta-analyses, and systematic maps in environmental sciences."
 order: 3
 # Tile next to the tool name: a Bootstrap icon until a real image is supplied.
 # TODO KYLE: for a picture instead, replace `icon:` with
@@ -9,7 +8,7 @@ order: 3
 #   image-alt: "Describe the image"
 icon: arrow-repeat
 status_label: "In progress"
-# Buttons shown under Featured work on the home page (an About button is added automatically).
+# Buttons shown under Featured work on the home page (the title links to this page).
 links:
   - text: Protocol
     url: "https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-systematic-reviews/#ROSES"
@@ -18,8 +17,8 @@ page-layout: article
 toc: true
 ---
 
-::: {.callout-note title="Status: in progress"}
-This project is under way and nothing here is final.
+::: {.callout-note}
+Status: in progress
 :::
 
 ## What it is

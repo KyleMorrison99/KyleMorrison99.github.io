@@ -1,15 +1,10 @@
 ---
 title: "Welcome"
 date: 2026-12-08
-description: "Placeholder first post: what this site is for."
-categories: [Site news]
+description: "TODO: first post"
 ---
 
 <!-- TODO KYLE: replace this placeholder with your own first post, or delete
-     the folder. Nothing below was written by you. -->
+     the folder. Steps for a new post are in the README. -->
 
-[TODO: placeholder post — replace or delete]{.todo}
-
-This is a placeholder post so the blog, its category cloud and its RSS feed have something to show.
-
-To write a real post, copy the folder `posts/_template/`, rename it to `yyyy-mm-dd-short-title`, and edit its `index.qmd`. The README has the full steps.
+[TODO: first post (replace or delete)]{.todo}

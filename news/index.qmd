@@ -12,3 +12,7 @@ listing:
   filter-ui: false
   page-size: 1000
 ---
+
+<!-- TODO KYLE: the three items in this folder are hidden (draft: true) until
+     you confirm them; delete that line in each one you want shown. -->
+[TODO: news items]{.todo}

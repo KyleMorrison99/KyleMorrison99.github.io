@@ -20,7 +20,7 @@ listing:
   fields: [title, authors_text, venue, date]
 ---
 
-Preprints, papers under review, and registered protocols. My name is in **bold**. Published papers are on the [Publications](publications/index.qmd) page.
+Preprints, papers under review, and registered protocols. Published papers are on the [Publications](publications/index.qmd) page.
 
 <!-- TODO KYLE: confirm each entry is still unpublished, say which are under
      review (status = in-review in data/publication_links.csv), and add the

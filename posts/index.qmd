@@ -14,5 +14,5 @@ listing:
   sort-ui: false
   date-format: "D MMMM YYYY"
   feed:
-    title: "Kyle Morrison — posts"
+    title: "Kyle Morrison: Posts"
 ---

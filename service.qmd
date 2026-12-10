@@ -4,7 +4,7 @@ page-layout: article
 toc: true
 ---
 
-## Societies and editorial roles
+## Roles
 
 - **Board of Directors, SORTEE** (elected 2026)
 - **Associate Editor**, *Evidence-Based Toxicology*

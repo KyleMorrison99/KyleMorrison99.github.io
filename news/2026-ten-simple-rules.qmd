@@ -3,9 +3,10 @@ title: "Ten simple rules for developing a reporting appraisal tool"
 # TODO KYLE: only the year is known. Set the real date and delete date_display.
 date: 2026-01-03
 date_display: "2026"
-description: "New paper with Malgorzata Lagisz in PLOS Computational Biology."
+# Hidden until you confirm it: delete the next line to publish it.
+draft: true
 ---
 
 "Ten simple rules for developing a reporting appraisal tool", written with Malgorzata Lagisz, is published in *PLOS Computational Biology* ([doi:10.1371/journal.pcbi.1014841](https://doi.org/10.1371/journal.pcbi.1014841)).
 
-[TODO: exact date and a sentence or two in your own words]{.todo}
+[TODO: exact date]{.todo}

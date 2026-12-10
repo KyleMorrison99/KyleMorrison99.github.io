@@ -14,6 +14,4 @@ listing:
   fields: [date, title, event]
 ---
 
-Conference talks, discussion sessions and teaching seminars.
-
 [TODO: exact dates, cities and slides for each talk; add the SETAC Northern Prairie Chapter evidence-synthesis talk — see TODO.md]{.todo}

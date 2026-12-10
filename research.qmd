@@ -43,21 +43,18 @@ listing:
 
 ::: {.page-banner}
 <!-- TODO KYLE: replace with your own photo (keep it in images/) and describe it in the alt text. -->
-![](images/banner-research.svg){fig-alt="Placeholder banner for the Research page; to be replaced with a nature photograph."}
+![](images/banner-research.svg){fig-alt="Grey placeholder where the Research page photo will go."}
 :::
 
-<!-- TODO KYLE: the programme statement and the four section paragraphs are
-     drafts. They only restate what your paper titles and tool pages already
-     say. Rewrite in your own voice, and check which papers sit in which
-     section (see TODO.md). -->
+[TODO: Research page photo]{.todo}
 
-My research uses evidence synthesis in ecotoxicology and environmental health, and works on how evidence syntheses themselves are carried out and reported.
-
-[TODO: draft programme statement and section text — please confirm wording]{.todo}
+<!-- TODO KYLE: write a short programme statement and a paragraph for each
+     section below, and check which papers sit in which section (see TODO.md). -->
+[TODO: programme statement]{.todo}
 
 ## Ecotoxicology
 
-Evidence maps and meta-analyses on pesticides, PFAS and anthropogenic noise: the behavioural impacts of pesticide exposure on zebrafish, the impacts of pesticide exposure on interactions between fish of the same species, the magnitude and drivers of PFAS trophic magnification, and a map of syntheses on anthropogenic noise impacts on wildlife.
+[TODO: section text]{.todo}
 
 ### Papers
 
@@ -66,7 +63,7 @@ Evidence maps and meta-analyses on pesticides, PFAS and anthropogenic noise: the
 
 ## Environmental health
 
-Syntheses on chemical pollutants and human health outcomes, so far on organochlorine pesticides and PFAS. They include second-order syntheses on each, and a preprint integrating primary and meta-analytic effect size estimates for both.
+[TODO: section text]{.todo}
 
 ### Papers
 
@@ -75,7 +72,7 @@ Syntheses on chemical pollutants and human health outcomes, so far on organochlo
 
 ## Evidence synthesis methods
 
-How evidence syntheses are done. This section covers statistical models for meta-analysis, the use of an AI research assistant for data extraction in systematic reviews, and appraisals of the methodological quality of published syntheses, including the [OCP map](tools/ocp-map.qmd).
+[TODO: section text]{.todo}
 
 ### Papers
 
@@ -84,11 +81,11 @@ How evidence syntheses are done. This section covers statistical models for meta
 
 ## Reporting guidance
 
-How completely and transparently research is reported, and the tools and guidelines that support it. This section includes [MATES](tools/mates.qmd), the [update of the ROSES reporting standards](tools/roses.qmd), an assessment of the PRISMA guideline extensions, and an item bank of reporting items from evidence synthesis reporting guidelines.
+[TODO: section text]{.todo}
 
 ### Papers
 
 ::: {#pubs-reporting}
 :::
 
-Papers that fall outside these four sections are on the [Publications](publications/index.qmd) page (category "Other" in its filter on wider screens) or, if not yet published, on the [Working Papers](working-papers.qmd) page, which also lists the unpublished work from the sections above.
+Other papers are on the [Publications](publications/index.qmd) and [Working Papers](working-papers.qmd) pages.

@@ -1,14 +1,14 @@
 ---
 title: "MATES"
 subtitle: "A tool for appraising the completeness with which a meta-analysis has been reported"
-description: "A 14-item tool for appraising how completely a meta-analysis has been reported."
+description: "A 14-item tool for appraising the completeness with which a meta-analysis has been reported."
 order: 1
 # Tile next to the tool name: a Bootstrap icon until a real image is supplied.
 # TODO KYLE: for a picture instead, replace `icon:` with
 #   image: /images/your-image.jpg
 #   image-alt: "Describe the image"
 icon: clipboard2-check
-# Buttons shown under Featured work on the home page (an About button is added automatically).
+# Buttons shown under Featured work on the home page (the title links to this page).
 links:
   - text: Journal
     url: https://doi.org/10.1016/j.envint.2025.109935
@@ -23,21 +23,6 @@ toc: true
   <li><a class="publication-link btn btn-outline-primary" href="../publications/morrison2026mates/index.html"><i class="bi bi-quote" aria-hidden="true"></i> Citation &amp; BibTeX</a></li>
 </ul>
 ```
-
-::: {.fact-tiles}
-::: {.fact}
-[14]{.fact-num}
-[reporting items]{.fact-label}
-:::
-::: {.fact}
-[Delphi]{.fact-num}
-[developed with experts and journal editors]{.fact-label}
-:::
-::: {.fact}
-[50]{.fact-num}
-[meta-analyses used to test repeatability]{.fact-label}
-:::
-:::
 
 ## What it is
 
@@ -58,7 +43,7 @@ MATES is a 14-item tool for appraising the completeness with which a meta-analys
 
 ## How it was developed
 
-MATES was developed through a Delphi process with experts and editors. Its repeatability was tested across 50 meta-analyses, and it was shown to be repeatable.
+Developed through a Delphi process with experts and editors; shown to be repeatable across 50 meta-analyses.
 
 <!-- TODO KYLE: add detail if you want (number of rounds, panel size, agreement statistics). -->
 
@@ -70,5 +55,3 @@ MATES was developed through a Delphi process with experts and editors. Its repea
 ## Citation
 
 **Morrison, K.**, Pottier, P., Pollo, P., Ricolfi, L., Williams, C., Yang, Y., et al. (2026). MATES: A tool for appraising the completeness with which a meta-analysis has been reported. *Environment International*, 207, 109935. <https://doi.org/10.1016/j.envint.2025.109935>
-
-The full author list and BibTeX entry are on the [publication page](../publications/morrison2026mates/index.qmd).

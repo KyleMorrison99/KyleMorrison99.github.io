@@ -1,14 +1,14 @@
 ---
 title: "The OCP map"
-subtitle: "A map of meta-analyses on organochlorine pesticides and their methodological quality"
-description: "A map of meta-analyses on organochlorine pesticides, and an assessment of their methodological quality."
+subtitle: "Mapping meta-analyses on organochlorine pesticides reveals low methodological quality"
+description: "Map of meta-analyses assessing the methodological quality of meta-analyses on organochlorine pesticides."
 order: 2
 # Tile next to the tool name: a Bootstrap icon until a real image is supplied.
 # TODO KYLE: for a picture instead, replace `icon:` with
 #   image: /images/your-image.jpg
 #   image-alt: "Describe the image"
 icon: map
-# Buttons shown under Featured work on the home page (an About button is added automatically).
+# Buttons shown under Featured work on the home page (the title links to this page).
 links:
   - text: Journal
     url: https://doi.org/10.1038/s41893-025-01634-5
@@ -26,19 +26,17 @@ toc: true
 
 ## What it is
 
-A map of meta-analyses on organochlorine pesticides (OCPs) that assesses their methodological quality. It was published in *Nature Sustainability* as "Mapping meta-analyses on organochlorine pesticides reveals low methodological quality".
-
 <!-- TODO KYLE: 2-4 sentences on what was mapped and the main findings, in your own words. -->
 [TODO: summary of the map and its main findings]{.todo}
 
-## Explore the map and data
+## Map, data and code
 
 <!-- TODO KYLE: links to the interactive map, data and code, if public. -->
 [TODO: links to interactive map, data and code]{.todo}
 
 ## Related work
 
-- [The impacts of organochlorine pesticides on adverse human health outcomes: a second-order synthesis](../publications/morrison2026ocphealth/index.qmd) (*Journal of Hazardous Materials*, 2026)
+- [The impacts of organochlorine pesticides on adverse human health outcomes: A second-order synthesis of mean effects and heterogeneity](../publications/morrison2026ocphealth/index.qmd) (*Journal of Hazardous Materials*, 2026)
 
 ## Citation
 

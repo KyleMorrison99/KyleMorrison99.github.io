@@ -14,7 +14,7 @@ venue: "Environmental Science and Pollution Research"
 venue_html: "<em>Environmental Science and Pollution Research</em>"
 image: false
 tile: "/images/journal-tiles/environmental-science-and-pollution-research.svg"
-tile-alt: "Tile showing the name of the journal, Environmental Science and Pollution Research."
+tile-alt: "Environmental Science and Pollution Research"
 categories:
   - "Ecotoxicology"
   - "Evidence synthesis methods"
@@ -27,7 +27,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/environmental-science-and-pollution-research.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Environmental Science and Pollution Research."}
+![](/images/journal-tiles/environmental-science-and-pollution-research.svg){.pub-cover-large fig-alt="Environmental Science and Pollution Research"}
 
 Lenz, A., Mizuno, A., Lundgren, E., **Morrison, K.**, Ortega, S., Lagisz, M., Nakagawa, S. (2026). A systematic map of syntheses on anthropogenic noise impacts on wildlife: evidence gaps, policy attention, and quality appraisal. *Environmental Science and Pollution Research*.
 

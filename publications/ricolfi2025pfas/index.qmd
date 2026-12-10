@@ -14,7 +14,7 @@ venue: "Nature Communications"
 venue_html: "<em>Nature Communications</em>, 16(1), 10720"
 image: false
 tile: "/images/journal-tiles/nature-communications.svg"
-tile-alt: "Tile showing the name of the journal, Nature Communications."
+tile-alt: "Nature Communications"
 categories:
   - "Ecotoxicology"
 links:
@@ -33,7 +33,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/nature-communications.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Nature Communications."}
+![](/images/journal-tiles/nature-communications.svg){.pub-cover-large fig-alt="Nature Communications"}
 
 Ricolfi, L., Yang, Y., Pottier, P., **Morrison, K.**, Williams, C., Pollo, P., Hesselson, D., Neely, G.G., Taylor, M.D., Nakagawa, S., Lagisz, M. (2025). Unravelling the magnitude and drivers of PFAS trophic magnification: a meta-analysis. *Nature Communications*, 16(1), 10720.
 

@@ -14,7 +14,7 @@ venue: "BMC Biology"
 venue_html: "<em>BMC Biology</em>, 24(1), 48"
 image: false
 tile: "/images/journal-tiles/bmc-biology.svg"
-tile-alt: "Tile showing the name of the journal, BMC Biology."
+tile-alt: "BMC Biology"
 categories:
   - "Other"
 links:
@@ -32,7 +32,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/bmc-biology.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, BMC Biology."}
+![](/images/journal-tiles/bmc-biology.svg){.pub-cover-large fig-alt="BMC Biology"}
 
 Martinig, A.R., Burk, S.L.P., Drobniak, S.M., Perry, I., **Morrison, K.**, Petersohn, M., Pottier, P., Nakagawa, S., Pollo, P., Ricolfi, L., et al. (2026). Dragon Kill Points: applying a transparent working template to relieve authorship stress. *BMC Biology*, 24(1), 48.
 

@@ -13,7 +13,7 @@ authors_short_html: "<strong>Morrison, K.</strong>, Melhado, G., Bose, A.P.H., E
 venue: "Environmental Pollution"
 venue_html: "<em>Environmental Pollution</em>, 376, 126353"
 image: "/images/covers/environmental-pollution-376.png"
-image-alt: "Cover image for Environmental Pollution."
+image-alt: "Environmental Pollution cover"
 categories:
   - "Ecotoxicology"
 bibtex: |
@@ -27,7 +27,7 @@ bibtex: |
   }
 ---
 
-![](/images/covers/environmental-pollution-376.png){.pub-cover-large fig-alt="Cover image for Environmental Pollution."}
+![](/images/covers/environmental-pollution-376.png){.pub-cover-large fig-alt="Environmental Pollution cover"}
 
 **Morrison, K.**, Melhado, G., Bose, A.P.H., Eastment, R., Lagisz, M., Manera, J.L., Michelangeli, M., Ozeki, S., Wong, B.B.M., Yang, Y., et al. (2025). The impacts of pesticide exposure on fish conspecific interactions: A systematic review and meta-analysis. *Environmental Pollution*, 376, 126353.
 

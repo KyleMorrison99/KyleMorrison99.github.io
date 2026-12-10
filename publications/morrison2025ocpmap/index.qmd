@@ -13,7 +13,7 @@ authors_short_html: "<strong>Morrison, K.</strong>, Yang, Y., Williams, C., Rico
 venue: "Nature Sustainability"
 venue_html: "<em>Nature Sustainability</em>, 8(11), 1270–1279"
 image: "/images/covers/nature-sustainability-8-11.png"
-image-alt: "Cover image for Nature Sustainability."
+image-alt: "Nature Sustainability cover"
 categories:
   - "Evidence synthesis methods"
 links:
@@ -32,7 +32,7 @@ bibtex: |
   }
 ---
 
-![](/images/covers/nature-sustainability-8-11.png){.pub-cover-large fig-alt="Cover image for Nature Sustainability."}
+![](/images/covers/nature-sustainability-8-11.png){.pub-cover-large fig-alt="Nature Sustainability cover"}
 
 **Morrison, K.**, Yang, Y., Williams, C., Ricolfi, L., Lagisz, M., Nakagawa, S. (2025). Mapping meta-analyses on organochlorine pesticides reveals low methodological quality. *Nature Sustainability*, 8(11), 1270–1279.
 

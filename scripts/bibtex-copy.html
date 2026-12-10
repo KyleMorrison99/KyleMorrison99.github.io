@@ -8,7 +8,7 @@ document.addEventListener("click", function (e) {
   const entry = btn.getAttribute("data-bibtex");
   const label = btn.querySelector(".bibtex-label");
   const done = function () {
-    label.textContent = "Copied ✓";
+    label.textContent = "Copied";
     setTimeout(function () { label.textContent = "BibTeX"; }, 2000);
   };
   if (navigator.clipboard && window.isSecureContext) {

@@ -1,5 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Placeholder monogram KM, until a photo is supplied">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E7A4F"/><stop offset="1" stop-color="#203127"/></linearGradient></defs>
-  <rect width="400" height="400" fill="url(#g)"/>
-  <text x="200" y="238" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="128" font-weight="600" fill="#FFFFFF" letter-spacing="4">KM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Placeholder with the initials KM, until a photo is supplied">
+  <rect width="400" height="400" fill="#2F6B41"/>
+  <text x="200" y="245" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="140" font-weight="700" fill="#FFFFFF">KM</text>
 </svg>

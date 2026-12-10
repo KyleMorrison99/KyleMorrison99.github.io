@@ -14,7 +14,7 @@ venue: "Proceedings of the National Academy of Sciences"
 venue_html: "<em>Proceedings of the National Academy of Sciences</em>, 119(30), e2117809119"
 image: false
 tile: "/images/journal-tiles/proceedings-of-the-national-academy-of-sciences.svg"
-tile-alt: "Tile showing the name of the journal, Proceedings of the National Academy of Sciences."
+tile-alt: "Proceedings of the National Academy of Sciences"
 categories:
   - "Other"
 bibtex: |
@@ -29,7 +29,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/proceedings-of-the-national-academy-of-sciences.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Proceedings of the National Academy of Sciences."}
+![](/images/journal-tiles/proceedings-of-the-national-academy-of-sciences.svg){.pub-cover-large fig-alt="Proceedings of the National Academy of Sciences"}
 
 Kunc, H.P., **Morrison, K.**, Schmidt, R. (2022). A meta-analysis on the evolution of the Lombard effect reveals that amplitude adjustments are a widespread vertebrate mechanism. *Proceedings of the National Academy of Sciences*, 119(30), e2117809119.
 

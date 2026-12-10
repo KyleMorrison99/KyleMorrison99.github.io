@@ -14,7 +14,7 @@ venue: "Royal Society Open Science"
 venue_html: "<em>Royal Society Open Science</em>, 12(10), 250759"
 image: false
 tile: "/images/journal-tiles/royal-society-open-science.svg"
-tile-alt: "Tile showing the name of the journal, Royal Society Open Science."
+tile-alt: "Royal Society Open Science"
 categories:
   - "Evidence synthesis methods"
 links:
@@ -32,7 +32,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/royal-society-open-science.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Royal Society Open Science."}
+![](/images/journal-tiles/royal-society-open-science.svg){.pub-cover-large fig-alt="Royal Society Open Science"}
 
 Pollo, P., Martinig, A., Mizuno, A., **Morrison, K.**, Pottier, P., Ricolfi, L., Tam, J., Williams, C., Yang, Y., Drobniak, S., Lagisz, M., Nakagawa, S. (2025). Harnessing meta-analyses' insights in ecology and evolution research. *Royal Society Open Science*, 12(10), 250759.
 

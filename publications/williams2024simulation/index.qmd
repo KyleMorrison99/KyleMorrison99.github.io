@@ -14,7 +14,7 @@ venue: "Methods in Ecology and Evolution"
 venue_html: "<em>Methods in Ecology and Evolution</em>, 15(11), 1926–1939"
 image: false
 tile: "/images/journal-tiles/methods-in-ecology-and-evolution.svg"
-tile-alt: "Tile showing the name of the journal, Methods in Ecology and Evolution."
+tile-alt: "Methods in Ecology and Evolution"
 categories:
   - "Reporting guidance"
 bibtex: |
@@ -29,7 +29,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/methods-in-ecology-and-evolution.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Methods in Ecology and Evolution."}
+![](/images/journal-tiles/methods-in-ecology-and-evolution.svg){.pub-cover-large fig-alt="Methods in Ecology and Evolution"}
 
 Williams, C., Yang, Y., Lagisz, M., **Morrison, K.**, Ricolfi, L., Warton, D.I., Nakagawa, S. (2024). Transparent reporting items for simulation studies evaluating statistical methods: Foundations for reproducibility and reliability. *Methods in Ecology and Evolution*, 15(11), 1926–1939.
 

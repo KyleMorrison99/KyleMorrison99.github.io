@@ -47,7 +47,7 @@ website:
   # The look is set in styles/custom.scss ("Masthead").
   navbar:
     # TODO KYLE: swap in your photo here (it is the only photo on the site;
-    # the home page hero shows artwork drawn by R/make_hero_art.R).
+    # the home page shows a drawing made by R/make_hero_art.R).
     logo: images/headshot-placeholder.svg
     logo-alt: "Kyle Morrison, home page"
     # The bracketed part is the one-line description shown under the name.
@@ -126,7 +126,7 @@ format:
     toc: false
     smooth-scroll: true
     link-external-newwindow: false
-    # Fonts (Roboto for text, Space Grotesk for headings); the BibTeX copy-button script; a screen-reader label for
+    # Fonts (Roboto); the BibTeX copy-button script; a screen-reader label for
     # the filter box on listing pages.
     include-in-header: scripts/fonts.html
     include-after-body:

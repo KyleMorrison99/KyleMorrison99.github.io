@@ -290,8 +290,8 @@ pubs <- pubs |>
     tile = status == "published" & is.na(cover) & !is.na(journal),
     tile_file = if_else(tile, str_c(str_replace_all(str_to_lower(journal), "[^a-z0-9]+", "-"), ".svg"), NA_character_),
     cover_alt = case_when(
-      tile ~ str_c("Tile showing the name of the journal, ", journal, "."),
-      !is.na(cover) ~ str_c("Cover image for ", coalesce(journal, "this publication"), "."),
+      tile ~ journal,   # the tile shows only the journal name
+      !is.na(cover) ~ str_c(coalesce(journal, "Journal"), " cover"),
       .default = NA_character_
     ),
     cover = if_else(tile, str_c("images/journal-tiles/", tile_file), cover)

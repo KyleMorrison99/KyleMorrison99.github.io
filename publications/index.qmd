@@ -17,11 +17,11 @@ listing:
   page-size: 1000
   fields: [title, authors_text, venue, date, categories]
   feed:
-    title: "Kyle Morrison — publications"
+    title: "Kyle Morrison: Publications"
 ---
 
-My name is in **bold**. Click a title for the full citation and BibTeX entry. Preprints, papers under review and protocols are on [Working Papers](../working-papers.qmd).
+Preprints, papers under review and protocols are on [Working Papers](../working-papers.qmd).
 
-A full list is also on [Google Scholar](https://scholar.google.com/citations?user=kGCDwfcAAAAJ&hl=en).
+Also on [Google Scholar](https://scholar.google.com/citations?user=kGCDwfcAAAAJ&hl=en).
 
 [TODO: DOIs for the papers with no JOURNAL button · full author lists where it says "et al." — see TODO.md]{.todo}

@@ -14,7 +14,7 @@ venue: "Proceedings of the Royal Society B"
 venue_html: "<em>Proceedings of the Royal Society B</em>, 291(2027), 20241222"
 image: false
 tile: "/images/journal-tiles/proceedings-of-the-royal-society-b.svg"
-tile-alt: "Tile showing the name of the journal, Proceedings of the Royal Society B."
+tile-alt: "Proceedings of the Royal Society B"
 categories:
   - "Other"
 bibtex: |
@@ -29,7 +29,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/proceedings-of-the-royal-society-b.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Proceedings of the Royal Society B."}
+![](/images/journal-tiles/proceedings-of-the-royal-society-b.svg){.pub-cover-large fig-alt="Proceedings of the Royal Society B"}
 
 Pottier, P., Lagisz, M., Burke, S., Drobniak, S.M., Downing, P.A., Macartney, E.L., Martinig, A.R., Mizuno, A., **Morrison, K.**, Pollo, P., et al. (2024). Title, abstract and keywords: a practical guide to maximize the visibility and impact of academic papers. *Proceedings of the Royal Society B*, 291(2027), 20241222.
 

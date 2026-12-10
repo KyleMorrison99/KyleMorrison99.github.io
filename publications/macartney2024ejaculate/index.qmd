@@ -14,7 +14,7 @@ venue: "Evolution"
 venue_html: "<em>Evolution</em>, 78(3), 497–510"
 image: false
 tile: "/images/journal-tiles/evolution.svg"
-tile-alt: "Tile showing the name of the journal, Evolution."
+tile-alt: "Evolution"
 categories:
   - "Other"
 bibtex: |
@@ -29,7 +29,7 @@ bibtex: |
   }
 ---
 
-![](/images/journal-tiles/evolution.svg){.pub-cover-large fig-alt="Tile showing the name of the journal, Evolution."}
+![](/images/journal-tiles/evolution.svg){.pub-cover-large fig-alt="Evolution"}
 
 Macartney, E.L., **Morrison, K.**, Snook, R.R., Lagisz, M., Nakagawa, S. (2024). Intra-specific correlations between ejaculate traits and competitive fertilization success: a meta-analysis across species and fertilization modes. *Evolution*, 78(3), 497–510.
 

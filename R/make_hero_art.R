@@ -1,9 +1,9 @@
 # =============================================================================
 # make_hero_art.R
 #
-# Draws the decorative artwork in the home page's hero: a stylised funnel plot
-# (the shape meta-analysts use to look for publication bias) made of green
-# dots, with the funnel's outline and a pooled-estimate diamond. The dots are
+# Draws the drawing beside the bio on the home page: a stylised funnel plot
+# (the shape meta-analysts use to look for publication bias) in one colour,
+# with the funnel's outline and a pooled-estimate diamond. The dots are
 # simulated, not real data; the picture is decoration only.
 #
 # Writes two files, one per colour scheme (index.qmd shows the right one):
@@ -12,7 +12,8 @@
 #
 # Run from the project root:   Rscript R/make_hero_art.R
 # Change `seed` for a different arrangement of dots, `n_dots` for more or
-# fewer, and the palettes below for other colours.
+# fewer, and the palettes below for other colours (kept flat on purpose: one
+# colour, no gradients or glow).
 #
 # Dependencies: tidyverse and here only.
 # =============================================================================
@@ -26,10 +27,8 @@ seed   <- 2026
 n_dots <- 240
 
 palettes <- list(
-  light = list(dots = c("#A8D5B5", "#7FC796", "#3E7A4F", "#2F6B41", "#1F4A2C"),
-               line = "#3E7A4F", glow = "#E3F1E7", diamond = "#1F4A2C"),
-  dark  = list(dots = c("#2F6B41", "#3E7A4F", "#7FC796", "#A8D5B5", "#D9F0E0"),
-               line = "#7FC796", glow = "#1F3326", diamond = "#A8D5B5")
+  light = list(dot = "#3E7A4F", line = "#3E7A4F", diamond = "#2F6B41"),
+  dark  = list(dot = "#7FC796", line = "#7FC796", diamond = "#7FC796")
 )
 
 # ---- Geometry: viewBox 600 x 520 --------------------------------------------
@@ -42,9 +41,7 @@ x_of    <- function(effect) centre_x + px_per_unit * effect
 set.seed(seed)
 dots <- tibble(
   se     = 0.04 + 0.96 * sqrt(runif(n_dots)),        # more small studies than big ones
-  effect = rnorm(n_dots, mean = 0, sd = se),
-  shade  = sample(seq_along(palettes$light$dots), n_dots, replace = TRUE),
-  alpha  = runif(n_dots, 0.35, 0.95)
+  effect = rnorm(n_dots, mean = 0, sd = se)
 ) |>
   # A gentle gap in the lower left: the tell-tale sign of publication bias.
   filter(!(effect < -0.35 & se > 0.55 & runif(n()) < 0.6)) |>
@@ -54,17 +51,12 @@ dots <- tibble(
 
 draw <- function(pal) {
   circles <- dots |>
-    mutate(svg = sprintf('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" fill-opacity="%.2f"/>',
-                         x, y, r, pal$dots[shade], alpha)) |>
+    mutate(svg = sprintf('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" fill-opacity="0.55"/>',
+                         x, y, r, pal$dot)) |>
     pull(svg)
   half <- 1.96 * px_per_unit   # 95% limits at the bottom of the funnel
   c(
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" aria-hidden="true">',
-    '<defs><radialGradient id="glow" cx="50%" cy="45%" r="55%">',
-    sprintf('<stop offset="0" stop-color="%s" stop-opacity="1"/>', pal$glow),
-    sprintf('<stop offset="1" stop-color="%s" stop-opacity="0"/>', pal$glow),
-    '</radialGradient></defs>',
-    '<rect width="600" height="520" fill="url(#glow)"/>',
     # Funnel outline and the vertical line at the pooled effect.
     sprintf('<path d="M %.1f %.1f L %.1f %.1f L %.1f %.1f" fill="none" stroke="%s" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 6"/>',
             x_of(0) - half, base_y, x_of(0), apex_y - 20, x_of(0) + half, base_y, pal$line),

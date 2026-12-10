@@ -13,7 +13,7 @@
 
 // --- Palette (change colours here) ------------------------------------------
 $km-bg:        #FFFFFF !default;  // page background
-$km-band:      #EEEEEE !default;  // grey band: footer, TODO boxes, fact tiles
+$km-band:      #EEEEEE !default;  // grey band: footer, TODO boxes
 $km-text:      #333333 !default;  // body text          12.6:1 on bg, 10.9:1 on band
 $km-heading:   #222222 !default;  // headings, site name 15.9:1 on bg
 $km-accent:    #3E7A4F !default;  // links, buttons     5.1:1 on bg
@@ -22,14 +22,8 @@ $km-on-accent: #FFFFFF !default;  // text on a filled button        5.1:1
 $km-muted:     #666666 !default;  // dates, authors, description 5.7:1 on bg, 5.0:1 on band
 $km-nav-bg:    #FFFFFF !default;  // masthead background
 $km-border:    #E5E5E5 !default;  // hairlines (masthead, list separators)
-$km-icon-from: #3E7A4F !default;  // thumbnail tile for tools without an image
-$km-icon-to:   #2F6B41 !default;
+$km-icon:      #2F6B41 !default;  // flat thumbnail tile for tools without an image (white glyph 6.3:1)
 $km-footer-icon: #666666 !default; // round footer icons (glyph in the band grey #EEE: 4.9:1)
-$km-card:      #FFFFFF !default;  // cards on the home page
-$km-grad-1:    #A8D5B5 !default;  // header rule and card accent bars:
-$km-grad-2:    #2E8B57 !default;  //   light, mid and dark green; mid and dark are
-                                  //   also the gradient lettering (4.3:1 and 10.1:1 on white)
-$km-grad-3:    #1F4A2C !default;
 
 // --- Map the palette onto Bootstrap / Quarto variables -----------------------
 $body-bg:      $km-bg;
@@ -44,10 +38,10 @@ $footer-fg:    $km-muted;
 $title-banner-bg:    $km-bg;       // posts page title banner (plain, no band)
 $title-banner-color: $km-heading;
 
-// --- Type: Roboto for text (jepusto.com), Space Grotesk for headings
-// (patricepottierlab.com). Both load from Google Fonts (scripts/fonts.html).
+// --- Type: Roboto for text and headings (jepusto.com), loaded from Google
+// Fonts (scripts/fonts.html).
 $font-family-sans-serif: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-$headings-font-family:   "Space Grotesk", "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+$headings-font-family:   $font-family-sans-serif;
 $headings-font-weight:   700;   // bold headings, as on Jekyll Now
 $font-size-root:         17px;
 $line-height-base:       1.6;
@@ -56,7 +50,6 @@ $line-height-base:       1.6;
 
 body { color: $km-text; background-color: $km-bg; }
 h1, h2, h3, h4, .title { color: $km-heading; }
-h1, h2 { letter-spacing: -0.02em; }
 
 // Links: no underline in navigation, listings and buttons (jepusto style).
 // In running text a light underline is kept so links are not marked by colour
@@ -95,9 +88,7 @@ $km-masthead-width: 1100px;   // also used by the footer
 body { padding-top: 0 !important; }
 #quarto-header .navbar {
   padding: 22px 0 14px;
-  // Thin green gradient rule under the header (patricepottierlab.com).
-  border-bottom: 2px solid transparent;
-  border-image: linear-gradient(90deg, $km-grad-1, $km-grad-2, $km-grad-3) 1;
+  border-bottom: 1px solid $km-border;   // plain hairline, as on Jekyll Now
   margin-bottom: 2rem;
   box-shadow: none;
 }
@@ -258,7 +249,7 @@ ul.publication-links {
   .thumb img, .thumb-icon { width: 84px; height: 84px; border-radius: 6px; object-fit: cover; display: block; }
   .thumb-icon {
     display: flex; align-items: center; justify-content: center;
-    background: linear-gradient(135deg, $km-icon-from, $km-icon-to); color: #FFFFFF; font-size: 2.1rem;
+    background: $km-icon; color: #FFFFFF; font-size: 2.1rem;
   }
   .body { flex: 1 1 auto; min-width: 0; }
   .title { font-weight: 500; font-size: 1.15em; margin-bottom: 0.15em; }
@@ -267,8 +258,9 @@ ul.publication-links {
 
 // --- Default Quarto listings (posts, news) ----------------------------------------
 div.quarto-post {
-  .body { flex-basis: 80%; }
-  .metadata { flex-basis: 20%; }
+  .body { flex: 1 1 auto; }
+  .metadata { flex: 0 0 auto; white-space: nowrap; }   // fits '2026' and '8 December 2026'
+  h3.listing-title { font-size: 1.1rem; font-weight: 500; line-height: 1.3; margin: 0 0 0.15rem; }
   .listing-author, .listing-date { font-size: 0.85em; text-align: right; color: $km-muted; }
   .listing-description { font-size: 0.9em; }
 }
@@ -293,20 +285,10 @@ div.quarto-post {
 #title-block-header .subtitle { color: $km-muted; font-size: 1.15rem; text-wrap: balance; }
 main h2 { border-bottom-color: $km-border; }
 
-// --- MATES key facts -----------------------------------------------------------------
-.fact-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0 2rem; }
-@media (max-width: 575.98px) { .fact-tiles { grid-template-columns: 1fr; } }
-.fact { background: $km-band; border-radius: 6px; padding: 0.9rem 1rem; border-left: 4px solid $km-accent; }
-.fact p { margin: 0; }
-.fact-num { display: block; font-weight: 500; font-size: 1.8rem; line-height: 1.2; color: $km-accent; }
-.fact-label { display: block; font-size: 0.9rem; color: $km-text; }
-
 // --- Service page ------------------------------------------------------------------
-.tag-list ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.tag-list li {
-  display: inline-block; padding: 0.1rem 0.7rem; border-radius: 999px;
-  border: 1px solid $km-border; color: $km-text; font-size: 0.9rem; line-height: 1.6;
-}
+// Journals reviewed for: a plain list in columns.
+.tag-list ul { columns: 2 14rem; column-gap: 2rem; padding-left: 1.2rem; margin: 0.5rem 0 0; }
+.tag-list li { break-inside: avoid; margin-bottom: 0.2rem; }
 // Year sits in a fixed left gutter; everything else (including TODO markers) flows in the text column.
 .dated-list ul { list-style: none; padding-left: 0; }
 .dated-list li { position: relative; padding: 0.3rem 0 0.3rem 4.2rem; }
@@ -385,124 +367,28 @@ div.quarto-post .listing-categories .listing-category,
 .quarto-grid-item .listing-categories .listing-category { color: $km-muted; border-color: $km-border; }
 
 // =============================================================================
-// Home page (index.qmd). Sources: patricepottierlab.com (hero, small uppercase
-// labels, accent-bar cards, number tiles, round buttons); bobwonglab.org (thin
-// rules and generous space between sections).
+// Home page (index.qmd): bio beside the funnel-plot drawing, Interests and
+// Education side by side, then Featured work, Recent news and Recent posts
+// (jepusto.com). Quarto's title block is hidden; the name is in the header and
+// a visually hidden h1 sits in the intro for screen readers.
 // =============================================================================
-// The hero has its own heading, so Quarto's title block is hidden here.
 body.home #title-block-header { display: none; }
-// The hero art bleeds a little past its column; clip it at the window edge so
-// the page never scrolls sideways (clip, unlike hidden, keeps sticky parts working).
-body.home #quarto-content { overflow-x: clip; }
 body.home main.content { max-width: $km-masthead-width; margin-left: auto; margin-right: auto; padding: 0 1rem; }
 
-// Small uppercase label with a short rule before it, above a section heading.
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 0.7rem;
-  font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;
-  color: $km-accent;
+.home-intro {
+  display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 2rem; align-items: start;
+  margin-top: 0.5rem;
 }
-.eyebrow::before { content: ""; width: 2rem; height: 1px; background: currentColor; }
-
-.home-hero {
-  display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 2rem; align-items: center;
-  margin: 1rem 0 0;
-}
-// (h1 only: Quarto also puts the class on the <section> around the heading.)
-#quarto-content main .home-hero h1.hero-title {   // id prefix: beats the generic main h1 rule
-  font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.1; font-weight: 700;
-  margin: 0.6rem 0 1.2rem; border: 0;
-}
-// Decorative funnel-plot artwork (R/make_hero_art.R), larger than its column
-// so it bleeds a little towards the edge of the page.
-.home-hero .hero-art figure, .home-hero .hero-art p { margin: 0; }
-.home-hero .hero-art img { width: 125%; max-width: none; margin-left: -12%; display: block; }
-// Green gradient lettering (patricepottierlab.com). Both ends of the gradient
-// pass AA against the page background; plain green is the fallback.
-.grad-text {
-  color: $km-accent;
-  background: linear-gradient(90deg, $km-grad-2, $km-grad-3);
-  -webkit-background-clip: text; background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-@media (forced-colors: active) { .grad-text { -webkit-text-fill-color: currentColor; background: none; } }
-.hero-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.4rem; }
+.home-intro .hero-art figure, .home-intro .hero-art p { margin: 0; }
+.home-intro .hero-art img { width: 100%; height: auto; display: block; }
 @media (max-width: 767.98px) {
-  .home-hero { grid-template-columns: 1fr; gap: 1.5rem; }
-  .home-hero .hero-art { order: -1; max-width: 320px; margin: 0 auto; }
-  .home-hero .hero-art img { width: 100%; margin-left: 0; }
+  .home-intro { grid-template-columns: 1fr; gap: 1rem; }
+  .home-intro .hero-art { max-width: 200px; }
 }
 
-// Round buttons. The main one has a green outline, the others a grey one.
-main a.pill {
-  display: inline-flex; align-items: center; gap: 0.45rem;
-  padding: 0.45rem 1.15rem; border-radius: 999px;
-  border: 1.5px solid $km-border; color: $km-heading; font-weight: 500; font-size: 0.95rem;
-  text-decoration: none; transition: background-color 0.15s, color 0.15s, border-color 0.15s;
-}
-main a.pill.pill-primary { border-color: $km-accent; }
-main a.pill:hover { background: $km-accent; border-color: $km-accent; color: $km-on-accent; }
-main a.more-link {
-  display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.5rem;
-  color: $km-accent; font-weight: 500; text-decoration: none;
-}
-main a.more-link:hover { color: $km-accent-dark; text-decoration: underline; }
+// Interests and Education side by side (one column on phones).
+.home-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-top: 2.5rem; }
+@media (max-width: 767.98px) { .home-facts { grid-template-columns: 1fr; gap: 0.5rem; } }
 
-// Sections separated by a thin rule and plenty of space (bobwonglab.org).
-.home-section { border-top: 1px solid $km-border; margin-top: 3rem; padding-top: 2.5rem; }
-.home-section h2 { font-size: 1.9rem; margin: 0.5rem 0 1.4rem; border: 0; padding: 0; }
-.home-section .tag-list ul { margin: 0.9rem 0 0; }
-
-// Research areas: cards with a short accent bar (patricepottierlab.com).
-.area-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-@media (max-width: 767.98px) { .area-cards { grid-template-columns: 1fr; } }
-.area-card {
-  position: relative; background: $km-card;
-  border: 1px solid $km-border; border-radius: 14px; padding: 1.6rem 1.4rem 1.2rem;
-  transition: box-shadow 0.15s, border-color 0.15s;
-}
-.area-card::before {
-  content: ""; position: absolute; top: 1.1rem; left: 1.4rem;
-  width: 2.5rem; height: 3px; border-radius: 3px; background: $km-grad-2;
-}
-.area-cards .area-card:nth-child(1)::before { background: $km-grad-1; }
-.area-cards .area-card:nth-child(3)::before { background: $km-grad-3; }
-.area-cards .area-card:nth-child(4)::before { background: linear-gradient(90deg, $km-grad-1, $km-grad-3); }
-.area-card:hover { border-color: $km-accent; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06); }
-.area-card h3 { font-size: 1.15rem; font-weight: 600; margin: 0.4rem 0 0.4rem; }
-.area-card h3 a { color: $km-heading; text-decoration: none !important; }
-.area-card h3 a:hover { color: $km-accent; }
-.area-card p { margin: 0; color: $km-muted; font-size: 0.95rem; padding-right: 2.5rem; }
-// Large faint icon in the card's top-right corner (decoration only).
-.area-card .card-icon {
-  position: absolute; top: 1rem; right: 1.2rem;
-  font-size: 2.1rem; line-height: 1; color: $km-accent; opacity: 0.35;
-  transition: opacity 0.15s;
-}
-.area-card:hover .card-icon { opacity: 0.8; }
-
-// "At a glance" number tiles (patricepottierlab.com).
-.stat-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
-.stat-tiles .quarto-listing { margin: 0; }
-main a.stat-tile {
-  display: block; height: 100%; text-decoration: none;
-  border: 1px solid $km-border; border-radius: 14px; padding: 1.2rem 1.4rem; background: $km-card;
-}
-main a.stat-tile:hover { border-color: $km-accent; }
-.stat-num {
-  display: block; font-family: $headings-font-family; font-size: 2.6rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em;
-  @extend .grad-text;
-}
-.stat-label { display: block; color: $km-text; font-size: 0.95rem; margin-top: 0.2rem; overflow-wrap: anywhere; hyphens: auto; }
-// Phone sizes: these must come after the rules above to win.
-@media (max-width: 575.98px) {
-  .stat-tiles { gap: 0.5rem; }
-  main a.stat-tile { padding: 0.8rem; }
-  .stat-num { font-size: 2rem; }
-  .stat-label { font-size: 0.8rem; }
-}
-@media (max-width: 399.98px) {
-  main a.stat-tile { padding: 0.6rem 0.5rem; }
-  .stat-num { font-size: 1.7rem; }
-  .stat-label { font-size: 0.75rem; }
-}
+.home-section { margin-top: 2.5rem; }
+.home-facts h2, .home-section h2 { font-size: 1.5rem; margin: 0 0 1rem; }
